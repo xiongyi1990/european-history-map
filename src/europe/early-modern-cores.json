@@ -1,0 +1,507 @@
+[
+  {
+    "id": "west-francia",
+    "name": "法兰西王国",
+    "geography": "巴黎—塞纳河与卢瓦尔河方向；只画部分阅读地域，加来、布列塔尼等关系未完整展开。",
+    "parts": [
+      "巴黎及塞纳河核心",
+      "诺曼底、阿基坦与其他地域的王权联系，未逐城复原",
+      "第戎公国另列；不能把这一块当完整法国疆界"
+    ],
+    "cities": [
+      {
+        "id": "paris",
+        "name": "巴黎",
+        "displayName": "Paris",
+        "location": "塞纳河畔，今天法国巴黎。"
+      }
+    ],
+    "sources": [
+      "emFrance"
+    ]
+  },
+  {
+    "id": "east-francia",
+    "name": "神圣罗马帝国：诸侯与城市",
+    "geography": "法兰西以东、阿尔卑斯以北的部分帝国阅读地域；法兰克福在着色核心内，维滕贝格为块外萨克森比较点。帝国完整疆域未画齐。",
+    "parts": [
+      "德意志诸侯、教会领地和帝国城市",
+      "法兰克福：选王传统；维滕贝格：块外萨克森地方中心比较",
+      "帝国意大利权利、奥地利和其他领地不能由一个核心代表"
+    ],
+    "cities": [
+      {
+        "id": "frankfurt",
+        "name": "法兰克福",
+        "displayName": "Frankfurt am Main",
+        "location": "美因河畔的法兰克福；不是奥得河畔同名城市。"
+      },
+      {
+        "id": "wittenberg",
+        "name": "维滕贝格",
+        "displayName": "Wittenberg",
+        "location": "易北河畔，今德国路德城维滕贝格。"
+      }
+    ],
+    "sources": [
+      "emFrederick",
+      "emMaximilian"
+    ]
+  },
+  {
+    "id": "england",
+    "name": "英格兰王国",
+    "geography": "英吉利海峡北岸，以伦敦定位；苏格兰另列，威尔士、爱尔兰与大陆据点未完整展开。",
+    "parts": [
+      "伦敦及英格兰本土阅读核心",
+      "王位竞争、护国与在位君主分开",
+      "威尔士、爱尔兰及加来的制度与归属须另展开"
+    ],
+    "cities": [
+      {
+        "id": "london",
+        "name": "伦敦",
+        "displayName": "London",
+        "location": "泰晤士河畔，今天英国伦敦；威斯敏斯特印刷地点在伦敦地域内。"
+      }
+    ],
+    "sources": [
+      "emHenryVI",
+      "emEdwardIV",
+      "emHenryVII",
+      "emHenryVIII"
+    ]
+  },
+  {
+    "id": "scotland",
+    "name": "苏格兰王国",
+    "geography": "英格兰以北，爱丁堡在福斯湾南岸；高地、西部及岛屿地方权力未完整细分。",
+    "parts": [
+      "爱丁堡及低地城市",
+      "高地和西部地方权力，未逐地复原",
+      "幼王、摄政及国王是否在境内分别判断"
+    ],
+    "cities": [
+      {
+        "id": "edinburgh",
+        "name": "爱丁堡",
+        "displayName": "Edinburgh",
+        "location": "福斯湾南岸，今天英国苏格兰爱丁堡；不是伦敦的辖区。"
+      }
+    ],
+    "sources": [
+      "emJamesII",
+      "emJamesIII",
+      "emJamesIV",
+      "emJamesV"
+    ]
+  },
+  {
+    "id": "castile-crown",
+    "name": "卡斯蒂利亚王冠",
+    "geography": "伊比利亚内陆及南部方向，以托莱多和巴利亚多利德定位；不是今天西班牙全境。",
+    "parts": [
+      "卡斯蒂利亚、莱昂等王冠组成地域",
+      "托莱多与巴利亚多利德：不同城市与政治场景",
+      "格拉纳达1492以后、纳瓦拉1515以后仍另列地域"
+    ],
+    "cities": [
+      {
+        "id": "toledo",
+        "name": "托莱多",
+        "displayName": "Toledo",
+        "location": "塔霍河曲流旁，马德里以南。"
+      },
+      {
+        "id": "valladolid",
+        "name": "巴利亚多利德（瓦拉多利德）",
+        "displayName": "Valladolid",
+        "location": "杜罗河流域内陆城市，托莱多以北；用城市代表点定位1469婚姻背景。"
+      }
+    ],
+    "sources": [
+      "emIberia",
+      "emIsabella",
+      "emCharles"
+    ]
+  },
+  {
+    "id": "aragon-crown",
+    "name": "阿拉贡王冠：半岛核心",
+    "geography": "伊比利亚东北与东岸，以巴塞罗那定位；岛屿、西西里和那不勒斯另有制度。",
+    "parts": [
+      "阿拉贡王国、加泰罗尼亚诸伯领、瓦伦西亚等地域",
+      "巴塞罗那：加泰罗尼亚城市方向",
+      "马略卡等海岛、地中海其他王国未完整画出"
+    ],
+    "cities": [
+      {
+        "id": "barcelona",
+        "name": "巴塞罗那",
+        "displayName": "Barcelona",
+        "location": "地中海西岸，今天西班牙加泰罗尼亚巴塞罗那。"
+      }
+    ],
+    "sources": [
+      "emIberia",
+      "emIsabella",
+      "emFerdinand",
+      "emCharles"
+    ]
+  },
+  {
+    "id": "portugal-late",
+    "name": "葡萄牙王国：本土核心",
+    "geography": "伊比利亚西岸，以塔霍河口里斯本定位；海外据点不在这块本土核心中。",
+    "parts": [
+      "里斯本与塔霍河下游",
+      "北部及内陆本土，未逐地细分",
+      "大西洋岛屿、北非及海外据点另须展开"
+    ],
+    "cities": [
+      {
+        "id": "lisbon",
+        "name": "里斯本",
+        "displayName": "Lisboa / Lisbon",
+        "location": "塔霍河入大西洋处，今天葡萄牙里斯本。"
+      }
+    ],
+    "sources": [
+      "emAfonso",
+      "emJoao",
+      "emManuel"
+    ]
+  },
+  {
+    "id": "navarre-late",
+    "name": "纳瓦拉王国：潘普洛纳核心",
+    "geography": "西比利牛斯山南侧的潘普洛纳方向；北侧下纳瓦拉不据本块断定实控。",
+    "parts": [
+      "潘普洛纳及山南核心",
+      "图德拉与不同法制、派系关系",
+      "山北Ultrapuertos及复国战争需逐点核验"
+    ],
+    "cities": [
+      {
+        "id": "pamplona",
+        "name": "潘普洛纳（伊鲁尼亚）",
+        "displayName": "Pamplona / Iruña",
+        "location": "西比利牛斯山以南；今天西班牙纳瓦拉首府。"
+      }
+    ],
+    "sources": [
+      "emIberia",
+      "emNavarre",
+      "emNavarreNorth"
+    ]
+  },
+  {
+    "id": "granada-late",
+    "name": "格拉纳达地域",
+    "geography": "伊比利亚南部，格拉纳达在内华达山脉北麓；马拉加、阿尔梅里亚的易手另需细化。",
+    "parts": [
+      "格拉纳达城市与内华达山麓",
+      "沿海城市与内部竞争，不是年年全境同一苏丹实控",
+      "1492以后保留地域定位，但不再是独立纳斯里德政权"
+    ],
+    "cities": [
+      {
+        "id": "granada",
+        "name": "格拉纳达",
+        "displayName": "Granada / Gharnata",
+        "location": "今西班牙格拉纳达，以阿尔罕布拉古迹代表点帮助定位城市。"
+      }
+    ],
+    "sources": [
+      "emNasrid",
+      "emGranadaDeeds",
+      "emGranada1492"
+    ]
+  },
+  {
+    "id": "burgundy-duchy",
+    "name": "勃艮第公国：第戎",
+    "geography": "法国东部的第戎核心，和东侧自由伯国、北方低地及旧阿尔勒王国分开。",
+    "parts": [
+      "第戎及公国本部阅读核心",
+      "法国王权与公爵继承权的层次",
+      "勃艮第伯国和低地各领地没有包含在本块"
+    ],
+    "cities": [
+      {
+        "id": "dijon",
+        "name": "第戎",
+        "displayName": "Dijon",
+        "location": "索恩河以西，今天法国勃艮第地域第戎。"
+      }
+    ],
+    "sources": [
+      "emLowChronology",
+      "emDijon",
+      "emHolland"
+    ]
+  },
+  {
+    "id": "flanders",
+    "name": "佛兰德伯国",
+    "geography": "北海与斯海尔德河方向，以布鲁日和根特定位；不等于今天佛兰芒大区或比利时全境。",
+    "parts": [
+      "布鲁日：商业城市",
+      "根特：城市特权与王朝冲突",
+      "与布拉班特、荷兰、埃诺分别治理"
+    ],
+    "cities": [
+      {
+        "id": "bruges",
+        "name": "布鲁日",
+        "displayName": "Brugge / Bruges",
+        "location": "今天比利时布鲁日；中世纪商港与今天海岸不完全相同。"
+      },
+      {
+        "id": "ghent",
+        "name": "根特",
+        "displayName": "Gent / Ghent",
+        "location": "斯海尔德河与莱厄河交汇处，布鲁日以东。"
+      }
+    ],
+    "sources": [
+      "emLowChronology",
+      "emLowPhilip",
+      "emHolland",
+      "emPrivilege"
+    ]
+  },
+  {
+    "id": "brabant-late",
+    "name": "布拉班特公国",
+    "geography": "佛兰德以东，以布鲁塞尔定位；公爵与城市机构有各自权利。",
+    "parts": [
+      "布鲁塞尔与鲁汶方向",
+      "安特卫普及其他城市，未逐城展开",
+      "共奉君主不取消公国、城市和等级制度"
+    ],
+    "cities": [
+      {
+        "id": "brussels",
+        "name": "布鲁塞尔",
+        "displayName": "Brussel / Bruxelles",
+        "location": "今天比利时布鲁塞尔，佛兰德伯国之外的布拉班特城市方向。"
+      }
+    ],
+    "sources": [
+      "emLowChronology",
+      "emLowPhilip",
+      "emHolland"
+    ]
+  },
+  {
+    "id": "holland-late",
+    "name": "荷兰与泽兰：伯国联系",
+    "geography": "北海沿岸，以海牙定位；荷兰不是整个尼德兰的同义词，围垦及海岸采用现代底图。",
+    "parts": [
+      "海牙与荷兰伯国官署方向",
+      "泽兰另有伯国身份及岛屿",
+      "不包括今天荷兰全部省份或全部低地"
+    ],
+    "cities": [
+      {
+        "id": "the-hague",
+        "name": "海牙",
+        "displayName": "Den Haag / 's-Gravenhage",
+        "location": "北海沿岸内陆、代尔夫特以北，今天荷兰海牙。"
+      }
+    ],
+    "sources": [
+      "emLowChronology",
+      "emLowPhilip",
+      "emHolland",
+      "emPrivilege"
+    ]
+  },
+  {
+    "id": "hainaut-late",
+    "name": "埃诺伯国",
+    "geography": "布鲁塞尔西南，以蒙斯定位；历史伯国跨越今天法比国界。",
+    "parts": [
+      "蒙斯：伯国城市",
+      "瓦朗谢讷方向，今在法国",
+      "与荷兰、布拉班特同君主仍不等于同一省"
+    ],
+    "cities": [
+      {
+        "id": "mons",
+        "name": "蒙斯（贝尔亨）",
+        "displayName": "Mons / Bergen",
+        "location": "今天比利时埃诺蒙斯；此处Bergen不是挪威卑尔根。"
+      }
+    ],
+    "sources": [
+      "emLowChronology",
+      "emLowPhilip",
+      "emHolland"
+    ]
+  },
+  {
+    "id": "milan-late",
+    "name": "米兰公国",
+    "geography": "阿尔卑斯以南的波河平原西部，以米兰定位；公爵头衔不证明所有邻城均稳定控制。",
+    "parts": [
+      "米兰城市与伦巴第核心",
+      "斯福尔扎法定公爵、摄政与实际掌权者分开",
+      "法国、瑞士和帝国主张与战役前线另看"
+    ],
+    "cities": [
+      {
+        "id": "milan",
+        "name": "米兰",
+        "displayName": "Milano / Milan",
+        "location": "波河平原北侧，今天意大利伦巴第米兰。"
+      }
+    ],
+    "sources": [
+      "emMilanFrancesco",
+      "emMilanGaleazzo",
+      "emMilanGian",
+      "emMilan1515"
+    ]
+  },
+  {
+    "id": "florence-late",
+    "name": "佛罗伦萨共和国",
+    "geography": "亚平宁山脉西侧的阿尔诺河流域；城市核心不是整个托斯卡纳国界。",
+    "parts": [
+      "佛罗伦萨城市及共和国 机构 的核心方向",
+      "美第奇家族影响与共和国公职分开",
+      "比萨、卢卡及托斯卡纳其他城市未逐一展开"
+    ],
+    "cities": [
+      {
+        "id": "florence",
+        "name": "佛罗伦萨",
+        "displayName": "Firenze / Florence",
+        "location": "阿尔诺河畔，今天意大利托斯卡纳佛罗伦萨。"
+      }
+    ],
+    "sources": [
+      "emFlorence",
+      "emCosimo"
+    ]
+  },
+  {
+    "id": "venice-late",
+    "name": "威尼斯共和国",
+    "geography": "亚得里亚海北端的潟湖城市及近邻陆地方向；海外领地和全套大陆辖地未画齐。",
+    "parts": [
+      "威尼斯潟湖城市",
+      "近邻大陆核心；不当全共和国边界",
+      "亚得里亚、爱琴海及其他海上领地另须展开"
+    ],
+    "cities": [
+      {
+        "id": "venice",
+        "name": "威尼斯",
+        "displayName": "Venezia / Venice",
+        "location": "亚得里亚海北端潟湖；底图简化岛屿，城市点不随海岸简化移动。"
+      }
+    ],
+    "sources": [
+      "emVenice1455",
+      "emVenice1461",
+      "emVenice1469",
+      "emVenice1477",
+      "emVenice1485",
+      "emVenice1492",
+      "emVenice1515"
+    ]
+  },
+  {
+    "id": "genoa-late",
+    "name": "热那亚：共和国与外来领主",
+    "geography": "利古里亚海北岸的港城；不把所有殖民地或海外贸易站纳入一个沿岸核心。",
+    "parts": [
+      "热那亚城市及利古里亚沿岸核心",
+      "共和总督与米兰/法国领主权分开",
+      "海外据点和商人法律身份不能用本土颜色概括"
+    ],
+    "cities": [
+      {
+        "id": "genoa",
+        "name": "热那亚",
+        "displayName": "Genova / Genoa",
+        "location": "今天意大利利古里亚海岸热那亚，与米兰之间隔有山地。"
+      }
+    ],
+    "sources": [
+      "emGenoa",
+      "emGenoaPaolo",
+      "emGenoaOttaviano"
+    ]
+  },
+  {
+    "id": "south-italy",
+    "name": "那不勒斯王国：大陆",
+    "geography": "靴形半岛南部，以那不勒斯定位；与海峡对岸西西里岛分别阅读。",
+    "parts": [
+      "那不勒斯及坎帕尼亚方向",
+      "普利亚、卡拉布里亚等南部大陆地域",
+      "共同君主不等于与岛上西西里取消各自王国身份"
+    ],
+    "cities": [
+      {
+        "id": "naples",
+        "name": "那不勒斯",
+        "displayName": "Napoli / Naples",
+        "location": "意大利西岸那不勒斯湾，大陆城市；不是西西里岛上的巴勒莫。"
+      }
+    ],
+    "sources": [
+      "emFerrante",
+      "emAlfonsoII",
+      "emFerdinand",
+      "emSicilyChancery"
+    ]
+  },
+  {
+    "id": "sicily",
+    "name": "西西里王国：岛上",
+    "geography": "靴形半岛南端海峡对岸的西西里岛，以巴勒莫定位。",
+    "parts": [
+      "巴勒莫及岛西部",
+      "墨西拿海峡与岛东部",
+      "岛上王号、总督及地方权力，与那不勒斯分别记录"
+    ],
+    "cities": [
+      {
+        "id": "palermo",
+        "name": "巴勒莫",
+        "displayName": "Palermo",
+        "location": "西西里岛北岸，今天意大利巴勒莫；与大陆那不勒斯隔海。"
+      }
+    ],
+    "sources": [
+      "emSicilyChancery",
+      "emFerdinand"
+    ]
+  },
+  {
+    "id": "italy",
+    "name": "意大利其他地域：参照",
+    "geography": "米兰、佛罗伦萨、威尼斯和热那亚之外的北中意大利位置参照；罗马在本包络之外。",
+    "parts": [
+      "北中部其余地域，尚未拆齐地方政权",
+      "帝国、教会和城市权利分层",
+      "罗马只作块外教宗与城市比较，不代表全块为教皇直辖"
+    ],
+    "cities": [
+      {
+        "id": "rome",
+        "name": "罗马",
+        "displayName": "Roma / Rome",
+        "location": "台伯河畔，今天意大利罗马；本图为块外教会比较点。"
+      }
+    ],
+    "sources": [
+      "emPopes"
+    ]
+  }
+]

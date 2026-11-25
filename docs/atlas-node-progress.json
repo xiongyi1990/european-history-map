@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "scope": "Current atlas targets and course geographic leads; not all integer years",
   "courseChapters": 260,
-  "chaptersReferenced": 74,
+  "chaptersReferenced": 75,
   "chaptersReviewed": 0,
-  "targetYears": 618,
+  "targetYears": 620,
   "reviewedYears": 0,
-  "partialYears": 538,
-  "pendingYears": 80,
-  "politicalReadingYears": 119,
-  "coursePeriodRecords": 6817,
+  "partialYears": 544,
+  "pendingYears": 76,
+  "politicalReadingYears": 128,
+  "coursePeriodRecords": 7038,
   "routeTopics": 22,
   "unresolvedReferenceIssues": 0,
   "allReviewed": false,
-  "inputHash": "fef412e5c73e7a779893448de34591961c569fb987f9aea7e261f1b4fc6992da",
+  "inputHash": "ffbc3beef8f91063fd06cb7a348ce4b6c913df18376510987a132956d5fd5d8a",
   "completionRule": "All year facets and all course geographic leads need explicit review; links and record counts never imply completion",
   "duplicatePlaceIds": [],
   "referenceIssues": [],
@@ -22,7 +22,7 @@
       "id": "early-modern-1453-1815",
       "title": "1453—1815：近代王朝、宗教改革、战争与革命",
       "status": "partial",
-      "note": "Next major batch:1453-1517 regional political framework.1465/1484 port event cards are local evidence only, not a completed synchronous European map."
+      "note": "2026-11-25:1455/1461/1469/1477/1485/1492/1494/1515/1517 new year-end frames,21 Western/Low Countries/Iberian/Italian cores,24 cities x9 +5 battles=221 records,6 new points.189 fixed geographic cores do not assert annual fronts. Next: same moments Eastern/Nordic/Ottoman/Balkan directions, then independently dated1479/1495/1512/1516/1519 gaps. All remain partial. See docs/early-modern.md."
     },
     {
       "id": "late-medieval-1282-1453",
@@ -13953,29 +13953,139 @@
     },
     {
       "year": 1455,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
-        "regionalFrame": null,
-        "exactCityRecordIds": [],
+        "regionalFrame": {
+          "title": "1455年：护国公与在位国王",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
+        "exactCityRecordIds": [
+          "paris-early-modern-1455",
+          "frankfurt-early-modern-1455",
+          "wittenberg-early-modern-1455",
+          "london-early-modern-1455",
+          "edinburgh-early-modern-1455",
+          "toledo-early-modern-1455",
+          "valladolid-early-modern-1455",
+          "barcelona-early-modern-1455",
+          "lisbon-early-modern-1455",
+          "pamplona-early-modern-1455",
+          "granada-early-modern-1455",
+          "dijon-early-modern-1455",
+          "bruges-early-modern-1455",
+          "ghent-early-modern-1455",
+          "brussels-early-modern-1455",
+          "the-hague-early-modern-1455",
+          "mons-early-modern-1455",
+          "milan-early-modern-1455",
+          "florence-early-modern-1455",
+          "venice-early-modern-1455",
+          "genoa-early-modern-1455",
+          "naples-early-modern-1455",
+          "palermo-early-modern-1455",
+          "rome-early-modern-1455",
+          "st-albans-early-modern-1455"
+        ],
         "periodCityRecordCount": 0,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
       },
-      "review": null
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1455 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
     },
     {
       "year": 1461,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
-        "regionalFrame": null,
-        "exactCityRecordIds": [],
+        "regionalFrame": {
+          "title": "1461年：陶顿战役与两国继位",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
+        "exactCityRecordIds": [
+          "paris-early-modern-1461",
+          "frankfurt-early-modern-1461",
+          "wittenberg-early-modern-1461",
+          "london-early-modern-1461",
+          "edinburgh-early-modern-1461",
+          "toledo-early-modern-1461",
+          "valladolid-early-modern-1461",
+          "barcelona-early-modern-1461",
+          "lisbon-early-modern-1461",
+          "pamplona-early-modern-1461",
+          "granada-early-modern-1461",
+          "dijon-early-modern-1461",
+          "bruges-early-modern-1461",
+          "ghent-early-modern-1461",
+          "brussels-early-modern-1461",
+          "the-hague-early-modern-1461",
+          "mons-early-modern-1461",
+          "milan-early-modern-1461",
+          "florence-early-modern-1461",
+          "venice-early-modern-1461",
+          "genoa-early-modern-1461",
+          "naples-early-modern-1461",
+          "palermo-early-modern-1461",
+          "rome-early-modern-1461",
+          "towton-early-modern-1461"
+        ],
         "periodCityRecordCount": 0,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
       },
-      "review": null
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1461 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
     },
     {
       "year": 1465,
@@ -13993,17 +14103,139 @@
       "review": null
     },
     {
-      "year": 1477,
-      "status": "pending",
+      "year": 1469,
+      "status": "partial",
       "evidence": {
-        "regionalFrame": null,
-        "exactCityRecordIds": [],
+        "regionalFrame": {
+          "title": "1469年：联姻尚未合并两个王冠",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
+        "exactCityRecordIds": [
+          "paris-early-modern-1469",
+          "frankfurt-early-modern-1469",
+          "wittenberg-early-modern-1469",
+          "london-early-modern-1469",
+          "edinburgh-early-modern-1469",
+          "toledo-early-modern-1469",
+          "valladolid-early-modern-1469",
+          "barcelona-early-modern-1469",
+          "lisbon-early-modern-1469",
+          "pamplona-early-modern-1469",
+          "granada-early-modern-1469",
+          "dijon-early-modern-1469",
+          "bruges-early-modern-1469",
+          "ghent-early-modern-1469",
+          "brussels-early-modern-1469",
+          "the-hague-early-modern-1469",
+          "mons-early-modern-1469",
+          "milan-early-modern-1469",
+          "florence-early-modern-1469",
+          "venice-early-modern-1469",
+          "genoa-early-modern-1469",
+          "naples-early-modern-1469",
+          "palermo-early-modern-1469",
+          "rome-early-modern-1469"
+        ],
         "periodCityRecordCount": 0,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
       },
-      "review": null
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1469 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
+    },
+    {
+      "year": 1477,
+      "status": "partial",
+      "evidence": {
+        "regionalFrame": {
+          "title": "1477年：南锡之后：公国本部与低地分流",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
+        "exactCityRecordIds": [
+          "paris-early-modern-1477",
+          "frankfurt-early-modern-1477",
+          "wittenberg-early-modern-1477",
+          "london-early-modern-1477",
+          "edinburgh-early-modern-1477",
+          "toledo-early-modern-1477",
+          "valladolid-early-modern-1477",
+          "barcelona-early-modern-1477",
+          "lisbon-early-modern-1477",
+          "pamplona-early-modern-1477",
+          "granada-early-modern-1477",
+          "dijon-early-modern-1477",
+          "bruges-early-modern-1477",
+          "ghent-early-modern-1477",
+          "brussels-early-modern-1477",
+          "the-hague-early-modern-1477",
+          "mons-early-modern-1477",
+          "milan-early-modern-1477",
+          "florence-early-modern-1477",
+          "venice-early-modern-1477",
+          "genoa-early-modern-1477",
+          "naples-early-modern-1477",
+          "palermo-early-modern-1477",
+          "rome-early-modern-1477",
+          "nancy-early-modern-1477"
+        ],
+        "periodCityRecordCount": 0,
+        "turningPoint": null,
+        "referenceSnapshot": false,
+        "realmGuide": false
+      },
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1477 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
     },
     {
       "year": 1482,
@@ -14038,14 +14270,69 @@
       "year": 1485,
       "status": "partial",
       "evidence": {
-        "regionalFrame": null,
-        "exactCityRecordIds": [],
+        "regionalFrame": {
+          "title": "1485年：博斯沃思与多处摄政",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
+        "exactCityRecordIds": [
+          "paris-early-modern-1485",
+          "frankfurt-early-modern-1485",
+          "wittenberg-early-modern-1485",
+          "london-early-modern-1485",
+          "edinburgh-early-modern-1485",
+          "toledo-early-modern-1485",
+          "valladolid-early-modern-1485",
+          "barcelona-early-modern-1485",
+          "lisbon-early-modern-1485",
+          "pamplona-early-modern-1485",
+          "granada-early-modern-1485",
+          "dijon-early-modern-1485",
+          "bruges-early-modern-1485",
+          "ghent-early-modern-1485",
+          "brussels-early-modern-1485",
+          "the-hague-early-modern-1485",
+          "mons-early-modern-1485",
+          "milan-early-modern-1485",
+          "florence-early-modern-1485",
+          "venice-early-modern-1485",
+          "genoa-early-modern-1485",
+          "naples-early-modern-1485",
+          "palermo-early-modern-1485",
+          "rome-early-modern-1485",
+          "bosworth-early-modern-1485"
+        ],
         "periodCityRecordCount": 1,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
       },
-      "review": null
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1485 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
     },
     {
       "year": 1491,
@@ -14064,8 +14351,58 @@
       "year": 1492,
       "status": "partial",
       "evidence": {
-        "regionalFrame": null,
+        "regionalFrame": {
+          "title": "1492年：格拉纳达交城与强制迁徙",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
         "exactCityRecordIds": [
+          "paris-early-modern-1492",
+          "frankfurt-early-modern-1492",
+          "wittenberg-early-modern-1492",
+          "london-early-modern-1492",
+          "edinburgh-early-modern-1492",
+          "toledo-early-modern-1492",
+          "valladolid-early-modern-1492",
+          "barcelona-early-modern-1492",
+          "lisbon-early-modern-1492",
+          "pamplona-early-modern-1492",
+          "granada-early-modern-1492",
+          "dijon-early-modern-1492",
+          "bruges-early-modern-1492",
+          "ghent-early-modern-1492",
+          "brussels-early-modern-1492",
+          "the-hague-early-modern-1492",
+          "mons-early-modern-1492",
+          "milan-early-modern-1492",
+          "florence-early-modern-1492",
+          "venice-early-modern-1492",
+          "genoa-early-modern-1492",
+          "naples-early-modern-1492",
+          "palermo-early-modern-1492",
+          "rome-early-modern-1492",
           "granada-1492"
         ],
         "periodCityRecordCount": 0,
@@ -14073,20 +14410,77 @@
         "referenceSnapshot": true,
         "realmGuide": false
       },
-      "review": null
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1492 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
     },
     {
       "year": 1494,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
-        "regionalFrame": null,
-        "exactCityRecordIds": [],
+        "regionalFrame": {
+          "title": "1494年：法国入意大利与佛罗伦萨改组",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
+        "exactCityRecordIds": [
+          "paris-early-modern-1494",
+          "frankfurt-early-modern-1494",
+          "wittenberg-early-modern-1494",
+          "london-early-modern-1494",
+          "edinburgh-early-modern-1494",
+          "toledo-early-modern-1494",
+          "valladolid-early-modern-1494",
+          "barcelona-early-modern-1494",
+          "lisbon-early-modern-1494",
+          "pamplona-early-modern-1494",
+          "granada-early-modern-1494",
+          "dijon-early-modern-1494",
+          "bruges-early-modern-1494",
+          "ghent-early-modern-1494",
+          "brussels-early-modern-1494",
+          "the-hague-early-modern-1494",
+          "mons-early-modern-1494",
+          "milan-early-modern-1494",
+          "florence-early-modern-1494",
+          "venice-early-modern-1494",
+          "genoa-early-modern-1494",
+          "naples-early-modern-1494",
+          "palermo-early-modern-1494",
+          "rome-early-modern-1494"
+        ],
         "periodCityRecordCount": 0,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
       },
-      "review": null
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1494 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
     },
     {
       "year": 1500,
@@ -14115,11 +14509,129 @@
       "review": null
     },
     {
+      "year": 1515,
+      "status": "partial",
+      "evidence": {
+        "regionalFrame": {
+          "title": "1515年：马里尼亚诺与复合王冠",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
+        "exactCityRecordIds": [
+          "paris-early-modern-1515",
+          "frankfurt-early-modern-1515",
+          "wittenberg-early-modern-1515",
+          "london-early-modern-1515",
+          "edinburgh-early-modern-1515",
+          "toledo-early-modern-1515",
+          "valladolid-early-modern-1515",
+          "barcelona-early-modern-1515",
+          "lisbon-early-modern-1515",
+          "pamplona-early-modern-1515",
+          "granada-early-modern-1515",
+          "dijon-early-modern-1515",
+          "bruges-early-modern-1515",
+          "ghent-early-modern-1515",
+          "brussels-early-modern-1515",
+          "the-hague-early-modern-1515",
+          "mons-early-modern-1515",
+          "milan-early-modern-1515",
+          "florence-early-modern-1515",
+          "venice-early-modern-1515",
+          "genoa-early-modern-1515",
+          "naples-early-modern-1515",
+          "palermo-early-modern-1515",
+          "rome-early-modern-1515",
+          "melegnano-early-modern-1515"
+        ],
+        "periodCityRecordCount": 0,
+        "turningPoint": null,
+        "referenceSnapshot": false,
+        "realmGuide": false
+      },
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1515 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
+    },
+    {
       "year": 1517,
       "status": "partial",
       "evidence": {
-        "regionalFrame": null,
+        "regionalFrame": {
+          "title": "1517年：路德的信与查理的多个王号",
+          "realmIds": [
+            "west-francia",
+            "east-francia",
+            "england",
+            "scotland",
+            "castile-crown",
+            "aragon-crown",
+            "portugal-late",
+            "navarre-late",
+            "granada-late",
+            "burgundy-duchy",
+            "flanders",
+            "brabant-late",
+            "holland-late",
+            "hainaut-late",
+            "milan-late",
+            "florence-late",
+            "venice-late",
+            "genoa-late",
+            "south-italy",
+            "sicily",
+            "italy"
+          ],
+          "precision": "reading-envelope-not-annual-control"
+        },
         "exactCityRecordIds": [
+          "paris-early-modern-1517",
+          "frankfurt-early-modern-1517",
+          "wittenberg-early-modern-1517",
+          "london-early-modern-1517",
+          "edinburgh-early-modern-1517",
+          "toledo-early-modern-1517",
+          "valladolid-early-modern-1517",
+          "barcelona-early-modern-1517",
+          "lisbon-early-modern-1517",
+          "pamplona-early-modern-1517",
+          "granada-early-modern-1517",
+          "dijon-early-modern-1517",
+          "bruges-early-modern-1517",
+          "ghent-early-modern-1517",
+          "brussels-early-modern-1517",
+          "the-hague-early-modern-1517",
+          "mons-early-modern-1517",
+          "milan-early-modern-1517",
+          "florence-early-modern-1517",
+          "venice-early-modern-1517",
+          "genoa-early-modern-1517",
+          "naples-early-modern-1517",
+          "palermo-early-modern-1517",
+          "rome-early-modern-1517",
           "wittenberg-theses"
         ],
         "periodCityRecordCount": 0,
@@ -14127,7 +14639,10 @@
         "referenceSnapshot": false,
         "realmGuide": false
       },
-      "review": null
+      "review": {
+        "status": "partial",
+        "note": "2026-11-25: 1517 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+      }
     },
     {
       "year": 1519,
@@ -17897,8 +18412,22 @@
         1817
       ],
       "status": "partial",
-      "linkedEvidenceCount": 1,
-      "review": null
+      "linkedEvidenceCount": 231,
+      "review": {
+        "status": "partial",
+        "note": "Read physical1811,1813-1815, plus only short chapter-opening excerpts. Node references limited to1811 and1815; Luther1517 letter is verified independently, door-posting is debated;1519 election not backdated. Not a full chapter/map review. No course map geometry traced.",
+        "nodeYears": [
+          1455,
+          1461,
+          1469,
+          1477,
+          1485,
+          1492,
+          1494,
+          1515,
+          1517
+        ]
+      }
     },
     {
       "chapter": 210,
@@ -17926,9 +18455,23 @@
         1833,
         1843
       ],
-      "status": "pending",
-      "linkedEvidenceCount": 0,
-      "review": null
+      "status": "partial",
+      "linkedEvidenceCount": 230,
+      "review": {
+        "status": "partial",
+        "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain.",
+        "nodeYears": [
+          1455,
+          1461,
+          1469,
+          1477,
+          1485,
+          1492,
+          1494,
+          1515,
+          1517
+        ]
+      }
     },
     {
       "chapter": 213,

@@ -1,0 +1,31 @@
+// @vitest-environment jsdom
+import {afterEach,describe,it,expect,vi} from 'vitest';
+import {act,cleanup,fireEvent,render,screen,within} from '@testing-library/react';
+import {EuropeApp} from './EuropeApp';
+vi.mock('../greek/GreekMap',()=>({GreekMap:({overlay,onAreaSelect}:{overlay:{areas:GeoJSON.FeatureCollection;labels:{id:string;name:string}[]};onAreaSelect:(id:string)=>void})=><div><div data-testid="new-stage-areas">{overlay.areas.features.map(f=>f.properties?.id).join(',')}</div>{overlay.labels.map(p=><button key={p.id} aria-label={'地图标签：'+p.name} onClick={()=>onAreaSelect(p.id)}>{p.name}</button>)}</div>}));
+HTMLDialogElement.prototype.showModal=function(){this.open=true};HTMLDialogElement.prototype.close=function(){this.open=false};
+vi.setConfig({testTimeout:20000});
+afterEach(()=>{cleanup();vi.unstubAllGlobals();history.replaceState(null,'','/')});
+const start=(url:string)=>{vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({type:'FeatureCollection',features:[]})})));history.replaceState(null,'',url);render(<EuropeApp/>);const menu=screen.queryByRole('button',{name:'打开探索面板'});if(menu?.getAttribute('aria-expanded')==='false')fireEvent.click(menu);};
+describe('early modern novice reading flow',()=>{
+ it('enters the new stage and preserves the 1469 marriage city context when returning',async()=>{
+  start('/?year=1453&view=partitions');fireEvent.click(screen.getByRole('button',{name:'1455—1517 王朝与战争'}));
+  expect(location.search).toContain('year=1455');expect(screen.getByTestId('new-stage-areas').textContent?.split(',')).toHaveLength(21);
+  fireEvent.change(screen.getByRole('combobox',{name:'跳转王朝与战争年份'}),{target:{value:'1469'}});
+  fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/巴利亚多利德：1469婚姻/}));
+  expect(location.search).toContain('place=valladolid');expect(screen.getByText(/年底卡斯蒂利亚仍由恩里克四世/)).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'← 返回 1469 年王朝与意大利战争'}));expect(screen.getByRole('heading',{name:/1469年：联姻/})).toBeTruthy();
+  await act(async()=>{});
+ });
+ it('opens the 1515 battle and reaches Milan without converting a comparison into a kingdom member',async()=>{
+  start('/?year=1515&view=partitions');fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/梅莱尼亚诺：9月/}));
+  expect(location.search).toContain('place=melegnano');expect(screen.getByText(/法国弗朗索瓦一世与威尼斯援军/)).toBeTruthy();
+  fireEvent.click(within(screen.getByRole('article')).getByRole('button',{name:/米兰.*意大利/}));
+  expect(location.search).toContain('place=milan');expect(screen.getByText(/10月4日城堡投降/)).toBeTruthy();await act(async()=>{});
+ });
+ it('shows 1517 as a dated letter and retains Maximilian as emperor in the realm detail',async()=>{
+  start('/?year=1517&view=partitions&kingdom=east-francia');expect(screen.getByText(/当选罗马皇帝马克西米连一世（至1519）/)).toBeTruthy();
+  fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/维滕贝格：1517信/}));
+  expect(location.search).toContain('place=wittenberg');expect(screen.getByText(/传统所说把九十五条论纲/)).toBeTruthy();await act(async()=>{});
+ });
+});

@@ -1,0 +1,61 @@
+import cores from './early-modern-cores.json';
+import states from './early-modern-states.json';
+import {medievalTransitionFrames} from './medieval-transition';
+import {earlyModernSources} from './early-modern-sources';
+import type {PartitionFrame,PartitionRealm} from './frankish-partitions';
+import type {ReadingReference} from './course-sources';
+export type EarlyModernSource=keyof typeof earlyModernSources;
+export const earlyModernYears=states.map(s=>s.year);
+export const earlyModernReading:ReadingReference[]=[
+ {chapter:209,pages:[1811,1811],note:'实读此页的维滕贝格与1517线索；钉门叙事另以博物馆研究保留争论。'},
+ {chapter:209,pages:[1815,1815],note:'印刷与1519帝选是阅读背景，不将后来的皇帝头衔提前到1517。'},
+ {chapter:212,pages:[1835,1836],note:'1835仅实读查理帝国图题，未据图描界；1836的意大利战争与后续帝选据独立材料分期。'},
+];
+const spatial=Object.fromEntries(medievalTransitionFrames.find(f=>f.year===1453)!.realms.map(r=>[r.id,r]));
+/** Only spatial anchors are reused. Every political cell comes from the explicit dated matrix. */
+export function earlyModernState(year:number){return states.find(s=>s.year===year);}
+export function earlyModernCommunity(id:string,y:number):{people:string;language:string;peopleSources:EarlyModernSource[];languageSources:EarlyModernSource[]}{
+ let people='本块记录统治者、贵族、教士、城市机构、商人与城乡居民的不同身份；本批次没有本地域完整居民构成及比例。';
+ let language='本年居民口语分布未核齐；君主家族、王冠名称和地图颜色不作为母语或祖源判断。';
+ let ps:EarlyModernSource[]=[],ls:EarlyModernSource[]=[];
+ if(['flanders','brabant-late','holland-late','hainaut-late'].includes(id)){
+  people='领主、各省等级代表、贵族与城市团体有不同权利；同奉勃艮第或哈布斯堡君主不构成一种统一居民身份。';ps=['emHolland'];
+  language='低地存在荷兰语与法语书写和不同省份制度；这里没有画一条全体居民都遵从的语言界线。';ls=['emHolland'];
+  if(y>=1477){people+='1477特权要求征税、战争等事项征求地方同意，不等于所有居民都有相同参政权。';ps.push('emPrivilege');}
+  if(id==='holland-late'&&y>=1477){language='1477年3月14日荷兰/泽兰特权要求行政采用荷兰语而非原先的法语，保留海牙地方机关。这是行政文书规定，不是全体居民的口语普查。';ls=['emPrivilege'];}
+ }
+ if(id==='florence-late'){
+  people=y>=1494?'大议会的公民资格依据本人或父系祖先既往参政记录；共和国并非全体居民普选，美第奇影响也不等于人人都是家族成员。':'共和国公职、参政家族及其他居民身份不同；美第奇通过网络形成优势，不是全体居民组成一个王朝族群。';ps=['emFlorence','emCosimo'];
+ }
+ if(id==='granada-late'){
+  people=y<1461?'尚未把1461较晚铺面文书倒填成本年的居民实录；纳斯里德王朝名称不能充当全城人口标签。':y<1492?'1461城市文书记录染匠集市铺面买卖、点心业主Faraŷ b. Sālim与买方Muʾmina，体现商业、财产和女性权利，是具体个案而非居民统计。':'1492政权变化不表示城市居民整体更换祖源；此前1461铺面文书可见城市商业与财产关系。后续改宗及不同社群处境尚需细化。';if(y>=1461){ps=['emGranadaDeeds'];language='1461原件是阿拉伯文，所链接为现代西班牙语译本；译文语言不冒充当年的口语，单份契约也不能统计全城语言比例。';ls=['emGranadaDeeds'];}
+ }
+ if(id==='castile-crown'&&y>=1492){people='1492年3月31日敕令针对犹太教社群，引发改宗、迁离等不同处境；命令不是每名居民已离开的记录，也不是一种人种消失。';ps=['emExpulsion'];}
+ if(id==='aragon-crown'&&y>=1492){people='赫罗纳1492年4月20日议事簿收到驱逐通知，要求不改宗者限期离开；它说明具体社群的法律处境，不证明王冠居民都属于单一族群。';ps=['emGirona'];}
+ if(id==='portugal-late'&&y>=1515){people='葡萄牙1496年12月5日另有驱逐犹太人与穆斯林敕令原件目录；不把1492西班牙法律直接搬来，也不据目录虚填受影响人数。';ps=['emPortugalDecree'];}
+ if(id==='navarre-late'&&y>=1515){people='1513年总督宣誓维护王国fueros、代表宣誓效忠；征服与1515王冠归属改变，不使居民的地方法律身份整体消失。';ps=['emNavarre'];language='本批次尚无可用于画巴斯克语与罗曼语居民界线的同期证据；Pamplona/Iruña是地名对照，不是人口比例。';}
+ if(id==='genoa-late'&&y===1517){people='1517奥塔维亚诺因热那亚商人未获法国公民权、影响贸易而拒绝财政援助；法国领主权没有使商人自动拥有法国臣民/公民待遇。';ps=['emGenoaOttaviano'];}
+ return {people,language,peopleSources:ps,languageSources:ls};
+}
+export const earlyModernFrames:PartitionFrame[]=states.map(s=>{
+ const y=s.year;
+ const cells=s.realms as Record<string,{ruler:string;status:string}>;
+ const realms:PartitionRealm[]=cores.map(c=>{
+  const anchor=spatial[c.id],cell=cells[c.id],community=earlyModernCommunity(c.id,y);
+  let color=anchor.color;
+  if(c.id==='burgundy-duchy'&&y>=1477||['milan-late','genoa-late'].includes(c.id)&&y>=1515)color=spatial['west-francia'].color;
+  if(c.id==='granada-late'&&y>=1492||c.id==='navarre-late'&&y>=1515)color=spatial['castile-crown'].color;
+  return {id:c.id,name:c.id==='granada-late'?(y<1492?'纳斯里德格拉纳达：竞争与地域':'格拉纳达：卡斯蒂利亚王冠下的地域'):c.name,
+   ruler:cell.ruler,status:cell.status,dates:s.moment,color,coords:anchor.coords,bounds:anchor.bounds,
+   geography:c.geography,parts:c.parts,people:community.people,language:community.language,
+   places:c.cities.map(p=>[p.id,p.id==='wittenberg'?'维滕贝格：块外萨克森比较':p.name] as [string,string])};
+ });
+ return {year:y as PartitionFrame['year'],title:`${y}年：${s.event}`,treaty:s.event,eventDate:s.moment,summary:s.summary,change:s.change,realms,reading:earlyModernReading,
+  note:'本阶段仅展开西欧、低地、伊比利亚与意大利21处固定阅读核心，不能当作完整欧洲疆界。包络沿用地理定位，政治状态逐节点独立填写；颜色联系不表示不同王冠已合并。东欧、北欧、奥斯曼及其他未展开地区仍有政权与居民；年度驻军、村镇辖区和语言分布尚未核齐。',
+  focusPlaces:s.focus.map(([placeId,label])=>({placeId,label})),sources:Object.values(earlyModernSources),relationships:[
+   {title:'先认三条线：海峡、比利牛斯、阿尔卑斯',text:'从伦敦跨海峡找巴黎，再向南找比利牛斯两侧的伊比利亚王冠；向东越阿尔卑斯进入米兰。分别点击城市看年末治理，而不是只记一整块颜色。',realmIds:['england','west-francia','castile-crown','aragon-crown','milan-late']},
+   {title:'勃艮第遗产：第戎与四处低地',text:y<1477?'同一个公爵可以兼有多个伯国和公国头衔；第戎与低地不是由虚构走廊相连的一块国土。':'1477以后第戎本部归法国控制，低地继承、城市特权及摄政另有程序；哈布斯堡婚姻没有取消各省制度。',realmIds:['burgundy-duchy','flanders','brabant-late','holland-late','hainaut-late']},
+   {title:'伊比利亚：婚姻、王冠、征服三种关系',text:y<1477?'1469婚姻发生时恩里克四世与胡安二世仍各自在位，不能提前画一个统一西班牙。':'阿拉贡与卡斯蒂利亚各有组成地域；格拉纳达1492交城，纳瓦拉1512占领、1513宣誓、1515王冠调整分别看。',realmIds:['castile-crown','aragon-crown','portugal-late','navarre-late','granada-late']},
+   {title:'意大利：共和国、公爵与两个王国',text:'米兰公爵、佛罗伦萨家族主导、威尼斯总督、热那亚外来领主并非一种制度；那不勒斯与西西里同君主时仍分属不同王国。罗马在其他地域块外作教宗比较。',realmIds:['milan-late','florence-late','venice-late','genoa-late','south-italy','sicily','italy']},
+  ]};
+});

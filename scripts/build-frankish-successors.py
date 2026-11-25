@@ -1,4 +1,4 @@
-"""Reproducible regional reading envelopes for 900–1453; NOT annual borders.
+"""Reproducible regional reading envelopes for 900–1517; NOT annual borders.
 Original editorial coordinates with public-domain Natural Earth modern land clipping.
 See docs/frankish-successors.md. No historical map pixels or traced vectors used.
 """
@@ -172,6 +172,18 @@ for year in [900,911,919,925,936,951,955,962,965,973,983,987,996,1000,1002,1014,
         for id,xy in [('milan-late',(9.19,45.46)),('milan-late',(9.16,45.18)),('florence-late',(11.25,43.77)),('florence-late',(11.0952,43.88)),('genoa-late',(8.93,44.41)),('venice-late',(11.88,45.41))]:assert realms[id].covers(Point(xy)),(year,id,xy)
         assert venice_late.distance(Point(12.34,45.43))<.10,(year,'Natural Earth50m omits lagoon islands; Venice point unchanged')
         for xy in [(10.4,43.72),(10.5,43.84),(10.31,43.55),(10.99,45.44),(10.21,45.54),(12.06,43.54)]:assert not any(g.covers(Point(xy)) for g in italy_late_regions.values()),(year,'Italian comparison outside new cores',xy)
+# New stage reuses geographic reading cores only, never neighboring political states.
+early_cores=json.loads((ROOT/'src/europe/early-modern-cores.json').read_text(encoding='utf-8'))
+early_states=json.loads((ROOT/'src/europe/early-modern-states.json').read_text(encoding='utf-8'))
+anchors={f['properties']['id']:f['geometry'] for f in features if f['properties']['year']==1453}
+for state in early_states:
+    year=state['year']
+    assert set(state['realms'])=={c['id'] for c in early_cores}
+    shapes={c['id']:shape(anchors[c['id']]) for c in early_cores}
+    for i,(rid,g) in enumerate(shapes.items()):
+        assert g.is_valid and not g.is_empty,(year,rid)
+        for other,h in list(shapes.items())[i+1:]:assert g.intersection(h).area<1e-7,(year,rid,other)
+        features.append({'type':'Feature','properties':{'year':year,'id':rid,'precision':'schematic','spatialScope':'regional-context','source':'Original fixed geographic reading cores; independently dated political matrix. See docs/early-modern.md','note':'Not annual control, ethnic boundaries, or full Europe. Shared geometry never asserts unchanged frontiers. Modern coastline.'},'geometry':anchors[rid]})
 output=ROOT/'src/europe/frankish-successor-geometry.json'
 output.write_text(json.dumps({'type':'FeatureCollection','features':features},ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 print(f'{len(features)} valid non-overlapping regional envelopes; representative inclusion/exclusion checks passed')
