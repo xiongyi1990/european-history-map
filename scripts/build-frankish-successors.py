@@ -174,16 +174,23 @@ for year in [900,911,919,925,936,951,955,962,965,973,983,987,996,1000,1002,1014,
         for xy in [(10.4,43.72),(10.5,43.84),(10.31,43.55),(10.99,45.44),(10.21,45.54),(12.06,43.54)]:assert not any(g.covers(Point(xy)) for g in italy_late_regions.values()),(year,'Italian comparison outside new cores',xy)
 # New stage reuses geographic reading cores only, never neighboring political states.
 early_cores=json.loads((ROOT/'src/europe/early-modern-cores.json').read_text(encoding='utf-8'))
+western_ids={c['id'] for c in early_cores}
+expansion_cores=json.loads((ROOT/'src/europe/early-modern-expansion-cores.json').read_text(encoding='utf-8'))
+expansion_ids={c['id'] for c in expansion_cores}
+assert not western_ids.intersection(expansion_ids)
+early_cores+=expansion_cores
+expansion_states={s['year']:s for s in json.loads((ROOT/'src/europe/early-modern-expansion-states.json').read_text(encoding='utf-8'))}
 early_states=json.loads((ROOT/'src/europe/early-modern-states.json').read_text(encoding='utf-8'))
 anchors={f['properties']['id']:f['geometry'] for f in features if f['properties']['year']==1453}
 for state in early_states:
     year=state['year']
-    assert set(state['realms'])=={c['id'] for c in early_cores}
+    assert set(state['realms'])==western_ids
+    assert set(expansion_states[year]['realms'])==expansion_ids
     shapes={c['id']:shape(anchors[c['id']]) for c in early_cores}
     for i,(rid,g) in enumerate(shapes.items()):
         assert g.is_valid and not g.is_empty,(year,rid)
         for other,h in list(shapes.items())[i+1:]:assert g.intersection(h).area<1e-7,(year,rid,other)
-        features.append({'type':'Feature','properties':{'year':year,'id':rid,'precision':'schematic','spatialScope':'regional-context','source':'Original fixed geographic reading cores; independently dated political matrix. See docs/early-modern.md','note':'Not annual control, ethnic boundaries, or full Europe. Shared geometry never asserts unchanged frontiers. Modern coastline.'},'geometry':anchors[rid]})
+        features.append({'type':'Feature','properties':{'year':year,'id':rid,'precision':'schematic','spatialScope':'regional-context','source':('Original fixed northern/central/eastern reading cores; independently dated political matrix. See docs/early-modern-expansion.md' if rid in expansion_ids else 'Original fixed geographic reading cores; independently dated political matrix. See docs/early-modern.md'),'note':'Not annual control, ethnic boundaries, or full Europe. Shared geometry never asserts unchanged frontiers. Modern coastline.'},'geometry':anchors[rid]})
 output=ROOT/'src/europe/frankish-successor-geometry.json'
 output.write_text(json.dumps({'type':'FeatureCollection','features':features},ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 print(f'{len(features)} valid non-overlapping regional envelopes; representative inclusion/exclusion checks passed')

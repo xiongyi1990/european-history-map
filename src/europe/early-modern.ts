@@ -1,3 +1,5 @@
+import {earlyModernExpansionRealms,expansionReading} from './early-modern-expansion';
+import {earlyModernExpansionSources} from './early-modern-expansion-sources';
 import cores from './early-modern-cores.json';
 import states from './early-modern-states.json';
 import {medievalTransitionFrames} from './medieval-transition';
@@ -9,7 +11,7 @@ export const earlyModernYears=states.map(s=>s.year);
 export const earlyModernReading:ReadingReference[]=[
  {chapter:209,pages:[1811,1811],note:'实读此页的维滕贝格与1517线索；钉门叙事另以博物馆研究保留争论。'},
  {chapter:209,pages:[1815,1815],note:'印刷与1519帝选是阅读背景，不将后来的皇帝头衔提前到1517。'},
- {chapter:212,pages:[1835,1836],note:'1835仅实读查理帝国图题，未据图描界；1836的意大利战争与后续帝选据独立材料分期。'},
+ {chapter:212,pages:[1835,1836],note:'前批只提取1835图题，本批已查看原图：1519—1555总题还含1526、1556及1555分期，不能当1517单年疆界；1836战争与帝选另据独立材料，未照描边界。'},
 ];
 const spatial=Object.fromEntries(medievalTransitionFrames.find(f=>f.year===1453)!.realms.map(r=>[r.id,r]));
 /** Only spatial anchors are reused. Every political cell comes from the explicit dated matrix. */
@@ -50,9 +52,24 @@ export const earlyModernFrames:PartitionFrame[]=states.map(s=>{
    geography:c.geography,parts:c.parts,people:community.people,language:community.language,
    places:c.cities.map(p=>[p.id,p.id==='wittenberg'?'维滕贝格：块外萨克森比较':p.name] as [string,string])};
  });
- return {year:y as PartitionFrame['year'],title:`${y}年：${s.event}`,treaty:s.event,eventDate:s.moment,summary:s.summary,change:s.change,realms,reading:earlyModernReading,
-  note:'本阶段仅展开西欧、低地、伊比利亚与意大利21处固定阅读核心，不能当作完整欧洲疆界。包络沿用地理定位，政治状态逐节点独立填写；颜色联系不表示不同王冠已合并。东欧、北欧、奥斯曼及其他未展开地区仍有政权与居民；年度驻军、村镇辖区和语言分布尚未核齐。',
-  focusPlaces:s.focus.map(([placeId,label])=>({placeId,label})),sources:Object.values(earlyModernSources),relationships:[
+ realms.push(...earlyModernExpansionRealms(y,s.moment));
+ return {year:y as PartitionFrame['year'],title:`${y}年：${s.event}`,treaty:s.event,eventDate:s.moment,summary:s.summary,change:s.change,realms,reading:[...earlyModernReading,...expansionReading],
+  note:'本阶段展开西欧、低地、伊比利亚、意大利及新增北欧/中东欧/莫斯科/奥斯曼海峡共30处固定阅读核心，不能当作完整欧洲疆界。包络只作地理定位，政治状态逐节点独立填写；颜色联系不表示不同王冠合并。巴尔干其他地方政权、完整北方与海外属地、年度驻军和语言分布仍待补齐。',
+  focusPlaces:[...s.focus.map(([placeId,label])=>({placeId,label})),...({
+ 1455:[['bergen','卑尔根：1455港城暴力'],['prague','布拉格：与匈牙利同人异名']],
+ 1461:[['stockholm','斯德哥尔摩：三王国同君主'],['moscow','莫斯科：瓦西里二世仍在位']],
+ 1469:[['vilnius','维尔纽斯：1468司法规范'],['prague','布拉格：竞争王号与实控']],
+ 1477:[['uppsala','乌普萨拉：1477开课'],['novgorod','诺夫哥罗德：1478归并尚未完成']],
+ 1485:[['tver','特维尔：莫斯科控制与地方层次'],['stockholm','斯德哥尔摩：老斯滕摄政']],
+ 1492:[['krakow','克拉科夫：约翰一世继位'],['vilnius','维尔纽斯：另一位继承者亚历山大']],
+ 1494:[['prague','布拉格：与布达同一国王'],['buda','布达：同人兼两个王冠']],
+ 1515:[['buda','布达：婚约不等于并吞'],['copenhagen','哥本哈根：丹挪国王与印刷证据']],
+ 1517:[['stockholm','斯德哥尔摩：11月城市议事簿'],['byzantium','君士坦丁堡：塞利姆与块外埃及']]
+ } as Record<number,string[][]>)[y].map(([placeId,label])=>({placeId,label}))],sources:[...Object.values(earlyModernSources),...Object.values(earlyModernExpansionSources)],relationships:[
+   {title:'北方三王国：国王与摄政不是同一层',text:'先从哥本哈根跨海找奥斯陆，再找斯德哥尔摩与乌普萨拉。1461三国同君主，1469瑞典卡尔复位，斯图雷两代摄政又与丹挪国王不同；斯堪尼亚、芬兰与海外岛屿还各有制度和边界。',realmIds:['denmark-late','norway-late','sweden-late']},
+   {title:'中东欧四王冠：同人异名与分开继位',text:'克拉科夫与维尔纽斯、布拉格与布达分别定位。1492波兰/立陶宛由不同兄弟继位，波希米亚/匈牙利反由同一人兼王；1515婚约不使哈布斯堡立即吞并两个王国。',realmIds:['poland','lithuania','bohemia','hungary']},
+   {title:'东部扩张：海峡核心与块外城市',text:'莫斯科西北的诺夫哥罗德1478、特维尔1485、普斯科夫1510分别变化；这些点不因链接就已属莫斯科。君士坦丁堡、埃迪尔内和布尔萨在海峡两侧，1517新增埃及范围没有被这块海峡包络覆盖。',realmIds:['moscow-rus','straits']},
+
    {title:'先认三条线：海峡、比利牛斯、阿尔卑斯',text:'从伦敦跨海峡找巴黎，再向南找比利牛斯两侧的伊比利亚王冠；向东越阿尔卑斯进入米兰。分别点击城市看年末治理，而不是只记一整块颜色。',realmIds:['england','west-francia','castile-crown','aragon-crown','milan-late']},
    {title:'勃艮第遗产：第戎与四处低地',text:y<1477?'同一个公爵可以兼有多个伯国和公国头衔；第戎与低地不是由虚构走廊相连的一块国土。':'1477以后第戎本部归法国控制，低地继承、城市特权及摄政另有程序；哈布斯堡婚姻没有取消各省制度。',realmIds:['burgundy-duchy','flanders','brabant-late','holland-late','hainaut-late']},
    {title:'伊比利亚：婚姻、王冠、征服三种关系',text:y<1477?'1469婚姻发生时恩里克四世与胡安二世仍各自在位，不能提前画一个统一西班牙。':'阿拉贡与卡斯蒂利亚各有组成地域；格拉纳达1492交城，纳瓦拉1512占领、1513宣誓、1515王冠调整分别看。',realmIds:['castile-crown','aragon-crown','portugal-late','navarre-late','granada-late']},

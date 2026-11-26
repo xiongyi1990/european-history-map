@@ -8,9 +8,21 @@ vi.setConfig({testTimeout:20000});
 afterEach(()=>{cleanup();vi.unstubAllGlobals();history.replaceState(null,'','/')});
 const start=(url:string)=>{vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({type:'FeatureCollection',features:[]})})));history.replaceState(null,'',url);render(<EuropeApp/>);const menu=screen.queryByRole('button',{name:'打开探索面板'});if(menu?.getAttribute('aria-expanded')==='false')fireEvent.click(menu);};
 describe('early modern novice reading flow',()=>{
+ it('opens the1517 Swedish city document with a regent and two different November decisions',async()=>{
+  start('/?year=1517&view=partitions&kingdom=sweden-late');expect(screen.getByText('小斯滕·斯图雷，摄政')).toBeTruthy();
+  fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/斯德哥尔摩：11月城市议事簿/}));
+  expect(location.search).toContain('place=stockholm');expect(screen.getByText(/11月14日城市议事簿记录/)).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'← 返回 1517 年王朝与意大利战争'}));expect(screen.getByText('小斯滕·斯图雷，摄政')).toBeTruthy();await act(async()=>{});
+ });
+ it('opens1477 Novgorod as a comparison and retains its pre1478 situation when returning',async()=>{
+  start('/?year=1477&view=partitions&kingdom=moscow-rus');
+  fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/诺夫哥罗德：1478归并尚未完成/}));
+  expect(location.search).toContain('place=novgorod');expect(screen.getByText(/秋季受莫斯科军队围攻/)).toBeTruthy();expect(screen.queryByText(/本次地域示意归入/)).toBeNull();
+  fireEvent.click(screen.getByRole('button',{name:'← 返回 1477 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=moscow-rus');await act(async()=>{});
+ });
  it('enters the new stage and preserves the 1469 marriage city context when returning',async()=>{
   start('/?year=1453&view=partitions');fireEvent.click(screen.getByRole('button',{name:'1455—1517 王朝与战争'}));
-  expect(location.search).toContain('year=1455');expect(screen.getByTestId('new-stage-areas').textContent?.split(',')).toHaveLength(21);
+  expect(location.search).toContain('year=1455');expect(screen.getByTestId('new-stage-areas').textContent?.split(',')).toHaveLength(30);
   fireEvent.change(screen.getByRole('combobox',{name:'跳转王朝与战争年份'}),{target:{value:'1469'}});
   fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/巴利亚多利德：1469婚姻/}));
   expect(location.search).toContain('place=valladolid');expect(screen.getByText(/年底卡斯蒂利亚仍由恩里克四世/)).toBeTruthy();

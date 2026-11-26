@@ -1,0 +1,267 @@
+[
+  {
+    "id": "denmark-late",
+    "name": "丹麦王国：半岛、岛屿与东岸",
+    "geography": "北海和波罗的海之间，以哥本哈根定位；斯堪尼亚在厄勒海峡东岸，不能套今天丹麦国界。",
+    "parts": [
+      "日德兰、西兰及菲英等岛屿方向",
+      "斯堪尼亚阅读核心；哈兰、布莱金厄等边缘未完整复原",
+      "石勒苏益格与荷尔斯泰因属于不同制度层次；海外据点另看"
+    ],
+    "cities": [
+      {
+        "id": "copenhagen",
+        "name": "哥本哈根",
+        "displayName": "København / Copenhagen",
+        "location": "西兰岛东岸，隔厄勒海峡面对斯堪尼亚；今天丹麦哥本哈根。"
+      }
+    ],
+    "sources": [
+      "emNorthChristianI",
+      "emNorthHans",
+      "emNorthChristianII",
+      "emNorthSkane"
+    ]
+  },
+  {
+    "id": "norway-late",
+    "name": "挪威王国：西海岸与南部",
+    "geography": "斯堪的纳维亚西侧，卑尔根在西海岸，奥斯陆在南部峡湾；本核心未画出完整北方和海外属地。",
+    "parts": [
+      "卑尔根及布吕根贸易港区",
+      "奥斯陆与南部峡湾、尼达罗斯的教会和王冠联系",
+      "冰岛、法罗及其他海外关系另列；奥克尼/设得兰抵押分期看"
+    ],
+    "cities": [
+      {
+        "id": "oslo",
+        "name": "奥斯陆",
+        "displayName": "Oslo",
+        "location": "挪威南部奥斯陆峡湾北端；不能与更西面的卑尔根合成同城。"
+      },
+      {
+        "id": "bergen",
+        "name": "卑尔根",
+        "displayName": "Bergen",
+        "location": "挪威西海岸，布吕根港区在本城；不是低地蒙斯的荷兰语同名Bergen。"
+      }
+    ],
+    "sources": [
+      "emNorthChristianI",
+      "emNorthHans",
+      "emNorthChristianII",
+      "emNorthNorway",
+      "emNorthIslands"
+    ]
+  },
+  {
+    "id": "sweden-late",
+    "name": "瑞典王国：国王、摄政与地方机构",
+    "geography": "斯堪的纳维亚东侧，以斯德哥尔摩与乌普萨拉定位；芬兰为王国东部方向，本土核心不含全部东部地域。",
+    "parts": [
+      "斯德哥尔摩及本土中南部阅读核心",
+      "乌普萨拉：教会、大学与王权仪式分别看",
+      "芬兰东部、哥特兰与边缘驻军未全部复原；不是现代瑞典国界"
+    ],
+    "cities": [
+      {
+        "id": "stockholm",
+        "name": "斯德哥尔摩",
+        "displayName": "Stockholm",
+        "location": "梅拉伦湖通往波罗的海的水道，今天瑞典斯德哥尔摩。"
+      },
+      {
+        "id": "uppsala",
+        "name": "乌普萨拉",
+        "displayName": "Uppsala",
+        "location": "斯德哥尔摩以北的现城主教座与大学；不能与更北的老乌普萨拉遗址混淆。"
+      }
+    ],
+    "sources": [
+      "emNorthKarlVIII",
+      "emNorthStenOld",
+      "emNorthStenYoung",
+      "emNorthHans",
+      "emNorthChristianII",
+      "emNorthChristianI"
+    ]
+  },
+  {
+    "id": "poland",
+    "name": "波兰王国：王冠核心",
+    "geography": "立陶宛西南、波希米亚东北，以克拉科夫定位；王冠全部地域和波罗的海沿岸未由本块完整覆盖。",
+    "parts": [
+      "克拉科夫及小波兰方向",
+      "大波兰及其他王冠地域，未逐地复原",
+      "立陶宛单列；同君主或联姻不取消各自制度"
+    ],
+    "cities": [
+      {
+        "id": "krakow",
+        "name": "克拉科夫",
+        "displayName": "Kraków / Cracow",
+        "location": "维斯瓦河上游方向，今天波兰克拉科夫；与维尔纽斯分属不同历史核心。"
+      }
+    ],
+    "sources": [
+      "emCentralPoland",
+      "emCentralLithuania",
+      "emCentralJohn",
+      "emCentralSigismund"
+    ]
+  },
+  {
+    "id": "lithuania",
+    "name": "立陶宛大公国：维尔纽斯核心",
+    "geography": "波罗的海东南内陆，以维尔纽斯定位；广阔罗斯地域与边疆不等于本核心着色范围。",
+    "parts": [
+      "维尔纽斯及特拉凯方向",
+      "大公、贵族及不同城市的法律权利",
+      "东部罗斯诸地域和与莫斯科的战线未全部复原"
+    ],
+    "cities": [
+      {
+        "id": "vilnius",
+        "name": "维尔纽斯",
+        "displayName": "Vilnius / Wilno",
+        "location": "今天立陶宛维尔纽斯；波兰语Wilno为同一城市名的对照，不是另一座城。"
+      }
+    ],
+    "sources": [
+      "emCentralLithuania",
+      "emCentralPoland",
+      "emCentralJohn",
+      "emCentralSigismund"
+    ]
+  },
+  {
+    "id": "bohemia",
+    "name": "波希米亚王冠：布拉格核心",
+    "geography": "帝国东部、匈牙利西北，以布拉格定位；摩拉维亚、西里西亚等王冠地域有不同承认与治理。",
+    "parts": [
+      "布拉格与波希米亚核心",
+      "摩拉维亚、西里西亚、卢萨蒂亚等组成联系另核",
+      "1469后竞争王号不能把布拉格同时画成马加什实际治理"
+    ],
+    "cities": [
+      {
+        "id": "prague",
+        "name": "布拉格",
+        "displayName": "Praha / Prague",
+        "location": "伏尔塔瓦河畔，今天捷克布拉格；本年不是现代捷克民族国家边界。"
+      }
+    ],
+    "sources": [
+      "emCentralBohemia",
+      "emCentralVienna",
+      "emCentralLadislaus",
+      "emCentralGeorge",
+      "emCentral1490",
+      "emCentralLouis"
+    ]
+  },
+  {
+    "id": "hungary",
+    "name": "匈牙利王国：多瑙河中心",
+    "geography": "波希米亚东南、多瑙河中游，以布达定位；不是整个现代匈牙利，更不是全部王冠边疆。",
+    "parts": [
+      "布达：多瑙河王室与城市中心",
+      "克罗地亚、特兰西瓦尼亚及其他组成地域尚未逐块展开",
+      "南方河堡与奥斯曼的驻军前线另核，王位婚姻不等于军事并吞"
+    ],
+    "cities": [
+      {
+        "id": "buda",
+        "name": "布达",
+        "displayName": "Buda",
+        "location": "多瑙河西岸，今天布达佩斯的布达一侧；与东岸佩斯分开定位。"
+      }
+    ],
+    "sources": [
+      "emCentralHungary",
+      "emCentralVienna",
+      "emCentralLadislaus",
+      "emCentralGeorge",
+      "emCentral1490",
+      "emCentralLouis"
+    ]
+  },
+  {
+    "id": "moscow-rus",
+    "name": "莫斯科大公国：中央核心与块外比较",
+    "geography": "东欧内陆的莫斯科河流域；诺夫哥罗德、特维尔与普斯科夫均为块外比较点，不因链接就已属莫斯科。",
+    "parts": [
+      "莫斯科及弗拉基米尔方向的固定阅读核心",
+      "诺夫哥罗德1478、特维尔1485、普斯科夫1510的变化在城市卡分别看",
+      "扩张后的全部北方领土与斯摩棱斯克战线未画入本核心"
+    ],
+    "cities": [
+      {
+        "id": "moscow",
+        "name": "莫斯科",
+        "displayName": "Москва / Moscow",
+        "location": "莫斯科河畔，今天俄罗斯莫斯科。"
+      },
+      {
+        "id": "novgorod",
+        "name": "大诺夫哥罗德",
+        "displayName": "Великий Новгород / Novgorod",
+        "location": "伊尔门湖北侧、沃尔霍夫河方向，在本核心之外；不是伏尔加河畔下诺夫哥罗德。"
+      },
+      {
+        "id": "tver",
+        "name": "特维尔",
+        "displayName": "Тверь / Tver",
+        "location": "伏尔加河上游，莫斯科西北的块外比较城市。"
+      },
+      {
+        "id": "pskov",
+        "name": "普斯科夫",
+        "displayName": "Псков / Pskov",
+        "location": "韦利卡亚河畔，诺夫哥罗德西南、楚德湖南侧的块外比较城市。"
+      }
+    ],
+    "sources": [
+      "emEastMoscowChronology",
+      "emEastVasilyII",
+      "emEastIvanIII",
+      "emEastTver",
+      "emEastVasilyIII"
+    ]
+  },
+  {
+    "id": "straits",
+    "name": "奥斯曼帝国：海峡核心",
+    "geography": "博斯普鲁斯与达达尼尔海峡之间，两侧以君士坦丁堡、埃迪尔内和布尔萨辨认；不是整个帝国。",
+    "parts": [
+      "君士坦丁堡：1453以后奥斯曼城市与宫廷中心",
+      "埃迪尔内在欧洲内陆、布尔萨在亚洲一侧",
+      "摩里亚1460、特拉布宗1461及1516—1517黎凡特/埃及征服属块外方向，未画成年度实控面"
+    ],
+    "cities": [
+      {
+        "id": "byzantium",
+        "name": "君士坦丁堡（今伊斯坦布尔）",
+        "displayName": "Constantinople / İstanbul",
+        "location": "博斯普鲁斯海峡南口，城市代表点在欧洲一侧。"
+      },
+      {
+        "id": "hadrianople",
+        "name": "埃迪尔内（阿德里安堡）",
+        "displayName": "Edirne / Adrianople",
+        "location": "今土耳其欧洲部分的内陆城市，位于君士坦丁堡西北。"
+      },
+      {
+        "id": "bursa",
+        "name": "布尔萨",
+        "displayName": "Bursa",
+        "location": "马尔马拉海南侧、安纳托利亚西北；不是欧洲一侧的埃迪尔内。"
+      }
+    ],
+    "sources": [
+      "emEastMehmed",
+      "emEastBayezid",
+      "emEastSelim"
+    ]
+  }
+]

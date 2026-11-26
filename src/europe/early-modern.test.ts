@@ -8,11 +8,11 @@ import {ancientPlaces} from './model';
 import {historicalDetail,historySources} from './history-details';
 
 describe('1455-1517 independently dated Western and Italian reading frames',()=>{
- it('connects nine exact moments, 21 cores and every dated city without interpolating gaps',()=>{
+ it('connects nine exact moments, 30 cores and every dated city without interpolating gaps',()=>{
   expect(earlyModernYears).toEqual([1455,1461,1469,1477,1485,1492,1494,1515,1517]);
   expect(partitionStageYears(1517)).toEqual(earlyModernYears);expect(partitionStageYears(1453)).toHaveLength(27);
   expect(cores).toHaveLength(21);expect(earlyModernDetails).toHaveLength(221);expect(earlyModernPlaces).toHaveLength(6);
-  for(const f of earlyModernFrames){expect(partitionAreas(f.year).features).toHaveLength(21);expect(f.eventDate).toContain('年末');expect(f.note).toContain('不能当作完整欧洲疆界');
+  for(const f of earlyModernFrames){expect(partitionAreas(f.year).features).toHaveLength(30);expect(f.eventDate).toContain('年末');expect(f.note).toContain('不能当作完整欧洲疆界');
    for(const id of partitionPlaceIds(f.year))expect(ancientPlaces.filter(p=>p.id===id),id).toHaveLength(1);
    for(const p of f.focusPlaces??[])expect(historicalDetail(p.placeId,f.year)?.from,p.placeId+f.year).toBe(f.year);
    for(const c of cores)for(const p of c.cities)expect(historicalDetail(p.id,f.year)?.id).toBe(`${p.id}-early-modern-${f.year}`);

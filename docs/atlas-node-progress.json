@@ -9,11 +9,11 @@
   "partialYears": 544,
   "pendingYears": 76,
   "politicalReadingYears": 128,
-  "coursePeriodRecords": 7038,
+  "coursePeriodRecords": 7182,
   "routeTopics": 22,
   "unresolvedReferenceIssues": 0,
   "allReviewed": false,
-  "inputHash": "ffbc3beef8f91063fd06cb7a348ce4b6c913df18376510987a132956d5fd5d8a",
+  "inputHash": "c786283642715dba1cef4c754fda9737d8a41ffe4772a95730d4a6399e5438d8",
   "completionRule": "All year facets and all course geographic leads need explicit review; links and record counts never imply completion",
   "duplicatePlaceIds": [],
   "referenceIssues": [],
@@ -22,7 +22,7 @@
       "id": "early-modern-1453-1815",
       "title": "1453—1815：近代王朝、宗教改革、战争与革命",
       "status": "partial",
-      "note": "2026-11-25:1455/1461/1469/1477/1485/1492/1494/1515/1517 new year-end frames,21 Western/Low Countries/Iberian/Italian cores,24 cities x9 +5 battles=221 records,6 new points.189 fixed geographic cores do not assert annual fronts. Next: same moments Eastern/Nordic/Ottoman/Balkan directions, then independently dated1479/1495/1512/1516/1519 gaps. All remain partial. See docs/early-modern.md."
+      "note": "2026-11-26:existing9 year-end moments now30 cores. Added9 northern/central/eastern cores and16 cityanchors x9=144 exactcards; total40cities x9+5battles=365. Existing2026 geometryrecords preserved by(year,id),81 fixedreadingcores added. Outside-core Novgorod/Tver/Pskov changes, Nordic regents,1492 separate successions,1517 councils and Ottoman titles distinguished. Next:same9 moments Balkan local powers; independently dated1479/1495/1512/1516/1519. Full borders/communities remain partial. See docs/early-modern-expansion.md."
     },
     {
       "id": "late-medieval-1282-1453",
@@ -13978,11 +13978,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1455",
+          "oslo-early-modern-expansion-1455",
+          "bergen-early-modern-expansion-1455",
+          "stockholm-early-modern-expansion-1455",
+          "uppsala-early-modern-expansion-1455",
+          "krakow-early-modern-expansion-1455",
+          "vilnius-early-modern-expansion-1455",
+          "prague-early-modern-expansion-1455",
+          "buda-early-modern-expansion-1455",
+          "moscow-early-modern-expansion-1455",
+          "novgorod-early-modern-expansion-1455",
+          "tver-early-modern-expansion-1455",
+          "pskov-early-modern-expansion-1455",
+          "byzantium-early-modern-expansion-1455",
+          "hadrianople-early-modern-expansion-1455",
+          "bursa-early-modern-expansion-1455",
           "paris-early-modern-1455",
           "frankfurt-early-modern-1455",
           "wittenberg-early-modern-1455",
@@ -14016,7 +14041,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1455 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1455 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14046,11 +14071,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1461",
+          "oslo-early-modern-expansion-1461",
+          "bergen-early-modern-expansion-1461",
+          "stockholm-early-modern-expansion-1461",
+          "uppsala-early-modern-expansion-1461",
+          "krakow-early-modern-expansion-1461",
+          "vilnius-early-modern-expansion-1461",
+          "prague-early-modern-expansion-1461",
+          "buda-early-modern-expansion-1461",
+          "moscow-early-modern-expansion-1461",
+          "novgorod-early-modern-expansion-1461",
+          "tver-early-modern-expansion-1461",
+          "pskov-early-modern-expansion-1461",
+          "byzantium-early-modern-expansion-1461",
+          "hadrianople-early-modern-expansion-1461",
+          "bursa-early-modern-expansion-1461",
           "paris-early-modern-1461",
           "frankfurt-early-modern-1461",
           "wittenberg-early-modern-1461",
@@ -14084,7 +14134,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1461 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1461 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14129,11 +14179,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1469",
+          "oslo-early-modern-expansion-1469",
+          "bergen-early-modern-expansion-1469",
+          "stockholm-early-modern-expansion-1469",
+          "uppsala-early-modern-expansion-1469",
+          "krakow-early-modern-expansion-1469",
+          "vilnius-early-modern-expansion-1469",
+          "prague-early-modern-expansion-1469",
+          "buda-early-modern-expansion-1469",
+          "moscow-early-modern-expansion-1469",
+          "novgorod-early-modern-expansion-1469",
+          "tver-early-modern-expansion-1469",
+          "pskov-early-modern-expansion-1469",
+          "byzantium-early-modern-expansion-1469",
+          "hadrianople-early-modern-expansion-1469",
+          "bursa-early-modern-expansion-1469",
           "paris-early-modern-1469",
           "frankfurt-early-modern-1469",
           "wittenberg-early-modern-1469",
@@ -14166,7 +14241,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1469 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1469 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14196,11 +14271,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1477",
+          "oslo-early-modern-expansion-1477",
+          "bergen-early-modern-expansion-1477",
+          "stockholm-early-modern-expansion-1477",
+          "uppsala-early-modern-expansion-1477",
+          "krakow-early-modern-expansion-1477",
+          "vilnius-early-modern-expansion-1477",
+          "prague-early-modern-expansion-1477",
+          "buda-early-modern-expansion-1477",
+          "moscow-early-modern-expansion-1477",
+          "novgorod-early-modern-expansion-1477",
+          "tver-early-modern-expansion-1477",
+          "pskov-early-modern-expansion-1477",
+          "byzantium-early-modern-expansion-1477",
+          "hadrianople-early-modern-expansion-1477",
+          "bursa-early-modern-expansion-1477",
           "paris-early-modern-1477",
           "frankfurt-early-modern-1477",
           "wittenberg-early-modern-1477",
@@ -14234,7 +14334,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1477 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1477 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14293,11 +14393,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1485",
+          "oslo-early-modern-expansion-1485",
+          "bergen-early-modern-expansion-1485",
+          "stockholm-early-modern-expansion-1485",
+          "uppsala-early-modern-expansion-1485",
+          "krakow-early-modern-expansion-1485",
+          "vilnius-early-modern-expansion-1485",
+          "prague-early-modern-expansion-1485",
+          "buda-early-modern-expansion-1485",
+          "moscow-early-modern-expansion-1485",
+          "novgorod-early-modern-expansion-1485",
+          "tver-early-modern-expansion-1485",
+          "pskov-early-modern-expansion-1485",
+          "byzantium-early-modern-expansion-1485",
+          "hadrianople-early-modern-expansion-1485",
+          "bursa-early-modern-expansion-1485",
           "paris-early-modern-1485",
           "frankfurt-early-modern-1485",
           "wittenberg-early-modern-1485",
@@ -14331,7 +14456,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1485 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1485 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14374,11 +14499,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1492",
+          "oslo-early-modern-expansion-1492",
+          "bergen-early-modern-expansion-1492",
+          "stockholm-early-modern-expansion-1492",
+          "uppsala-early-modern-expansion-1492",
+          "krakow-early-modern-expansion-1492",
+          "vilnius-early-modern-expansion-1492",
+          "prague-early-modern-expansion-1492",
+          "buda-early-modern-expansion-1492",
+          "moscow-early-modern-expansion-1492",
+          "novgorod-early-modern-expansion-1492",
+          "tver-early-modern-expansion-1492",
+          "pskov-early-modern-expansion-1492",
+          "byzantium-early-modern-expansion-1492",
+          "hadrianople-early-modern-expansion-1492",
+          "bursa-early-modern-expansion-1492",
           "paris-early-modern-1492",
           "frankfurt-early-modern-1492",
           "wittenberg-early-modern-1492",
@@ -14412,7 +14562,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1492 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1492 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14442,11 +14592,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1494",
+          "oslo-early-modern-expansion-1494",
+          "bergen-early-modern-expansion-1494",
+          "stockholm-early-modern-expansion-1494",
+          "uppsala-early-modern-expansion-1494",
+          "krakow-early-modern-expansion-1494",
+          "vilnius-early-modern-expansion-1494",
+          "prague-early-modern-expansion-1494",
+          "buda-early-modern-expansion-1494",
+          "moscow-early-modern-expansion-1494",
+          "novgorod-early-modern-expansion-1494",
+          "tver-early-modern-expansion-1494",
+          "pskov-early-modern-expansion-1494",
+          "byzantium-early-modern-expansion-1494",
+          "hadrianople-early-modern-expansion-1494",
+          "bursa-early-modern-expansion-1494",
           "paris-early-modern-1494",
           "frankfurt-early-modern-1494",
           "wittenberg-early-modern-1494",
@@ -14479,7 +14654,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1494 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1494 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14535,11 +14710,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1515",
+          "oslo-early-modern-expansion-1515",
+          "bergen-early-modern-expansion-1515",
+          "stockholm-early-modern-expansion-1515",
+          "uppsala-early-modern-expansion-1515",
+          "krakow-early-modern-expansion-1515",
+          "vilnius-early-modern-expansion-1515",
+          "prague-early-modern-expansion-1515",
+          "buda-early-modern-expansion-1515",
+          "moscow-early-modern-expansion-1515",
+          "novgorod-early-modern-expansion-1515",
+          "tver-early-modern-expansion-1515",
+          "pskov-early-modern-expansion-1515",
+          "byzantium-early-modern-expansion-1515",
+          "hadrianople-early-modern-expansion-1515",
+          "bursa-early-modern-expansion-1515",
           "paris-early-modern-1515",
           "frankfurt-early-modern-1515",
           "wittenberg-early-modern-1515",
@@ -14573,7 +14773,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1515 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1515 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -14603,11 +14803,36 @@
             "genoa-late",
             "south-italy",
             "sicily",
-            "italy"
+            "italy",
+            "denmark-late",
+            "norway-late",
+            "sweden-late",
+            "poland",
+            "lithuania",
+            "bohemia",
+            "hungary",
+            "moscow-rus",
+            "straits"
           ],
           "precision": "reading-envelope-not-annual-control"
         },
         "exactCityRecordIds": [
+          "copenhagen-early-modern-expansion-1517",
+          "oslo-early-modern-expansion-1517",
+          "bergen-early-modern-expansion-1517",
+          "stockholm-early-modern-expansion-1517",
+          "uppsala-early-modern-expansion-1517",
+          "krakow-early-modern-expansion-1517",
+          "vilnius-early-modern-expansion-1517",
+          "prague-early-modern-expansion-1517",
+          "buda-early-modern-expansion-1517",
+          "moscow-early-modern-expansion-1517",
+          "novgorod-early-modern-expansion-1517",
+          "tver-early-modern-expansion-1517",
+          "pskov-early-modern-expansion-1517",
+          "byzantium-early-modern-expansion-1517",
+          "hadrianople-early-modern-expansion-1517",
+          "bursa-early-modern-expansion-1517",
           "paris-early-modern-1517",
           "frankfurt-early-modern-1517",
           "wittenberg-early-modern-1517",
@@ -14641,7 +14866,7 @@
       },
       "review": {
         "status": "partial",
-        "note": "2026-11-25: 1517 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md."
+        "note": "2026-11-25: 1517 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
       }
     },
     {
@@ -18456,10 +18681,10 @@
         1843
       ],
       "status": "partial",
-      "linkedEvidenceCount": 230,
+      "linkedEvidenceCount": 374,
       "review": {
         "status": "partial",
-        "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain.",
+        "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain. 2026-11-26:first actual image inspection of physical1835:1519-1555 heading plus1526 annotations,1556 partition legend and1555 colonial inset. Composite image cannot be used as1517 snapshot; no tracing or image published. Read physical1837-1838 text as later context. Full chapter audit remains partial.",
         "nodeYears": [
           1455,
           1461,
@@ -18490,10 +18715,10 @@
         1860
       ],
       "status": "partial",
-      "linkedEvidenceCount": 1,
+      "linkedEvidenceCount": 154,
       "review": {
         "status": "partial",
-        "note": "Read PDF1852-1856.1620s-1630s Danish/Swedish wars are later; not used to fill14th-15th-century control. Wider geographic leads and final community/border audit remain."
+        "note": "Read PDF1852-1856.1620s-1630s Danish/Swedish wars are later; not used to fill14th-15th-century control. Wider geographic leads and final community/border audit remain. 2026-11-26:read physical1852-1854, mainly1620s Danish intervention and later comparison; no direct1455-1517 Nordic ruler/border evidence. New nine-date states use independent sources. Whole chapter not reviewed."
       }
     },
     {
