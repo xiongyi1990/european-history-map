@@ -11,7 +11,7 @@ import progress from './atlas-progress-summary.json';
 describe('1455-1517 northern, central and eastern expansion',()=>{
  it('joins nine independent political matrices and144 exact city records without new fabricated world years',()=>{
   expect(cores).toHaveLength(9);expect(cores.flatMap(c=>c.cities)).toHaveLength(16);expect(earlyModernExpansionDetails).toHaveLength(144);
-  for(const y of earlyModernYears){expect(Object.keys(expansionState(y)!.realms)).toHaveLength(9);expect(partitionAt(y)?.realms).toHaveLength(30);expect(partitionAreas(y).features).toHaveLength(30);
+  for(const y of earlyModernYears){expect(Object.keys(expansionState(y)!.realms)).toHaveLength(9);expect(partitionAt(y)?.realms).toHaveLength(38);expect(partitionAreas(y).features).toHaveLength(38);
    for(const p of partitionAt(y)!.focusPlaces??[])expect(historicalDetail(p.placeId,y)?.from,p.placeId+y).toBe(y);
    for(const c of cores)for(const p of c.cities){expect(historicalDetail(p.id,y)?.id).toBe(`${p.id}-early-modern-expansion-${y}`);expect(partitionPlaceIds(y)).toContain(p.id);}
   }

@@ -53,14 +53,21 @@
     1450,
     1453,
     1455,
+    1456,
+    1460,
     1461,
+    1463,
     1465,
     1469,
     1477,
+    1478,
+    1479,
     1484,
     1485,
     1492,
     1494,
+    1500,
+    1501,
     1515,
     1517,
     1519,
@@ -124,39 +131,67 @@
   "yearReviews": {
     "1455": {
       "status": "partial",
-      "note": "2026-11-25: 1455 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1455 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1461": {
       "status": "partial",
-      "note": "2026-11-25: 1461 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1461 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1469": {
       "status": "partial",
-      "note": "2026-11-25: 1469 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1469 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1477": {
       "status": "partial",
-      "note": "2026-11-25: 1477 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1477 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1485": {
       "status": "partial",
-      "note": "2026-11-25: 1485 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1485 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1492": {
       "status": "partial",
-      "note": "2026-11-25: 1492 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1492 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1494": {
       "status": "partial",
-      "note": "2026-11-25: 1494 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1494 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1515": {
       "status": "partial",
-      "note": "2026-11-25: 1515 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1515 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
     },
     "1517": {
       "status": "partial",
-      "note": "2026-11-25: 1517 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-25: 1517 year-end independently checked in a 9-moment/21-core Western/Low Countries/Iberian/Italian framework; 24 city anchors and 5 event cards across batch. Titles, legal sovereignty, regency and dated social documents are separated. Eastern/Nordic/Ottoman directions, full boundaries, yearly garrisons and complete communities/languages remain unreviewed. See docs/early-modern.md. 2026-11-26:nine additional northern/central/eastern cores with independently dated81 political cells;16 existing city anchors x9=144 exact cards, three Rus comparison cities do not imply core membership. Total30 cores/40 cities; Balkan local powers, northern/overseas extents, yearly control, complete communities and novice-wide final audit remain partial. See docs/early-modern-expansion.md. 2026-11-28:Balkan batch adds8 fixed reading cores/19cityanchors x9=171 exactcards and8 localeventcards. Total38cores/59cities; Bosnia mixed Jajce-Hungarian/Bobovac-Ottoman,1455 Serbian split,Morea/Venetian ports,Kruja1466 and separate coast handovers,1477 Wallachian succession,1517 Moldavian minority and lost ports distinguished. Chilia1455/1461 control remains unknown. No annual borders/social completion. See docs/early-modern-balkans.md."
+    },
+    "1456": {
+      "status": "partial",
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+    },
+    "1460": {
+      "status": "partial",
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+    },
+    "1463": {
+      "status": "partial",
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+    },
+    "1478": {
+      "status": "partial",
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+    },
+    "1479": {
+      "status": "partial",
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+    },
+    "1500": {
+      "status": "partial",
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+    },
+    "1501": {
+      "status": "partial",
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
     }
   },
   "chapterReviews": {
@@ -238,7 +273,18 @@
     },
     "206": {
       "status": "partial",
-      "note": "Read physical PDF1757,1758,1759,1760,1761,1764. Distinguish1369 personal conversion,1439 church agreement,1453 siege and continuing Morea/Trebizond. These pages contain no direct Kosovo/Nicopolis/Varna or Bosnia annual sequence. Wider chapter and social/boundary review remain. Read physical1757,1759-1768 this batch:1761 explicitly locates Mistra west of Sparta. Do not use1764 broad Balkan-conquest wording to annex1453 Morea or Wallachia. Nine local points and27 moments supplement independent academic/archival evidence; precise frontiers and full communities audit remain. Re-read physical1759/1760/1761/1764 on2026-11-18. Added Albania and central Moldavia at27 existing moments using independent sources;1764 is broad context only, not direct local chronology. Three Venetian city handovers,1444 alliance,1451 garrison,1435 Moldavian division and1453 future homage distinguished. Precise frontiers/full social review remain partial. Re-read1764 on2026-11-19; broad regional wording does not annex the lowerDanube/Dniester ports. Khotyn local faction,Chilia garrison and1484 two-port chronology checked independently. Wide audit remains partial."
+      "note": "Read physical PDF1757,1758,1759,1760,1761,1764. Distinguish1369 personal conversion,1439 church agreement,1453 siege and continuing Morea/Trebizond. These pages contain no direct Kosovo/Nicopolis/Varna or Bosnia annual sequence. Wider chapter and social/boundary review remain. Read physical1757,1759-1768 this batch:1761 explicitly locates Mistra west of Sparta. Do not use1764 broad Balkan-conquest wording to annex1453 Morea or Wallachia. Nine local points and27 moments supplement independent academic/archival evidence; precise frontiers and full communities audit remain. Re-read physical1759/1760/1761/1764 on2026-11-18. Added Albania and central Moldavia at27 existing moments using independent sources;1764 is broad context only, not direct local chronology. Three Venetian city handovers,1444 alliance,1451 garrison,1435 Moldavian division and1453 future homage distinguished. Precise frontiers/full social review remain partial. Re-read1764 on2026-11-19; broad regional wording does not annex the lowerDanube/Dniester ports. Khotyn local faction,Chilia garrison and1484 two-port chronology checked independently. Wide audit remains partial. 2026-11-28:reread physical1759/1760/1761/1764/1765/1766 text. Only1761 and1764 node references; broad conquest wording checked against independent1459/1460/1463 and coastal handovers. No course image inspection this batch; chapter and full social/frontier audit remain partial.",
+      "nodeYears": [
+        1455,
+        1461,
+        1469,
+        1477,
+        1485,
+        1492,
+        1494,
+        1515,
+        1517
+      ]
     },
     "205": {
       "status": "partial",
@@ -288,7 +334,7 @@
       "id": "early-modern-1453-1815",
       "title": "1453—1815：近代王朝、宗教改革、战争与革命",
       "status": "partial",
-      "note": "2026-11-26:existing9 year-end moments now30 cores. Added9 northern/central/eastern cores and16 cityanchors x9=144 exactcards; total40cities x9+5battles=365. Existing2026 geometryrecords preserved by(year,id),81 fixedreadingcores added. Outside-core Novgorod/Tver/Pskov changes, Nordic regents,1492 separate successions,1517 councils and Ottoman titles distinguished. Next:same9 moments Balkan local powers; independently dated1479/1495/1512/1516/1519. Full borders/communities remain partial. See docs/early-modern-expansion.md."
+      "note": "2026-11-28:nine year-end moments now38cores/59cityanchors; Balkan171exact citycards plus8localmoments, stage544records. Local1479 is not a Europe-wide frame. Next independently dated1479/1495/1512/1516/1519 with interregional matrices; remaining local powers, full borders, communities and old/modern audits remain partial. See docs/early-modern-balkans.md."
     },
     {
       "id": "late-medieval-1282-1453",

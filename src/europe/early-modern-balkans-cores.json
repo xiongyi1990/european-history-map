@@ -1,0 +1,256 @@
+[
+  {
+    "id": "serbia-late",
+    "name": "塞尔维亚地域：摩拉瓦与多瑙河分层",
+    "geography": "多瑙河南侧、摩拉瓦河方向；斯梅代雷沃在北，克鲁舍瓦茨更南，贝尔格莱德在包络外。",
+    "parts": [
+      "斯梅代雷沃：1455尚存地方公领，1459后奥斯曼",
+      "克鲁舍瓦茨：1454—1455战后已为奥斯曼城市",
+      "贝尔格莱德为匈牙利边防比较点，直至本阶段结束仍不同属"
+    ],
+    "cities": [
+      {
+        "id": "smederevo",
+        "name": "斯梅代雷沃",
+        "displayName": "Smederevo / Semendria / 斯梅德雷沃",
+        "location": "今塞尔维亚斯梅代雷沃，多瑙河畔、贝尔格莱德以东。"
+      },
+      {
+        "id": "krusevac",
+        "name": "克鲁舍瓦茨",
+        "displayName": "Kruševac / Krusevac / 拉扎里察",
+        "location": "今塞尔维亚克鲁舍瓦茨，西摩拉瓦河方向的内陆城市。"
+      },
+      {
+        "id": "belgrade",
+        "name": "贝尔格莱德",
+        "displayName": "Belgrade / Beograd / Nándorfehérvár",
+        "location": "今塞尔维亚首都，多瑙河与萨瓦河交汇；本阶段是匈牙利边防城市。"
+      }
+    ],
+    "sources": [
+      "emBalkanBrankovic",
+      "emBalkanSmederevo",
+      "emBalkanKrusevac",
+      "emBalkanBelgrade"
+    ]
+  },
+  {
+    "id": "bosnia-late",
+    "name": "波斯尼亚地域：王国、奥斯曼与匈牙利据点",
+    "geography": "萨瓦河以南的山地；博博瓦茨与亚伊采分别看，1463之后不再有一块统一的王国实控面。",
+    "parts": [
+      "博博瓦茨：王城、1463年5月奥斯曼攻占",
+      "亚伊采：1463年底匈牙利夺回，此后纳入边防体系",
+      "黑塞哥维那、各地方领主与边堡未全部复原；王号不等于实控"
+    ],
+    "cities": [
+      {
+        "id": "bobovac",
+        "name": "博博瓦茨王城遗址",
+        "displayName": "Bobovac / 博博瓦茨",
+        "location": "今波黑博博瓦茨山地王城遗址；代表点不能代替完整城防范围。"
+      },
+      {
+        "id": "jajce",
+        "name": "亚伊采",
+        "displayName": "Jajce / 亚伊策",
+        "location": "今波黑亚伊采，弗尔巴斯河与普利瓦河交汇方向；与更东的博博瓦茨分开。"
+      }
+    ],
+    "sources": [
+      "emBalkanThomas",
+      "emBalkanStephen",
+      "emBalkanBobovac",
+      "emBalkanJajce",
+      "emBalkanJajceSite"
+    ]
+  },
+  {
+    "id": "morea-late",
+    "name": "摩里亚地域：米斯特拉与沿海城市",
+    "geography": "伯罗奔尼撒半岛；米斯特拉在斯巴达以西，科林斯在东北地峡，莫东在西南海岸。",
+    "parts": [
+      "米斯特拉中央地域；1455德米特里奥斯与托马斯的辖地有别",
+      "科林斯1458、米斯特拉1460分别变化；抵抗尾声不一",
+      "莫东港口至1500仍威尼斯，作为固定中央包络外比较"
+    ],
+    "cities": [
+      {
+        "id": "mystras",
+        "name": "米斯特拉（米斯特拉斯）",
+        "displayName": "Mystras / Mistra / Mistras",
+        "location": "今希腊伯罗奔尼撒，斯巴达以西约7公里的米斯特拉遗址。"
+      },
+      {
+        "id": "acorinth",
+        "name": "科林斯卫城",
+        "displayName": "Acrocorinth / Akrokorinthos / 阿克罗科林斯",
+        "location": "今希腊科林斯以南的卫城山，不是整条地峡或现代城区的同一点。"
+      },
+      {
+        "id": "methoni",
+        "name": "莫东（今迈索尼）",
+        "displayName": "Modon / Methoni / 迈索尼",
+        "location": "今希腊麦西尼亚西南角迈索尼，威尼斯文献Modon／莫东。"
+      }
+    ],
+    "sources": [
+      "emBalkanIOS",
+      "emBalkanMistra",
+      "emBalkanCorinth",
+      "southMethoni",
+      "emBalkanSalmenikon"
+    ]
+  },
+  {
+    "id": "albania-late",
+    "name": "阿尔巴尼亚地域：克鲁亚及沿海比较",
+    "geography": "亚得里亚海东岸；克鲁亚为内陆山城，都拉斯、莱什与斯库台逐点比较，不套现代阿尔巴尼亚国界。",
+    "parts": [
+      "克鲁亚：斯坎德培地方领地、那不勒斯驻堡、1466威尼斯接堡分层",
+      "克鲁亚及莱什城1478、斯库台1479、都拉斯1501分别变化",
+      "莱什岛1506不同于莱什城；联盟不是统一国家"
+    ],
+    "cities": [
+      {
+        "id": "kruja",
+        "name": "克鲁亚",
+        "displayName": "Krujë / Kruja / Kruje",
+        "location": "今阿尔巴尼亚克鲁亚内陆山城，不能代替全部沿海城市。"
+      },
+      {
+        "id": "durres",
+        "name": "都拉斯",
+        "displayName": "Durrës / Durres / Durazzo",
+        "location": "今阿尔巴尼亚都拉斯海港，Durrës／Durazzo为同城异名。"
+      },
+      {
+        "id": "shkoder",
+        "name": "斯库台",
+        "displayName": "Shkodër / Shkoder / Skadar",
+        "location": "今阿尔巴尼亚北部斯库台湖附近，Shkodër／Scutari为异名。"
+      },
+      {
+        "id": "lezhe",
+        "name": "莱什",
+        "displayName": "Lezhë / Lezhe / Alessio",
+        "location": "今阿尔巴尼亚莱什城，Lezhë／Alessio；与海岸莱什岛分开。"
+      }
+    ],
+    "sources": [
+      "emBalkanIOS",
+      "emBalkanKruja",
+      "emBalkanMeksi",
+      "emBalkanCoasts"
+    ]
+  },
+  {
+    "id": "wallachia-late",
+    "name": "瓦拉几亚公国：阿尔杰什与特尔戈维什泰",
+    "geography": "喀尔巴阡山南、多瑙河北；不能与河东的摩尔达维亚合成一个当时的国家。",
+    "parts": [
+      "库尔泰亚德阿尔杰什：宗教与王公文化地点",
+      "特尔戈维什泰：王公宫廷方向，不宣称君主每年常驻",
+      "奥斯曼纳贡、匈牙利关系、地方王公及各河堡驻军分别看"
+    ],
+    "cities": [
+      {
+        "id": "curtea-de-arges",
+        "name": "库尔泰亚德阿尔杰什",
+        "displayName": "Curtea de Arges / Curtea de Argeș / Argeș",
+        "location": "今罗马尼亚阿尔杰什河方向；王公宗教建筑地点，不等于全部宫廷的唯一常驻地。"
+      },
+      {
+        "id": "targoviste",
+        "name": "特尔戈维什泰",
+        "displayName": "Targoviste / Târgoviște / Tîrgoviște",
+        "location": "今罗马尼亚特尔戈维什泰，布加勒斯特西北的宫廷城市。"
+      }
+    ],
+    "sources": [
+      "emBalkanRulers",
+      "emBalkanPrinceps",
+      "emBalkanNeagoe"
+    ]
+  },
+  {
+    "id": "moldavia-late",
+    "name": "摩尔达维亚公国：苏恰瓦与失去的港口",
+    "geography": "喀尔巴阡山东、德涅斯特河西方向；苏恰瓦在内陆，两处河口港堡在固定核心以外。",
+    "parts": [
+      "苏恰瓦：公国中央治理与贵族议政会",
+      "基利亚在多瑙河口、白堡在德涅斯特河口，1484先后失守",
+      "1485对波兰臣服礼与地方治理并存，不是全境兼并"
+    ],
+    "cities": [
+      {
+        "id": "suceava",
+        "name": "苏恰瓦",
+        "displayName": "Suceava / Suczawa / Sutschawa",
+        "location": "今罗马尼亚东北苏恰瓦；当年摩尔达维亚公国不套今天同名国家边界。"
+      },
+      {
+        "id": "cetatea-alba",
+        "name": "白堡（切塔泰亚阿尔伯）",
+        "displayName": "Cetatea Albă / Cetatea Alba / Moncastro",
+        "location": "德涅斯特河口白堡，今乌克兰比尔霍罗德-德涅斯特罗夫斯基；Akkerman／Moncastro也是相关异名。"
+      },
+      {
+        "id": "chilia",
+        "name": "基利亚（河段约略定位）",
+        "displayName": "Chilia / Kilia / Kiliya",
+        "location": "多瑙河基利亚支流河段的约略代表点；古堡位置及旧／新基利亚命名有争议，未指定精确城堡坐标。"
+      }
+    ],
+    "sources": [
+      "emBalkanRulers",
+      "emBalkanPrinceps",
+      "emBalkanStefanita",
+      "emBalkanAron",
+      "riverBlackSeaCities"
+    ]
+  },
+  {
+    "id": "tarnovo-late",
+    "name": "奥斯曼辖下特尔诺沃地域",
+    "geography": "巴尔干山脉北侧的内陆城市，历史保加利亚名称与本阶段奥斯曼主权可以并存。",
+    "parts": [
+      "特尔诺沃地方行政中心",
+      "属尼科波利斯桑贾克的卡扎层次，不是独立保加利亚王国",
+      "1479与1516税役登记分别标年；不是全境人口普查"
+    ],
+    "cities": [
+      {
+        "id": "tarnovo",
+        "name": "特尔诺沃",
+        "displayName": "Tarnovo / Tărnovo / Veliko Tarnovo",
+        "location": "今保加利亚大特尔诺沃，扬特拉河畔；不是本年独立保加利亚王国。"
+      }
+    ],
+    "sources": [
+      "emBalkanTarnovo"
+    ]
+  },
+  {
+    "id": "vidin-late",
+    "name": "奥斯曼辖下维丁地域",
+    "geography": "多瑙河南岸、特尔诺沃西北方向；维丁河堡与对岸及匈牙利边防并非同一控制区。",
+    "parts": [
+      "维丁奥斯曼地方行政与河堡",
+      "1455税册有不同宗教户别，不以主权判定居民母语",
+      "1502袭扰、1502—1503修城与长期控制权须区分"
+    ],
+    "cities": [
+      {
+        "id": "vidin",
+        "name": "维丁",
+        "displayName": "Vidin / Bdin / Видин",
+        "location": "今保加利亚西北维丁，多瑙河南岸河堡。"
+      }
+    ],
+    "sources": [
+      "emBalkanVidin"
+    ]
+  }
+]

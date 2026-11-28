@@ -1,3 +1,5 @@
+import {earlyModernBalkanRealms,balkanReading} from './early-modern-balkans';
+import {earlyModernBalkanSources} from './early-modern-balkans-sources';
 import {earlyModernExpansionRealms,expansionReading} from './early-modern-expansion';
 import {earlyModernExpansionSources} from './early-modern-expansion-sources';
 import cores from './early-modern-cores.json';
@@ -52,10 +54,10 @@ export const earlyModernFrames:PartitionFrame[]=states.map(s=>{
    geography:c.geography,parts:c.parts,people:community.people,language:community.language,
    places:c.cities.map(p=>[p.id,p.id==='wittenberg'?'维滕贝格：块外萨克森比较':p.name] as [string,string])};
  });
- realms.push(...earlyModernExpansionRealms(y,s.moment));
- return {year:y as PartitionFrame['year'],title:`${y}年：${s.event}`,treaty:s.event,eventDate:s.moment,summary:s.summary,change:s.change,realms,reading:[...earlyModernReading,...expansionReading],
-  note:'本阶段展开西欧、低地、伊比利亚、意大利及新增北欧/中东欧/莫斯科/奥斯曼海峡共30处固定阅读核心，不能当作完整欧洲疆界。包络只作地理定位，政治状态逐节点独立填写；颜色联系不表示不同王冠合并。巴尔干其他地方政权、完整北方与海外属地、年度驻军和语言分布仍待补齐。',
-  focusPlaces:[...s.focus.map(([placeId,label])=>({placeId,label})),...({
+ realms.push(...earlyModernExpansionRealms(y,s.moment),...earlyModernBalkanRealms(y,s.moment));
+ return {year:y as PartitionFrame['year'],title:`${y}年：${s.event}`,treaty:s.event,eventDate:s.moment,summary:s.summary,change:s.change,realms,reading:[...earlyModernReading,...expansionReading,...balkanReading],
+  note:'本阶段展开西欧、低地、伊比利亚、意大利及新增北欧/中东欧/莫斯科/奥斯曼海峡及巴尔干8处地域共38处固定阅读核心，不能当作完整欧洲疆界。包络只作地理定位，政治状态逐节点独立填写；颜色联系不表示不同王冠合并。波斯尼亚分层、摩里亚内陆与威尼斯海港、瓦拉几亚/摩尔达维亚公国与河口港堡分别看。其他巴尔干地域、完整北方与海外属地、年度驻军和语言分布仍待补齐。',
+  focusPlaces:[...({1455:[['smederevo','斯梅代雷沃：公领与南方奥斯曼城'],['mystras','米斯特拉：1453以后仍存']],1461:[['bobovac','博博瓦茨：本年新王'],['kruja','克鲁亚：领主与那不勒斯驻堡']],1469:[['jajce','亚伊采：匈牙利边防'],['methoni','莫东：威尼斯港堡']],1477:[['kruja','克鲁亚：1478失守尚未发生'],['targoviste','特尔戈维什泰：11月换位']],1485:[['cetatea-alba','白堡：1484失守之后'],['suceava','苏恰瓦：臣服礼不等于兼并']],1492:[['jajce','亚伊采：与博博瓦茨归属不同'],['shkoder','斯库台：1479交城之后']],1494:[['methoni','莫东：1500终点尚未到来'],['durres','都拉斯：威尼斯海港']],1515:[['durres','都拉斯：1501以后奥斯曼'],['curtea-de-arges','阿尔杰什：1517建成尚在后来']],1517:[['suceava','苏恰瓦：幼主与贵族议政会'],['tarnovo','特尔诺沃：1516税册与本年']] } as Record<number,string[][]>)[y].map(([placeId,label])=>({placeId,label})),...s.focus.map(([placeId,label])=>({placeId,label})),...({
  1455:[['bergen','卑尔根：1455港城暴力'],['prague','布拉格：与匈牙利同人异名']],
  1461:[['stockholm','斯德哥尔摩：三王国同君主'],['moscow','莫斯科：瓦西里二世仍在位']],
  1469:[['vilnius','维尔纽斯：1468司法规范'],['prague','布拉格：竞争王号与实控']],
@@ -65,7 +67,9 @@ export const earlyModernFrames:PartitionFrame[]=states.map(s=>{
  1494:[['prague','布拉格：与布达同一国王'],['buda','布达：同人兼两个王冠']],
  1515:[['buda','布达：婚约不等于并吞'],['copenhagen','哥本哈根：丹挪国王与印刷证据']],
  1517:[['stockholm','斯德哥尔摩：11月城市议事簿'],['byzantium','君士坦丁堡：塞利姆与块外埃及']]
- } as Record<number,string[][]>)[y].map(([placeId,label])=>({placeId,label}))],sources:[...Object.values(earlyModernSources),...Object.values(earlyModernExpansionSources)],relationships:[
+ } as Record<number,string[][]>)[y].map(([placeId,label])=>({placeId,label}))],sources:[...Object.values(earlyModernSources),...Object.values(earlyModernExpansionSources),...Object.values(earlyModernBalkanSources)],relationships:[
+   {title:'巴尔干：找两城，才能读懂同一地域',text:'斯梅代雷沃与克鲁舍瓦茨1455并不同属；1463以后的博博瓦茨归奥斯曼、亚伊采归匈牙利。灰褐色表示混合阅读地域，不是同一政治实体的实控疆界。',realmIds:['serbia-late','bosnia-late','tarnovo-late','vidin-late']},
+   {title:'内陆公国、港堡与宗主关系分别看',text:'米斯特拉1460终点与莫东1500相隔40年。克鲁亚、莱什、斯库台、都拉斯分别交接；摩尔达维亚失去两港仍保地方王公，纳贡或臣服礼不是全境兼并。',realmIds:['morea-late','albania-late','wallachia-late','moldavia-late']},
    {title:'北方三王国：国王与摄政不是同一层',text:'先从哥本哈根跨海找奥斯陆，再找斯德哥尔摩与乌普萨拉。1461三国同君主，1469瑞典卡尔复位，斯图雷两代摄政又与丹挪国王不同；斯堪尼亚、芬兰与海外岛屿还各有制度和边界。',realmIds:['denmark-late','norway-late','sweden-late']},
    {title:'中东欧四王冠：同人异名与分开继位',text:'克拉科夫与维尔纽斯、布拉格与布达分别定位。1492波兰/立陶宛由不同兄弟继位，波希米亚/匈牙利反由同一人兼王；1515婚约不使哈布斯堡立即吞并两个王国。',realmIds:['poland','lithuania','bohemia','hungary']},
    {title:'东部扩张：海峡核心与块外城市',text:'莫斯科西北的诺夫哥罗德1478、特维尔1485、普斯科夫1510分别变化；这些点不因链接就已属莫斯科。君士坦丁堡、埃迪尔内和布尔萨在海峡两侧，1517新增埃及范围没有被这块海峡包络覆盖。',realmIds:['moscow-rus','straits']},

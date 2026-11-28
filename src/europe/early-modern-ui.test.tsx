@@ -8,6 +8,18 @@ vi.setConfig({testTimeout:20000});
 afterEach(()=>{cleanup();vi.unstubAllGlobals();history.replaceState(null,'','/')});
 const start=(url:string)=>{vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({type:'FeatureCollection',features:[]})})));history.replaceState(null,'',url);render(<EuropeApp/>);const menu=screen.queryByRole('button',{name:'打开探索面板'});if(menu?.getAttribute('aria-expanded')==='false')fireEvent.click(menu);};
 describe('early modern novice reading flow',()=>{
+ it('opens Hungarian Jajce and returns to the mixed Bosnia region instead of Ottoman uniform control',async()=>{
+  start('/?year=1469&view=partitions&kingdom=bosnia-late');
+  fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/亚伊采：匈牙利边防/}));
+  expect(location.search).toContain('place=jajce');expect(screen.getByText(/1463年底马加什夺回后/)).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'← 返回 1469 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=bosnia-late');expect(screen.getByText(/混合色只定位地域/)).toBeTruthy();await act(async()=>{});
+ });
+ it('keeps1477 Kruja Venetian before1478 and returns with the original region selected',async()=>{
+  start('/?year=1477&view=partitions&kingdom=albania-late');
+  fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/克鲁亚：1478失守尚未发生/}));
+  expect(location.search).toContain('place=kruja');expect(screen.getByText(/1466从那不勒斯手中取得/)).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'← 返回 1477 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=albania-late');expect(screen.getByText('威尼斯共和国：克鲁亚堡')).toBeTruthy();await act(async()=>{});
+ });
  it('opens the1517 Swedish city document with a regent and two different November decisions',async()=>{
   start('/?year=1517&view=partitions&kingdom=sweden-late');expect(screen.getByText('小斯滕·斯图雷，摄政')).toBeTruthy();
   fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/斯德哥尔摩：11月城市议事簿/}));
@@ -22,7 +34,7 @@ describe('early modern novice reading flow',()=>{
  });
  it('enters the new stage and preserves the 1469 marriage city context when returning',async()=>{
   start('/?year=1453&view=partitions');fireEvent.click(screen.getByRole('button',{name:'1455—1517 王朝与战争'}));
-  expect(location.search).toContain('year=1455');expect(screen.getByTestId('new-stage-areas').textContent?.split(',')).toHaveLength(30);
+  expect(location.search).toContain('year=1455');expect(screen.getByTestId('new-stage-areas').textContent?.split(',')).toHaveLength(38);
   fireEvent.change(screen.getByRole('combobox',{name:'跳转王朝与战争年份'}),{target:{value:'1469'}});
   fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/巴利亚多利德：1469婚姻/}));
   expect(location.search).toContain('place=valladolid');expect(screen.getByText(/年底卡斯蒂利亚仍由恩里克四世/)).toBeTruthy();

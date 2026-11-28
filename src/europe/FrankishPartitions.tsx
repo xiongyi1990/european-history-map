@@ -25,7 +25,7 @@ export function FrankishPartitions({year,active,selected,context,onContext,onOpe
    {year===1000&&onContext&&<button className="e-primary millennium-context-entry" onClick={()=>onContext('all')}>同时代欧洲：看英格兰、伊比利亚与东方 →</button>}
    <p className="frankish-event-date">{frame.eventDate}</p>
    <p>{frame.summary}</p>
-   {successors&&<p className="frankish-scope"><strong>这张图怎么读</strong>{year>=1455?'本阶段有30处阅读核心，已延伸到北欧、中东欧、莫斯科与奥斯曼海峡。先看年末君主与制度，再点城市核对事件；巴尔干其他地域、完整北方和海外仍未展开，留白不等于无人治理。色块是固定地理参照，不是年度实控疆界。':'色块定位部分欧洲历史地域，颜色与资料说明所选年份的王权关系。它不是每年的实控疆界；未着色地区仍有居民和政权。'}</p>}
+   {successors&&<p className="frankish-scope"><strong>这张图怎么读</strong>{year>=1455?'本阶段有38处阅读核心，已展开巴尔干公国、混合控制地域与沿海比较点。先看年末君主与制度，再点两座城市比较归属和交接；其他地域、完整北方和海外仍未展开，留白不等于无人治理。色块是固定地理参照，不是年度实控疆界。':'色块定位部分欧洲历史地域，颜色与资料说明所选年份的王权关系。它不是每年的实控疆界；未着色地区仍有居民和政权。'}</p>}
    <div className="frankish-change"><strong>这一次变了什么？</strong><p>{frame.change}</p></div>
    {frame.relationships&&<section className="frankish-relations" aria-label="此时的政治关系"><h3>先看谁与谁相连</h3>{frame.relationships.map(relation=><article key={relation.title}><strong>{relation.title}</strong><p>{relation.text}</p><div>{relation.realmIds.map(id=>{const item=frame.realms.find(r=>r.id===id);return item?<button key={id} onClick={()=>onSelect(id)} style={{borderLeftColor:item.color}}>{item.name} →</button>:null;})}</div></article>)}</section>}
    {frame.focusPlaces&&<section className="frankish-relations" aria-label="本年事件地点"><h3>本年先找这些地点</h3><div className="h-site-links">{frame.focusPlaces.map(p=><button key={p.placeId} onClick={()=>onPlace(p.placeId)}>{p.label}<span>定位并看当年情况 →</span></button>)}</div></section>}
