@@ -66,6 +66,7 @@
     1485,
     1492,
     1494,
+    1495,
     1500,
     1501,
     1515,
@@ -183,7 +184,7 @@
     },
     "1479": {
       "status": "partial",
-      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+      "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md. 2026-11-29:independently checked38-core year-end matrix,60 cityanchors including outside-core Pisa. Dynasty/title/regency,Alcacovas ratification,Olomouc two titles,Naples city/fortresses,Vlad/Radu succession and Rus institutions separated. Sources,dated social evidence and exclusions:docs/early-modern-key-years.md. Shared geographic envelopes are not annual control; full borders/communities/languages remain partial."
     },
     "1500": {
       "status": "partial",
@@ -192,6 +193,10 @@
     "1501": {
       "status": "partial",
       "note": " 2026-11-28:local Balkan city evidence moment only, not a synchronized Europe-wide political frame. See docs/early-modern-balkans.md."
+    },
+    "1495": {
+      "status": "partial",
+      "note": " 2026-11-29:independently checked38-core year-end matrix,60 cityanchors including outside-core Pisa. Dynasty/title/regency,Alcacovas ratification,Olomouc two titles,Naples city/fortresses,Vlad/Radu succession and Rus institutions separated. Sources,dated social evidence and exclusions:docs/early-modern-key-years.md. Shared geographic envelopes are not annual control; full borders/communities/languages remain partial."
     }
   },
   "chapterReviews": {
@@ -273,15 +278,17 @@
     },
     "206": {
       "status": "partial",
-      "note": "Read physical PDF1757,1758,1759,1760,1761,1764. Distinguish1369 personal conversion,1439 church agreement,1453 siege and continuing Morea/Trebizond. These pages contain no direct Kosovo/Nicopolis/Varna or Bosnia annual sequence. Wider chapter and social/boundary review remain. Read physical1757,1759-1768 this batch:1761 explicitly locates Mistra west of Sparta. Do not use1764 broad Balkan-conquest wording to annex1453 Morea or Wallachia. Nine local points and27 moments supplement independent academic/archival evidence; precise frontiers and full communities audit remain. Re-read physical1759/1760/1761/1764 on2026-11-18. Added Albania and central Moldavia at27 existing moments using independent sources;1764 is broad context only, not direct local chronology. Three Venetian city handovers,1444 alliance,1451 garrison,1435 Moldavian division and1453 future homage distinguished. Precise frontiers/full social review remain partial. Re-read1764 on2026-11-19; broad regional wording does not annex the lowerDanube/Dniester ports. Khotyn local faction,Chilia garrison and1484 two-port chronology checked independently. Wide audit remains partial. 2026-11-28:reread physical1759/1760/1761/1764/1765/1766 text. Only1761 and1764 node references; broad conquest wording checked against independent1459/1460/1463 and coastal handovers. No course image inspection this batch; chapter and full social/frontier audit remain partial.",
+      "note": "Read physical PDF1757,1758,1759,1760,1761,1764. Distinguish1369 personal conversion,1439 church agreement,1453 siege and continuing Morea/Trebizond. These pages contain no direct Kosovo/Nicopolis/Varna or Bosnia annual sequence. Wider chapter and social/boundary review remain. Read physical1757,1759-1768 this batch:1761 explicitly locates Mistra west of Sparta. Do not use1764 broad Balkan-conquest wording to annex1453 Morea or Wallachia. Nine local points and27 moments supplement independent academic/archival evidence; precise frontiers and full communities audit remain. Re-read physical1759/1760/1761/1764 on2026-11-18. Added Albania and central Moldavia at27 existing moments using independent sources;1764 is broad context only, not direct local chronology. Three Venetian city handovers,1444 alliance,1451 garrison,1435 Moldavian division and1453 future homage distinguished. Precise frontiers/full social review remain partial. Re-read1764 on2026-11-19; broad regional wording does not annex the lowerDanube/Dniester ports. Khotyn local faction,Chilia garrison and1484 two-port chronology checked independently. Wide audit remains partial. 2026-11-28:reread physical1759/1760/1761/1764/1765/1766 text. Only1761 and1764 node references; broad conquest wording checked against independent1459/1460/1463 and coastal handovers. No course image inspection this batch; chapter and full social/frontier audit remain partial. 2026-11-29:read physical1762/1763/1764 and1834/1836/1837 text; node refs206:1762-1764 and212:1836 only.1479 succession/ratification and1495 city/fortress phases independently checked; no course image inspection or geometry tracing this batch. Full chapter audit remains partial.",
       "nodeYears": [
         1455,
         1461,
         1469,
         1477,
+        1479,
         1485,
         1492,
         1494,
+        1495,
         1515,
         1517
       ]
@@ -315,15 +322,17 @@
     },
     "212": {
       "status": "partial",
-      "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain. 2026-11-26:first actual image inspection of physical1835:1519-1555 heading plus1526 annotations,1556 partition legend and1555 colonial inset. Composite image cannot be used as1517 snapshot; no tracing or image published. Read physical1837-1838 text as later context. Full chapter audit remains partial.",
+      "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain. 2026-11-26:first actual image inspection of physical1835:1519-1555 heading plus1526 annotations,1556 partition legend and1555 colonial inset. Composite image cannot be used as1517 snapshot; no tracing or image published. Read physical1837-1838 text as later context. Full chapter audit remains partial. 2026-11-29:read physical1762/1763/1764 and1834/1836/1837 text; node refs206:1762-1764 and212:1836 only.1479 succession/ratification and1495 city/fortress phases independently checked; no course image inspection or geometry tracing this batch. Full chapter audit remains partial.",
       "nodeYears": [
         1455,
         1461,
         1469,
         1477,
+        1479,
         1485,
         1492,
         1494,
+        1495,
         1515,
         1517
       ]
@@ -334,7 +343,7 @@
       "id": "early-modern-1453-1815",
       "title": "1453—1815：近代王朝、宗教改革、战争与革命",
       "status": "partial",
-      "note": "2026-11-28:nine year-end moments now38cores/59cityanchors; Balkan171exact citycards plus8localmoments, stage544records. Local1479 is not a Europe-wide frame. Next independently dated1479/1495/1512/1516/1519 with interregional matrices; remaining local powers, full borders, communities and old/modern audits remain partial. See docs/early-modern-balkans.md."
+      "note": "2026-11-29:two new independently dated world reading frames1479/1495, each38cores/60cityanchors, plusFornovo battle. Existing1479Shkoder local record merged into exact citycard. Stage11moments/38cores/664module records. Next1512/1516/1519 independent matrices; annual borders,other powers,communities,old/modern audits remain partial. See docs/early-modern-key-years.md."
     },
     {
       "id": "late-medieval-1282-1453",

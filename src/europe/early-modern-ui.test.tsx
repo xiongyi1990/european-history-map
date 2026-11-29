@@ -8,6 +8,19 @@ vi.setConfig({testTimeout:20000});
 afterEach(()=>{cleanup();vi.unstubAllGlobals();history.replaceState(null,'','/')});
 const start=(url:string)=>{vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({type:'FeatureCollection',features:[]})})));history.replaceState(null,'',url);render(<EuropeApp/>);const menu=screen.queryByRole('button',{name:'打开探索面板'});if(menu?.getAttribute('aria-expanded')==='false')fireEvent.click(menu);};
 describe('early modern novice reading flow',()=>{
+ it('reaches1479 from1477 and retains the new Aragon inheritance context when returning',async()=>{
+  start('/?year=1477&view=partitions');fireEvent.change(screen.getByRole('combobox',{name:'跳转王朝与战争年份'}),{target:{value:'1479'}});
+  fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/巴塞罗那：1479才继承阿拉贡/}));expect(location.search).toContain('place=barcelona');expect(screen.getByText(/斐迪南继承阿拉贡王位/)).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'← 返回 1479 年王朝与意大利战争'}));expect(screen.getByRole('heading',{name:/1479年：继承/})).toBeTruthy();await act(async()=>{});
+ });
+ it('opens1495 Naples and distinguishes its recovered city from the remaining French fortress',async()=>{
+  start('/?year=1495&view=partitions&kingdom=south-italy');fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/那不勒斯：城区与卵堡不同属/}));
+  expect(location.search).toContain('place=naples');expect(screen.getByText(/卵堡仍由法军占据至1496年2月/)).toBeTruthy();fireEvent.click(screen.getByRole('button',{name:'← 返回 1495 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=south-italy');await act(async()=>{});
+ });
+ it('opens1495 Pisa as a comparison without inheriting Florence political membership',async()=>{
+  start('/?year=1495&view=partitions&kingdom=florence-late');fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/比萨：仍在抵抗佛罗伦萨/}));expect(location.search).toContain('place=pisa');expect(screen.getByText(/仍自行保卫独立、抵抗佛罗伦萨/)).toBeTruthy();expect(screen.queryByText(/本次地域示意归入/)).toBeNull();
+  fireEvent.click(screen.getByRole('button',{name:'← 返回 1495 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=florence-late');await act(async()=>{});
+ });
  it('opens Hungarian Jajce and returns to the mixed Bosnia region instead of Ottoman uniform control',async()=>{
   start('/?year=1469&view=partitions&kingdom=bosnia-late');
   fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/亚伊采：匈牙利边防/}));

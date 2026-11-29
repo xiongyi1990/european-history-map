@@ -196,6 +196,17 @@ for state in early_states:
         assert g.is_valid and not g.is_empty,(year,rid)
         for other,h in list(shapes.items())[i+1:]:assert g.intersection(h).area<1e-7,(year,rid,other)
         features.append({'type':'Feature','properties':{'year':year,'id':rid,'precision':'schematic','spatialScope':'regional-context','source':('Original fixed Balkan reading cores; local control and coastal comparisons are separate. See docs/early-modern-balkans.md' if rid in balkan_ids else 'Original fixed northern/central/eastern reading cores; independently dated political matrix. See docs/early-modern-expansion.md' if rid in expansion_ids else 'Original fixed geographic reading cores; independently dated political matrix. See docs/early-modern.md'),'note':'Not annual control, ethnic boundaries, or full Europe. Shared geometry never asserts unchanged frontiers. Modern coastline.'},'geometry':anchors[rid]})
+# New key years use complete 38-cell matrices, not copied neighboring states.
+key_states=json.loads((ROOT/'src/europe/early-modern-key-states.json').read_text(encoding='utf-8'))
+for state in key_states:
+    year=state['year']
+    assert set(state['realms'])==western_ids|expansion_ids|balkan_ids
+    assert not any(f['properties']['year']==year for f in features),(year,'duplicate world frame')
+    shapes={c['id']:shape(anchors[c['id']]) for c in early_cores}
+    for i,(rid,g) in enumerate(shapes.items()):
+        assert g.is_valid and not g.is_empty,(year,rid)
+        for other,h in list(shapes.items())[i+1:]:assert g.intersection(h).area<1e-7,(year,rid,other)
+        features.append({'type':'Feature','properties':{'year':year,'id':rid,'precision':'schematic','spatialScope':'regional-context','source':'Original fixed reading cores; independently verified1479/1495 matrix. See docs/early-modern-key-years.md','note':'Fixed geographic reading context, not annual control or ethnic boundaries. City/fortress control may differ inside one region. Modern coastline.'},'geometry':anchors[rid]})
 output=ROOT/'src/europe/frankish-successor-geometry.json'
 output.write_text(json.dumps({'type':'FeatureCollection','features':features},ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 print(f'{len(features)} valid non-overlapping regional envelopes; representative inclusion/exclusion checks passed')

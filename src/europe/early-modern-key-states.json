@@ -1,0 +1,1339 @@
+[
+  {
+    "year": 1479,
+    "event": "继承、议和与各自延续的王冠",
+    "moment": "1479年年末；签订、批准、移交及既往证据分别标注",
+    "summary": "斐迪南继承阿拉贡，卡斯蒂利亚继承战争议和；两王冠制度仍分。奥洛穆茨双王号、斯库台交接、哥本哈根大学开幕和莫斯科1478以后制度分别在地图定位。",
+    "change": "1477以后不只是勃艮第遗产：伊比利亚继承与和约、斯库台移交、诺夫哥罗德总督阶段和仍独立的特维尔，都需单独看。",
+    "focus": [
+      [
+        "barcelona",
+        "巴塞罗那：1479才继承阿拉贡"
+      ],
+      [
+        "lisbon",
+        "里斯本：阿丰索仍为国王"
+      ],
+      [
+        "copenhagen",
+        "哥本哈根：1479大学开幕"
+      ],
+      [
+        "moscow",
+        "莫斯科：教堂本年祝圣"
+      ],
+      [
+        "shkoder",
+        "斯库台：协议后移交"
+      ],
+      [
+        "chilia",
+        "基利亚：公国修新堡"
+      ]
+    ],
+    "realms": {
+      "west-francia": {
+        "ruler": "路易十一",
+        "status": "1461—1483在位；巴黎属法兰西王国，第戎公国本部与低地继承分开。",
+        "sources": [
+          "emFrance"
+        ]
+      },
+      "east-francia": {
+        "ruler": "皇帝腓特烈三世",
+        "status": "本年皇帝仍在位。马克西米连尚非1486当选的罗马人的国王，更不能提前称皇帝；帝国诸侯和城市各有治理层次。",
+        "sources": [
+          "emFrederick",
+          "emMaximilian"
+        ],
+        "cities": {
+          "frankfurt": {
+            "text": "法兰克福是帝国城市；本年皇帝腓特烈三世在位，不宣称皇帝直接处理所有市政事务。",
+            "sources": [
+              "emFrederick",
+              "emMaximilian",
+              "emKeyCourt1495"
+            ]
+          },
+          "wittenberg": {
+            "text": "萨克森地方权力下的维滕贝格；选侯为恩斯特，与弟阿尔布雷希特共同治理萨克森地域。1485分割、1486腓特烈继位尚未发生。",
+            "sources": [
+              "emKeyErnst",
+              "emKeyFrederick"
+            ]
+          }
+        }
+      },
+      "england": {
+        "ruler": "爱德华四世",
+        "status": "1471—1483第二段统治。1475皮基尼协议已发生，海峡两岸关系不等于英格兰吞并法国。",
+        "sources": [
+          "emEdwardIV"
+        ],
+        "communities": {
+          "london": {
+            "people": {
+              "text": "1479年3月24日威斯敏斯特《Cordyale》印本展示翻译、赞助与印刷网络；不是全伦敦居民同一种社会身份。",
+              "sources": [
+                "emCaxton"
+              ]
+            },
+            "language": {
+              "text": "《Cordyale》由拉丁原著经法文再译英文，馆藏号Bv.2.21；印本语言不是伦敦全体居民母语调查。",
+              "sources": [
+                "emCaxton"
+              ]
+            }
+          }
+        }
+      },
+      "scotland": {
+        "ruler": "詹姆斯三世",
+        "status": "1469已亲政，1479拘捕兄弟及阿尔巴尼逃亡不等于国王被推翻；1482危机尚在后来。",
+        "sources": [
+          "emJamesIII"
+        ]
+      },
+      "castile-crown": {
+        "ruler": "伊莎贝拉一世与斐迪南共同治理",
+        "status": "1474继位、1475治理协议、1479继承战争议和分开。阿尔卡索瓦什9月签订并经葡方批准，另一方1480批准尚在后来；与阿拉贡同君主不取消各王冠制度。",
+        "sources": [
+          "emIsabella",
+          "emKeyAlcacovas"
+        ]
+      },
+      "aragon-crown": {
+        "ruler": "斐迪南二世",
+        "status": "胡安二世本年去世，斐迪南继承阿拉贡王位；1469婚姻时并未取得这一王位。阿拉贡、加泰罗尼亚、瓦伦西亚和岛屿制度分别看。",
+        "sources": [
+          "emKeyFerdinandAragon",
+          "emIsabella"
+        ]
+      },
+      "portugal-late": {
+        "ruler": "阿丰索五世",
+        "status": "1477复位后仍在位至1481。1479和约列阿丰索为国王、若昂为王储，不能提前填成1481以后的若昂二世王位。海上权利约定不是已实控全部未知陆地。",
+        "sources": [
+          "emAfonso",
+          "emKeyAlcacovas"
+        ]
+      },
+      "navarre-late": {
+        "ruler": "弗朗西斯科·费博幼王；玛格达莱娜摄政",
+        "status": "1479继承，1481才加冕。本年9月起佩德罗·德·富瓦任本地副王；摄政、幼王与副王不是三位独立国王。",
+        "sources": [
+          "emKeyNavarre1479"
+        ],
+        "parts": [
+          "潘普洛纳及山南核心",
+          "图德拉、山北地域及地方法制分别看",
+          "1512征服与后来的复国战争尚未发生"
+        ]
+      },
+      "granada-late": {
+        "ruler": "阿布·哈桑·阿里（穆莱·哈桑）",
+        "status": "处于1464—1482第一段统治，不能提前采用1482博阿卜迪勒及后来的争位分治。本核心不等于本年全境无争议实控。",
+        "sources": [
+          "emKeyNasrid"
+        ]
+      },
+      "burgundy-duchy": {
+        "ruler": "法国路易十一控制下的第戎地域",
+        "status": "1477后公国本部与玛丽继承的低地分流；1477王室确认市政特权是既往文书，不称为本年新发现的驻军记录。",
+        "sources": [
+          "emDijon",
+          "emFrance",
+          "emKeyMary"
+        ]
+      },
+      "flanders": {
+        "ruler": "勃艮第的玛丽；马克西米连以配偶身份参与军政",
+        "status": "玛丽继承与1477婚姻后战争分层；各等级、城市特权仍在，马克西米连本年并无皇帝头衔。",
+        "sources": [
+          "emKeyMary",
+          "emPrivilege"
+        ],
+        "communities": {
+          "bruges": {
+            "people": {
+              "text": "1462卡克斯顿任英格兰商人社群总管，作为较早跨境团体例证；不等于本年全城居民都来自英格兰。",
+              "sources": [
+                "emCaxton"
+              ]
+            }
+          }
+        }
+      },
+      "brabant-late": {
+        "ruler": "勃艮第的玛丽与马克西米连的王朝联系",
+        "status": "布拉班特公国及城市制度保留；配偶和军政角色不把所有低地改成一种统一法制。",
+        "sources": [
+          "emKeyMary",
+          "emPrivilege"
+        ]
+      },
+      "holland-late": {
+        "ruler": "玛丽；马克西米连参与军政",
+        "status": "荷兰、泽兰与海牙机构分别看；1477特别特权的行政语言规定是既往法律证据，不是全境口语普查。",
+        "sources": [
+          "emKeyMary",
+          "emPrivilege"
+        ],
+        "communities": {
+          "the-hague": {
+            "language": {
+              "text": "1477荷兰/泽兰特别特权要求行政使用荷兰语，保留海牙地方机关；这是注明年代的旧法律，不是本年全体居民口语普查。",
+              "sources": [
+                "emPrivilege"
+              ]
+            }
+          }
+        }
+      },
+      "hainaut-late": {
+        "ruler": "玛丽与马克西米连的王朝联系",
+        "status": "埃诺保持伯国及地方制度层次，共同王朝不能替代所有城市、乡村的实际治理核验。",
+        "sources": [
+          "emKeyMary"
+        ]
+      },
+      "milan-late": {
+        "ruler": "公爵吉安·加莱亚佐；博娜摄政，卢多维科实权上升",
+        "status": "9月博娜迎回卢多维科，西莫内塔被捕；博娜1480才正式放弃监护。本年末法定公爵、监护与实际掌权者不可合写成一人。",
+        "sources": [
+          "emMilanGian"
+        ]
+      },
+      "florence-late": {
+        "ruler": "共和国机构；洛伦佐·美第奇主导政治",
+        "status": "洛伦佐通过网络主导共和国，不是佛罗伦萨公爵。比萨尚在佛罗伦萨控制阶段，1494反叛尚未发生。",
+        "sources": [
+          "emKeyFlorence",
+          "italyPisa"
+        ],
+        "cities": {
+          "pisa": {
+            "text": "比萨：处佛罗伦萨控制的城市阶段，1494反叛尚未发生；不因块外比较而理解为本年已独立。",
+            "sources": [
+              "italyPisa",
+              "emKeyFlorence"
+            ]
+          }
+        }
+      },
+      "venice-late": {
+        "ruler": "总督乔瓦尼·莫切尼戈",
+        "status": "1478当选；本年对奥斯曼议和并经历总督宫火灾。斯库台交接不使莫东、科龙等海港同时失守。",
+        "sources": [
+          "emKeyMocenigo",
+          "emEastMehmed"
+        ]
+      },
+      "genoa-late": {
+        "ruler": "总督巴蒂斯塔·弗雷戈索",
+        "status": "1478年11月取得权力后，与此前对米兰承诺的实际执行有落差；不能沿用1477的米兰总督阶段。",
+        "sources": [
+          "emKeyGenoaBattista"
+        ]
+      },
+      "south-italy": {
+        "ruler": "费兰特（费迪南多一世）",
+        "status": "1458—1494在位；大陆那不勒斯王国与斐迪南二世的岛上西西里王国分开，不因同一家族合为一个行政实体。",
+        "sources": [
+          "emFerrante"
+        ]
+      },
+      "sicily": {
+        "ruler": "斐迪南二世，岛上西西里国王",
+        "status": "1468已有岛上王号，本年再继承阿拉贡。巴勒莫不因那不勒斯同姓君主而改属同一王国。",
+        "sources": [
+          "emKeyFerdinandAragon"
+        ]
+      },
+      "italy": {
+        "ruler": "其他地域参照；罗马教宗西克斯图斯四世",
+        "status": "不设统一意大利君主。罗马在本包络外作教宗比较，教宗任期1471—1484，不说全部意大利都为教宗直辖。",
+        "sources": [
+          "emPopes"
+        ],
+        "cities": {
+          "rome": {
+            "text": "本年罗马教宗为西克斯图斯四世，1471—1484在位。本城是其他意大利参照块外比较点，不代表全部意大利由教宗直辖。",
+            "sources": [
+              "emPopes",
+              "emKeyCharlesVIII"
+            ]
+          }
+        }
+      },
+      "denmark-late": {
+        "ruler": "克里斯蒂安一世，丹麦国王",
+        "status": "与挪威同君主，瑞典由老斯滕摄政；卡尔马联系不是本年三国同一直接统治。哥本哈根大学本年开幕。",
+        "sources": [
+          "emNorthChristianI",
+          "emNorthCopenhagen",
+          "emNorthStenOld"
+        ],
+        "communities": {
+          "copenhagen": {
+            "people": {
+              "text": "1475许可、1478王室文书之后，本年6月1日大学开幕、11月28日章程确认；大学法权与全体市民权利不是同一范围。",
+              "sources": [
+                "emNorthCopenhagen"
+              ]
+            }
+          }
+        }
+      },
+      "norway-late": {
+        "ruler": "克里斯蒂安一世，挪威国王",
+        "status": "保留挪威王国和本地法律、机构层次；1455卑尔根暴力不等于本年仍在焚烧或被汉萨吞并。",
+        "sources": [
+          "emNorthChristianI",
+          "emNorthNorway",
+          "emNorthBergen"
+        ],
+        "communities": {
+          "bergen": {
+            "people": {
+              "text": "1455修院遭焚后修会1478已经返回；本年不能仍写成正在遭1455焚毁。汉萨商人、王室人员和本地居民身份分开。",
+              "sources": [
+                "emNorthBergen"
+              ]
+            }
+          }
+        }
+      },
+      "sweden-late": {
+        "ruler": "老斯滕·斯图雷，摄政",
+        "status": "1470—1497摄政阶段。摄政不是国王，不能把丹挪克里斯蒂安的王号自动扩为瑞典实控。",
+        "sources": [
+          "emNorthStenOld",
+          "emNorthChristianI"
+        ],
+        "communities": {
+          "uppsala": {
+            "people": {
+              "text": "大学1477已经开课，章程在Strängnäs签署而非乌普萨拉；大学团体不是全体市民，1515以后衰落也未提前套用。",
+              "sources": [
+                "emNorthUppsala1477"
+              ]
+            }
+          }
+        }
+      },
+      "poland": {
+        "ruler": "卡齐米日四世",
+        "status": "与立陶宛同奉君主，两个政治结构仍有区别；不把后来1492分君主提前到本年。",
+        "sources": [
+          "emCentralPoland"
+        ]
+      },
+      "lithuania": {
+        "ruler": "大公卡齐米日，兼波兰国王",
+        "status": "同君主不取消大公国地方制度与贵族权利，本块只定位维尔纽斯方向而非全境。",
+        "sources": [
+          "emCentralLithuania",
+          "emCentralPoland"
+        ]
+      },
+      "bohemia": {
+        "ruler": "弗拉迪斯拉夫二世；马加什另有竞争王号",
+        "status": "1479奥洛穆茨安排互认波希米亚王号，布拉格仍由弗拉迪斯拉夫治理，摩拉维亚、西里西亚、卢萨蒂亚归马加什掌握。名号不等于双方同时实控布拉格。",
+        "sources": [
+          "emCentralBohemia"
+        ]
+      },
+      "hungary": {
+        "ruler": "马加什一世",
+        "status": "匈牙利国王，兼竞争波希米亚王号；奥洛穆茨安排没有使他同时实际治理布拉格。",
+        "sources": [
+          "emCentralHungary",
+          "emCentralBohemia"
+        ]
+      },
+      "moscow-rus": {
+        "ruler": "伊凡三世；伊凡年轻者共治",
+        "status": "长子最迟1471已有共治地位。诺夫哥罗德已过1478制度变化，特维尔尚未1485被征服，普斯科夫仍保地方机构；不由一个核心代替全部北方。",
+        "sources": [
+          "emEastIvanIII",
+          "emEastTver",
+          "emEastPskov"
+        ],
+        "cities": {
+          "moscow": {
+            "text": "伊凡三世；伊凡年轻者共治。长子最迟1471已有共治地位。诺夫哥罗德已过1478制度变化，特维尔尚未1485被征服，普斯科夫仍保地方机构；不由一个核心代替全部北方。",
+            "sources": [
+              "emEastIvanIII"
+            ]
+          },
+          "novgorod": {
+            "text": "1478之后由莫斯科总督治理，维彻已废。晚1480年代大批精英迁出尚未发生；本年不能把后来变化全搬来。",
+            "sources": [
+              "emEastIvanIII"
+            ]
+          },
+          "tver": {
+            "text": "特维尔：米哈伊尔·鲍里索维奇1461—1485公国阶段，受莫斯科影响仍有本地大公机构；1485征服尚未发生。",
+            "sources": [
+              "emEastTver",
+              "emEastIvanIII"
+            ]
+          },
+          "pskov": {
+            "text": "普斯科夫地方维彻、市长与莫斯科总督权力并存，1510废除尚未发生。没有强填本批未核齐的个人王公名单或全境驻军。",
+            "sources": [
+              "emEastPskov",
+              "emEastIvanIII"
+            ]
+          }
+        },
+        "communities": {
+          "moscow": {
+            "people": {
+              "text": "圣母安息大教堂1475—1479建造，本年8月12日祝圣；受邀意大利大师及本地工艺人员不是一个同质居民人种。",
+              "sources": [
+                "emEastCathedral"
+              ]
+            },
+            "language": {
+              "text": "建筑与工匠记录不直接提供全城语言比例，也不将1498加冕仪式提前到1479。",
+              "sources": [
+                "emEastCathedral"
+              ]
+            }
+          }
+        }
+      },
+      "straits": {
+        "ruler": "奥斯曼苏丹穆罕默德二世",
+        "status": "1479对威尼斯和约与斯库台移交另列。君士坦丁堡、埃迪尔内、布尔萨同属奥斯曼，固定海峡核心不覆盖全部帝国或全部海港。",
+        "sources": [
+          "emEastMehmed",
+          "emBalkanCoasts"
+        ],
+        "communities": {
+          "byzantium": {
+            "people": {
+              "text": "1479对威尼斯和约中的商人与驻节官司法权限，体现特定臣民团体的法律身份；不是全城同一宗教、母语或祖源。",
+              "sources": [
+                "emEastMehmed"
+              ]
+            }
+          }
+        }
+      },
+      "serbia-late": {
+        "ruler": "奥斯曼穆罕默德二世；贝尔格莱德另属匈牙利",
+        "status": "斯梅代雷沃1459以后、克鲁舍瓦茨1454—1455以后奥斯曼；包络外贝尔格莱德仍为匈牙利河防城市，1521终点尚未发生。",
+        "sources": [
+          "emBalkanSmederevo",
+          "emBalkanKrusevac",
+          "emBalkanBelgrade"
+        ],
+        "cities": {
+          "smederevo": {
+            "text": "奥斯曼城市，1459—1683阶段覆盖本年；苏丹为穆罕默德二世。包络外贝尔格莱德不是同一控制方。",
+            "sources": [
+              "emBalkanSmederevo"
+            ]
+          },
+          "krusevac": {
+            "text": "1454—1455战后永久奥斯曼化的城市，本年仍在这一阶段；没有据本条编造每年新守将和人口统计。",
+            "sources": [
+              "emBalkanKrusevac"
+            ]
+          },
+          "belgrade": {
+            "text": "匈牙利王国边防城市，本年国王为马加什一世。1456防守成功与1521奥斯曼征服分开；历史塞尔维亚地域链接不是本年主权归属。",
+            "sources": [
+              "emBalkanBelgrade",
+              "emBalkanSmederevo",
+              "emCentralHungary",
+              "emCentral1490"
+            ]
+          }
+        }
+      },
+      "bosnia-late": {
+        "ruler": "博博瓦茨奥斯曼；亚伊采匈牙利边防",
+        "status": "1463之后两方据点并存。名义波斯尼亚王号不能替代实际控制，灰褐色只作混合地域阅读。",
+        "sources": [
+          "emBalkanBobovac",
+          "emBalkanJajceSite"
+        ],
+        "cities": {
+          "bobovac": {
+            "text": "1463年5月失守后的奥斯曼城市；1503与1519和约仍列其为苏丹城市。北面亚伊采另属匈牙利边防，不将本地域统一着色为实控。",
+            "sources": [
+              "emBalkanBobovac"
+            ]
+          },
+          "jajce": {
+            "text": "匈牙利边防体系下的亚伊采，本年国王为马加什一世。1463夺回后匈牙利阶段延续至本阶段之后；博博瓦茨奥斯曼控制另看。",
+            "sources": [
+              "emBalkanJajce",
+              "emBalkanJajceSite",
+              "emCentralHungary",
+              "emCentral1490"
+            ]
+          }
+        }
+      },
+      "morea-late": {
+        "ruler": "奥斯曼穆罕默德二世；莫东另属威尼斯",
+        "status": "科林斯1458、米斯特拉1460后属奥斯曼；莫东1500终点尚未发生，海港不能随中央公国同年改属。",
+        "sources": [
+          "emBalkanCorinth",
+          "emBalkanMistra",
+          "southMethoni"
+        ],
+        "cities": {
+          "mystras": {
+            "text": "米斯特拉1460投降后的奥斯曼城市；科林斯1458、威尼斯莫东1500的终点不同，不把全半岛归属混作同一年。",
+            "sources": [
+              "emBalkanMistra",
+              "emBalkanCorinth",
+              "southMethoni"
+            ]
+          },
+          "acorinth": {
+            "text": "科林斯卫城1458已进入奥斯曼阶段；不是到米斯特拉1460失守才变化。城市点不是完整地峡疆界。",
+            "sources": [
+              "emBalkanCorinth"
+            ]
+          },
+          "methoni": {
+            "text": "莫东港堡仍属威尼斯共和国，1500终点尚未发生；不能随内陆米斯特拉的1460征服同步改属。",
+            "sources": [
+              "southMethoni"
+            ]
+          }
+        }
+      },
+      "albania-late": {
+        "ruler": "克鲁亚、莱什城和斯库台奥斯曼；都拉斯威尼斯",
+        "status": "克鲁亚/莱什城1478、斯库台1479年1月协议后移交分开；都拉斯1501终点尚在后来，不能整个海岸同时改色。",
+        "sources": [
+          "emBalkanMeksi",
+          "emBalkanCoasts"
+        ],
+        "cities": {
+          "kruja": {
+            "text": "克鲁亚1478投降之后已归奥斯曼；1466威尼斯取得堡垒和1478失守是不同事件，未将斯坎德培本人继续写成本年领主。",
+            "sources": [
+              "emBalkanIOS",
+              "emBalkanMeksi"
+            ]
+          },
+          "lezhe": {
+            "text": "莱什城1478后归奥斯曼；莱什岛1506是另一对象，尚未到达其终点。",
+            "sources": [
+              "emBalkanMeksi"
+            ]
+          },
+          "shkoder": {
+            "text": "1478围城、1479年1月协议与随后移交分别看；本年末斯库台已为奥斯曼城市。都拉斯不是同年同步变化。",
+            "sources": [
+              "emBalkanCoasts",
+              "emBalkanMeksi"
+            ]
+          },
+          "durres": {
+            "text": "都拉斯仍由威尼斯掌握，1501才归奥斯曼；不能因克鲁亚、莱什、斯库台已失守而把全部沿海同步改色。",
+            "sources": [
+              "emBalkanCoasts",
+              "emBalkanMeksi"
+            ]
+          }
+        },
+        "communities": {
+          "shkoder": {
+            "people": {
+              "text": "1479移交之后教堂改作清真寺是建筑和宗教制度变化；不能推出全体居民同年改宗、迁走或换母语。",
+              "sources": [
+                "emBalkanMeksi"
+              ]
+            }
+          }
+        }
+      },
+      "wallachia-late": {
+        "ruler": "巴萨拉布四世“年轻者”（采佩卢什）",
+        "status": "1479商人通行保证提供独立本年锚点；赖奥塔是流亡竞争者，不把两名巴萨拉布合为同一在位者。王公、奥斯曼宗主和商人安全权分层。",
+        "sources": [
+          "emKeyWallTrade",
+          "emBalkanRulers"
+        ],
+        "communities": {
+          "curtea-de-arges": {
+            "people": {
+              "text": "1479商人通行保证涉及布拉索夫/特兰西瓦尼亚商人与瓦拉几亚臣民安全，属公国制度比较，不是本城全体居民调查。所读为研究转引，未称原件已读。",
+              "sources": [
+                "emKeyWallTrade"
+              ]
+            }
+          },
+          "targoviste": {
+            "people": {
+              "text": "1479商人通行保证涉及布拉索夫/特兰西瓦尼亚商人与瓦拉几亚臣民安全，属公国制度比较，不是本城全体居民调查。所读为研究转引，未称原件已读。",
+              "sources": [
+                "emKeyWallTrade"
+              ]
+            }
+          }
+        }
+      },
+      "moldavia-late": {
+        "ruler": "斯特凡三世",
+        "status": "白堡、基利亚仍属公国，基利亚本年修新堡；1484两港失守、1485对波兰臣服礼尚在后来，不能提前套用。",
+        "sources": [
+          "riverBlackSeaCities",
+          "emBalkanRulers"
+        ],
+        "cities": {
+          "suceava": {
+            "text": "斯特凡三世治下的苏恰瓦公国中心；两港本年仍属公国。",
+            "sources": [
+              "emBalkanRulers",
+              "riverBlackSeaCities"
+            ]
+          },
+          "cetatea-alba": {
+            "text": "白堡：斯特凡三世公国的河口港城，1484年8月失守尚未发生。德涅斯特河口与多瑙河基利亚不是同一港口。",
+            "sources": [
+              "riverBlackSeaCities"
+            ]
+          },
+          "chilia": {
+            "text": "基利亚河段：斯特凡1465取得后，本年在北岸修新堡；1484年7月失守尚在后来。不得把劳工传说数字当全城人口。点位只定位河段，未强定古堡就是今天某座旧城或新城。",
+            "sources": [
+              "riverBlackSeaCities"
+            ]
+          }
+        },
+        "parts": [
+          "苏恰瓦内陆治理核心",
+          "白堡与基利亚本年仍属公国，基利亚修新堡",
+          "1484两港失守、1485臣服礼都尚未发生"
+        ]
+      },
+      "tarnovo-late": {
+        "ruler": "奥斯曼穆罕默德二世辖下地方官",
+        "status": "特尔诺沃在尼科波利斯桑贾克下属卡扎；本年税册与后来1516税册分开，不再标独立保加利亚王国。",
+        "sources": [
+          "emBalkanTarnovo",
+          "emBalkanRulers"
+        ],
+        "communities": {
+          "tarnovo": {
+            "people": {
+              "text": "1479本年税册登记穆斯林/基督徒税役户；登记制度不等于完整人口、人种比例或1516普查。",
+              "sources": [
+                "emBalkanTarnovo"
+              ]
+            },
+            "language": {
+              "text": "税册宗教户别不是母语分类；现代土耳其语研究文章也不是本年居民口语材料。",
+              "sources": [
+                "emBalkanTarnovo"
+              ]
+            }
+          }
+        }
+      },
+      "vidin-late": {
+        "ruler": "奥斯曼穆罕默德二世辖下河堡与地方官",
+        "status": "奥斯曼河防地方中心，1455税册是较早材料，1502匈牙利袭扰尚未发生，不复制为本年人口或战况。",
+        "sources": [
+          "emBalkanVidin",
+          "emBalkanRulers"
+        ],
+        "communities": {
+          "vidin": {
+            "people": {
+              "text": "1455税册为较早的宗教税役身份材料，不能自动变成本年人口数字；主权、驻军和城乡税役户分开。",
+              "sources": [
+                "emBalkanVidin"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "year": 1495,
+    "event": "北返战争、城市复归与仍未取得的帝号",
+    "moment": "1495年年末；年内城市、城堡及继位阶段分别标注",
+    "summary": "查理八世北返并在福尔诺沃交战，费兰迪诺恢复那不勒斯城区但部分堡垒仍为法军。葡萄牙、瓦拉几亚本年换主；马克西米连仍是罗马人的国王，不能提前称皇帝。",
+    "change": "1494战争开端不等于1495法国始终占领那不勒斯。比萨仍抗争、曼努埃尔与拉杜年末已继位，立陶宛婚礼和莫斯科继承层次也各有程序。",
+    "focus": [
+      [
+        "naples",
+        "那不勒斯：城区与卵堡不同属"
+      ],
+      [
+        "fornovo-taro",
+        "福尔诺沃：7月6日与继续撤退"
+      ],
+      [
+        "pisa",
+        "比萨：仍在抵抗佛罗伦萨"
+      ],
+      [
+        "lisbon",
+        "里斯本：曼努埃尔已继位"
+      ],
+      [
+        "targoviste",
+        "特尔戈维什泰：拉杜已为主君"
+      ],
+      [
+        "moscow",
+        "莫斯科：尚未1498孙辈加冕"
+      ]
+    ],
+    "realms": {
+      "west-francia": {
+        "ruler": "查理八世",
+        "status": "1483—1498在位，意大利远征不取消法国内部王国和城市的不同制度。",
+        "sources": [
+          "emFrance"
+        ]
+      },
+      "east-francia": {
+        "ruler": "罗马人的国王马克西米连一世，尚非皇帝",
+        "status": "1493父亲腓特烈三世去世后独掌王权，1508才采用当选罗马皇帝称号。1495沃尔姆斯改革不是在法兰克福举行一次新选举或皇帝登基。",
+        "sources": [
+          "emMaximilian",
+          "emKeyCourt1495"
+        ],
+        "cities": {
+          "frankfurt": {
+            "text": "法兰克福是帝国城市；本年罗马人的国王马克西米连尚非皇帝，沃尔姆斯改革不是在本城发生的新选举。",
+            "sources": [
+              "emFrederick",
+              "emMaximilian",
+              "emKeyCourt1495"
+            ]
+          },
+          "wittenberg": {
+            "text": "萨克森地方权力下的维滕贝格；选侯为1486继位的腓特烈智者；1502大学创立、1517宗教争论尚在后来，不提前出现一个新教国家。",
+            "sources": [
+              "emKeyErnst",
+              "emKeyFrederick"
+            ]
+          }
+        },
+        "communities": {
+          "frankfurt": {
+            "people": {
+              "text": "1495年8月7日帝国法院组织法区分审判官、16名陪审员与法律职业；这是在沃尔姆斯制定的制度比较，不是法兰克福全体居民调查。",
+              "sources": [
+                "emKeyCourt1495"
+              ]
+            },
+            "language": {
+              "text": "法令目录标早期新高地德语；现代目录、原始法律书写与本城口语分开，也不据法令推断全帝国实际执行。",
+              "sources": [
+                "emKeyCourt1495"
+              ]
+            }
+          }
+        }
+      },
+      "england": {
+        "ruler": "亨利七世",
+        "status": "1485—1509在位；沃贝克的王位主张与在位国王分开，不据竞争者主张改写本年王位。",
+        "sources": [
+          "emHenryVII",
+          "emJamesIV"
+        ],
+        "communities": {
+          "london": {
+            "people": {
+              "text": "卡克斯顿1491已去世，de Worde接续印刷。1494《完善的阶梯》受玛格丽特·博福特赞助，作为较早文物例证，不能说卡克斯顿1495亲自印刷。",
+              "sources": [
+                "emCaxton"
+              ]
+            },
+            "language": {
+              "text": "回看1494英文印本，馆藏Bv.2.7；译者、赞助者和读者群体不同，不由一书推断本年全部居民口语。",
+              "sources": [
+                "emCaxton"
+              ]
+            }
+          }
+        }
+      },
+      "scotland": {
+        "ruler": "詹姆斯四世",
+        "status": "本年支持珀金·沃贝克，不等于实际统治英格兰；1503英苏王室婚姻仍在后来。",
+        "sources": [
+          "emJamesIV"
+        ]
+      },
+      "castile-crown": {
+        "ruler": "伊莎贝拉一世与斐迪南",
+        "status": "1492格拉纳达交城已经发生，卡斯蒂利亚与阿拉贡的法律、机构和王冠仍分开；1496授予的天主教双王称号不提前作为本年正式称号。",
+        "sources": [
+          "emIsabella",
+          "emGranada1492"
+        ]
+      },
+      "aragon-crown": {
+        "ruler": "斐迪南二世",
+        "status": "阿拉贡王冠及加泰罗尼亚、瓦伦西亚、岛屿的不同制度仍在；与卡斯蒂利亚同君主不成为同一省。",
+        "sources": [
+          "emKeyFerdinandAragon"
+        ]
+      },
+      "portugal-late": {
+        "ruler": "曼努埃尔一世",
+        "status": "1495年继位，年末不再是若昂二世在位。1496年12月5日驱逐敕令尚未颁布，不能从邻国1492法律直接倒填本国。",
+        "sources": [
+          "emManuel",
+          "emJoao"
+        ]
+      },
+      "navarre-late": {
+        "ruler": "卡塔利娜一世与胡安三世共同君主",
+        "status": "1484婚姻与1494共同加冕已经发生；1512征服和后来王冠调整尚未发生，本年仍是纳瓦拉王国。",
+        "sources": [
+          "emKeyNavarre1494"
+        ],
+        "parts": [
+          "潘普洛纳及山南核心",
+          "图德拉、山北地域及地方法制分别看",
+          "1512征服与后来的复国战争尚未发生"
+        ]
+      },
+      "granada-late": {
+        "ruler": "伊莎贝拉与斐迪南王冠下的格拉纳达地域",
+        "status": "1492交城以后已非独立纳斯里德政权；政权改变不代表穆斯林居民同年全部消失或已普遍改宗。",
+        "sources": [
+          "emGranada1492"
+        ]
+      },
+      "burgundy-duchy": {
+        "ruler": "法国查理八世控制下的第戎地域",
+        "status": "公国本部仍与低地分开；菲利普的勃艮第头衔不能证明实际控制第戎。1477特权文书是既往制度材料。",
+        "sources": [
+          "emFrance",
+          "emDijon",
+          "emLowPhilip"
+        ]
+      },
+      "flanders": {
+        "ruler": "菲利普美男子，亲政阶段",
+        "status": "1493/1494各地认可亲政以后，不沿用1482后的幼年摄政；各城市和等级特权没有因亲政全部取消。",
+        "sources": [
+          "emLowPhilip",
+          "emPrivilege"
+        ],
+        "communities": {
+          "bruges": {
+            "people": {
+              "text": "1462卡克斯顿任英格兰商人社群总管，作为较早跨境团体例证；不等于本年全城居民都来自英格兰。",
+              "sources": [
+                "emCaxton"
+              ]
+            }
+          }
+        }
+      },
+      "brabant-late": {
+        "ruler": "菲利普美男子，亲政阶段",
+        "status": "布拉班特公国和城市仍保各自制度，不能把整个低地视为已经取消地方权利的一块国家。",
+        "sources": [
+          "emLowPhilip"
+        ]
+      },
+      "holland-late": {
+        "ruler": "菲利普美男子，亲政阶段",
+        "status": "荷兰、泽兰与地方机关仍分层；1477行政语言特权是注明年代的旧法律，不是本年口语普查。",
+        "sources": [
+          "emLowPhilip",
+          "emPrivilege"
+        ],
+        "communities": {
+          "the-hague": {
+            "language": {
+              "text": "1477荷兰/泽兰特别特权要求行政使用荷兰语，保留海牙地方机关；这是注明年代的旧法律，不是本年全体居民口语普查。",
+              "sources": [
+                "emPrivilege"
+              ]
+            }
+          }
+        }
+      },
+      "hainaut-late": {
+        "ruler": "菲利普美男子，亲政阶段",
+        "status": "埃诺伯国与其他低地领地分别治理；同王朝和勃艮第称号不等于法国第戎也在其实际控制下。",
+        "sources": [
+          "emLowPhilip",
+          "emDijon"
+        ]
+      },
+      "milan-late": {
+        "ruler": "卢多维科·斯福尔扎，米兰公爵",
+        "status": "1495诺瓦拉6月被奥尔良公爵取得，10月9日韦尔切利和约后收回；年末不能继续套夏季法国据守状态。",
+        "sources": [
+          "emKeyLudovico"
+        ]
+      },
+      "florence-late": {
+        "ruler": "共和国大议会与执政团；萨沃纳罗拉有政治影响",
+        "status": "1494年12月通过制度、1495年实施；萨沃纳罗拉没有担任公职，不是共和国元首。比萨仍在反抗佛罗伦萨，1502索德里尼终身旗手尚未出现。",
+        "sources": [
+          "emKeyFlorence"
+        ],
+        "cities": {
+          "pisa": {
+            "text": "比萨：1494反叛后仍自行保卫独立、抵抗佛罗伦萨；不能由佛罗伦萨地域链接判其已被重新征服。",
+            "sources": [
+              "italyPisa",
+              "emKeyFlorence"
+            ]
+          }
+        },
+        "communities": {
+          "florence": {
+            "people": {
+              "text": "1494年12月制度、1495年1月选举档案显示逾3600名合资格公民，属于参政资格而非城市人口总数或普选。萨沃纳罗拉未任公职。",
+              "sources": [
+                "emKeyFlorence"
+              ]
+            }
+          }
+        }
+      },
+      "venice-late": {
+        "ruler": "总督阿戈斯蒂诺·巴尔巴里戈",
+        "status": "1486—1501总督；联盟作战不表示威尼斯取得意大利同盟其他成员的全部领土，内陆和海外各据点分开。",
+        "sources": [
+          "emKeyBarbarigo",
+          "emKeyCharlesVIII"
+        ]
+      },
+      "genoa-late": {
+        "ruler": "米兰卢多维科领主权；阿戈斯蒂诺·阿多尔诺任总督",
+        "status": "共和国机构与米兰外来领主权并存；本年年底按10月和约后的阶段，与1479巴蒂斯塔总督的自主阶段不同。",
+        "sources": [
+          "emKeyGenoaAdorno",
+          "emKeyLudovico"
+        ]
+      },
+      "south-italy": {
+        "ruler": "费迪南多二世（费兰迪诺）恢复城区；部分堡垒仍法军",
+        "status": "法国2月入城，费兰迪诺7月7日恢复城区，新堡12月8日投降；卵堡仍由法军占据至1496年2月。混合色不表示整个南部王国已一方完全控制。",
+        "sources": [
+          "emKeyNaples1495"
+        ]
+      },
+      "sicily": {
+        "ruler": "斐迪南二世，岛上西西里国王",
+        "status": "巴勒莫仍是岛上王国；大陆那不勒斯法国进城与费兰迪诺复归，没有使岛上王位同步易手。",
+        "sources": [
+          "emKeyFerdinandAragon",
+          "emKeyNaples1495"
+        ]
+      },
+      "italy": {
+        "ruler": "其他地域参照；罗马教宗亚历山大六世",
+        "status": "罗马在本包络外作教宗比较；法国军队年初通过罗马不等于教宗在位终结，不设统一意大利君主。",
+        "sources": [
+          "emPopes",
+          "emKeyCharlesVIII"
+        ],
+        "cities": {
+          "rome": {
+            "text": "本年罗马教宗为亚历山大六世，1492—1503在位。年初法国军队通过并非教宗职位终止。本城是其他意大利参照块外比较点，不代表全部意大利由教宗直辖。",
+            "sources": [
+              "emPopes",
+              "emKeyCharlesVIII"
+            ]
+          }
+        }
+      },
+      "denmark-late": {
+        "ruler": "汉斯（约翰），丹麦国王",
+        "status": "丹挪同君主；瑞典仍由老斯滕摄政，1497拥戴及加冕尚未发生。丹麦语印本与政治王冠分开。",
+        "sources": [
+          "emNorthHans",
+          "emNorthStenOld",
+          "emNorthPrint1495"
+        ],
+        "communities": {
+          "copenhagen": {
+            "people": {
+              "text": "1495《丹麦韵文编年史》印刷者Gotfred来自荷兰，体现具体人员与书籍交流，不是全城市民祖源统计。",
+              "sources": [
+                "emNorthPrint1495"
+              ]
+            },
+            "language": {
+              "text": "1495本年丹麦语印本与此前1483拉丁印本分开；书籍、官署和居民口语不等同。",
+              "sources": [
+                "emNorthPrint1495"
+              ]
+            }
+          }
+        }
+      },
+      "norway-late": {
+        "ruler": "汉斯，挪威国王",
+        "status": "保留挪威王国身份；不提前填写1506以后克里斯蒂安副王或1514加冕阶段。",
+        "sources": [
+          "emNorthHans",
+          "emNorthNorway"
+        ],
+        "communities": {
+          "bergen": {
+            "people": {
+              "text": "1455修院遭焚后修会1478已经返回；本年不能仍写成正在遭1455焚毁。汉萨商人、王室人员和本地居民身份分开。",
+              "sources": [
+                "emNorthBergen"
+              ]
+            }
+          }
+        }
+      },
+      "sweden-late": {
+        "ruler": "老斯滕·斯图雷，摄政",
+        "status": "仍处1470—1497摄政阶段，1483条件承认汉斯未即落实。本年芬兰战争不涂成整个瑞典被丹麦或莫斯科占领。",
+        "sources": [
+          "emNorthStenOld",
+          "emNorthHans"
+        ],
+        "communities": {
+          "uppsala": {
+            "people": {
+              "text": "大学1477已经开课，章程在Strängnäs签署而非乌普萨拉；大学团体不是全体市民，1515以后衰落也未提前套用。",
+              "sources": [
+                "emNorthUppsala1477"
+              ]
+            }
+          }
+        }
+      },
+      "poland": {
+        "ruler": "扬·阿尔布雷希特（约翰一世）",
+        "status": "1492以后与立陶宛由不同兄弟统治；1496彼得库夫法令尚未发生，不以未来法律填本年。",
+        "sources": [
+          "emCentralJohn"
+        ]
+      },
+      "lithuania": {
+        "ruler": "亚历山大，立陶宛大公",
+        "status": "本年与伊凡三世之女叶莲娜结婚；1494和约与1495婚姻不等于莫斯科吞并立陶宛，1501兼波兰王位尚未发生。",
+        "sources": [
+          "emKeyAlexander"
+        ]
+      },
+      "bohemia": {
+        "ruler": "弗拉迪斯拉夫二世（兼匈牙利乌拉斯洛二世）",
+        "status": "1490后兼两王冠并联回诸地域，宫廷重心在布达；不能说两王国全部制度已合并或布拉格已不存在。",
+        "sources": [
+          "emCentral1490",
+          "emCentralBohemia"
+        ]
+      },
+      "hungary": {
+        "ruler": "乌拉斯洛二世（同人亦为波希米亚弗拉迪斯拉夫二世）",
+        "status": "1490继位后的阶段，马加什已去世；哈布斯堡继承主张不等于本年已取得匈牙利实际王权。",
+        "sources": [
+          "emCentral1490"
+        ]
+      },
+      "moscow-rus": {
+        "ruler": "伊凡三世",
+        "status": "伊凡年轻者1490已死；瓦西里管特维尔领产但尚无共同大公地位，孙德米特里1498加冕尚未发生。特维尔分封与普斯科夫地方制度分别看。",
+        "sources": [
+          "emEastIvanIII",
+          "emEastTver",
+          "emEastPskov"
+        ],
+        "cities": {
+          "moscow": {
+            "text": "伊凡三世。伊凡年轻者1490已死；瓦西里管特维尔领产但尚无共同大公地位，孙德米特里1498加冕尚未发生。特维尔分封与普斯科夫地方制度分别看。",
+            "sources": [
+              "emEastIvanIII"
+            ]
+          },
+          "novgorod": {
+            "text": "1478之后由莫斯科总督治理，维彻已废。德国商馆1494已关闭，1495仍在关闭阶段；不是本年才首次关闭。",
+            "sources": [
+              "emEastIvanIII"
+            ]
+          },
+          "tver": {
+            "text": "特维尔：1490后瓦西里管理的单独王族领产，处莫斯科控制下；瓦西里没有共同大公地位，1497后最终整合未提前完成。",
+            "sources": [
+              "emEastTver",
+              "emEastIvanIII"
+            ]
+          },
+          "pskov": {
+            "text": "普斯科夫地方维彻、市长与莫斯科总督权力并存，1510废除尚未发生。没有强填本批未核齐的个人王公名单或全境驻军。",
+            "sources": [
+              "emEastPskov",
+              "emEastIvanIII"
+            ]
+          }
+        },
+        "communities": {
+          "moscow": {
+            "people": {
+              "text": "1475—1479建筑活动是较早的人员交流证据，不推断同一批工匠1495全都仍在城；本年尚无1498德米特里加冕。",
+              "sources": [
+                "emEastCathedral",
+                "emEastIvanIII"
+              ]
+            }
+          }
+        }
+      },
+      "straits": {
+        "ruler": "奥斯曼苏丹巴耶济德二世",
+        "status": "1481—1512在位。杰姆本年在欧洲去世，不是布尔萨新政权或帝国分割；1496贸易封闭、后续战争不能提前。",
+        "sources": [
+          "emEastBayezid"
+        ]
+      },
+      "serbia-late": {
+        "ruler": "奥斯曼巴耶济德二世；贝尔格莱德另属匈牙利",
+        "status": "斯梅代雷沃和克鲁舍瓦茨奥斯曼；贝尔格莱德匈牙利，不能由历史塞尔维亚地域名称推导统一主权。",
+        "sources": [
+          "emBalkanSmederevo",
+          "emBalkanKrusevac",
+          "emBalkanBelgrade"
+        ],
+        "cities": {
+          "smederevo": {
+            "text": "奥斯曼城市，1459—1683阶段覆盖本年；苏丹为巴耶济德二世。包络外贝尔格莱德不是同一控制方。",
+            "sources": [
+              "emBalkanSmederevo"
+            ]
+          },
+          "krusevac": {
+            "text": "1454—1455战后永久奥斯曼化的城市，本年仍在这一阶段；没有据本条编造每年新守将和人口统计。",
+            "sources": [
+              "emBalkanKrusevac"
+            ]
+          },
+          "belgrade": {
+            "text": "匈牙利王国边防城市，本年国王为乌拉斯洛二世。1456防守成功与1521奥斯曼征服分开；历史塞尔维亚地域链接不是本年主权归属。",
+            "sources": [
+              "emBalkanBelgrade",
+              "emBalkanSmederevo",
+              "emCentralHungary",
+              "emCentral1490"
+            ]
+          }
+        }
+      },
+      "bosnia-late": {
+        "ruler": "博博瓦茨奥斯曼；亚伊采匈牙利边防",
+        "status": "仍须同时呈现两方据点，不生成整个波斯尼亚由同一君主直接控制的精确面。",
+        "sources": [
+          "emBalkanBobovac",
+          "emBalkanJajceSite"
+        ],
+        "cities": {
+          "bobovac": {
+            "text": "1463年5月失守后的奥斯曼城市；1503与1519和约仍列其为苏丹城市。北面亚伊采另属匈牙利边防，不将本地域统一着色为实控。",
+            "sources": [
+              "emBalkanBobovac"
+            ]
+          },
+          "jajce": {
+            "text": "匈牙利边防体系下的亚伊采，本年国王为乌拉斯洛二世。1463夺回后匈牙利阶段延续至本阶段之后；博博瓦茨奥斯曼控制另看。",
+            "sources": [
+              "emBalkanJajce",
+              "emBalkanJajceSite",
+              "emCentralHungary",
+              "emCentral1490"
+            ]
+          }
+        }
+      },
+      "morea-late": {
+        "ruler": "奥斯曼巴耶济德二世；莫东另属威尼斯",
+        "status": "米斯特拉、科林斯仍奥斯曼，莫东1500终点尚未发生；内陆和沿海不是同一政治单元。",
+        "sources": [
+          "emBalkanMistra",
+          "emBalkanCorinth",
+          "southMethoni"
+        ],
+        "cities": {
+          "mystras": {
+            "text": "米斯特拉1460投降后的奥斯曼城市；科林斯1458、威尼斯莫东1500的终点不同，不把全半岛归属混作同一年。",
+            "sources": [
+              "emBalkanMistra",
+              "emBalkanCorinth",
+              "southMethoni"
+            ]
+          },
+          "acorinth": {
+            "text": "科林斯卫城1458已进入奥斯曼阶段；不是到米斯特拉1460失守才变化。城市点不是完整地峡疆界。",
+            "sources": [
+              "emBalkanCorinth"
+            ]
+          },
+          "methoni": {
+            "text": "莫东港堡仍属威尼斯共和国，1500终点尚未发生；不能随内陆米斯特拉的1460征服同步改属。",
+            "sources": [
+              "southMethoni"
+            ]
+          }
+        }
+      },
+      "albania-late": {
+        "ruler": "克鲁亚、莱什城和斯库台奥斯曼；都拉斯威尼斯",
+        "status": "1478/1479各城交接后，都拉斯仍属威尼斯至1501。莱什岛1506不是莱什城1478，也不能倒填本年已被取得。",
+        "sources": [
+          "emBalkanMeksi",
+          "emBalkanCoasts"
+        ],
+        "cities": {
+          "kruja": {
+            "text": "克鲁亚1478投降之后已归奥斯曼；1466威尼斯取得堡垒和1478失守是不同事件，未将斯坎德培本人继续写成本年领主。",
+            "sources": [
+              "emBalkanIOS",
+              "emBalkanMeksi"
+            ]
+          },
+          "lezhe": {
+            "text": "莱什城1478后归奥斯曼；莱什岛1506是另一对象，尚未到达其终点。",
+            "sources": [
+              "emBalkanMeksi"
+            ]
+          },
+          "shkoder": {
+            "text": "斯库台已过1479年1月协议和移交阶段，本年仍奥斯曼。都拉斯不是同年同步变化。",
+            "sources": [
+              "emBalkanCoasts",
+              "emBalkanMeksi"
+            ]
+          },
+          "durres": {
+            "text": "都拉斯仍由威尼斯掌握，1501才归奥斯曼；不能因克鲁亚、莱什、斯库台已失守而把全部沿海同步改色。",
+            "sources": [
+              "emBalkanCoasts",
+              "emBalkanMeksi"
+            ]
+          }
+        },
+        "communities": {
+          "shkoder": {
+            "people": {
+              "text": "1479移交之后教堂改作清真寺是建筑和宗教制度变化；不能推出全体居民同年改宗、迁走或换母语。",
+              "sources": [
+                "emBalkanMeksi"
+              ]
+            }
+          }
+        }
+      },
+      "wallachia-late": {
+        "ruler": "拉杜四世（大拉杜）",
+        "status": "1495秋父亲弗拉德四世末期之后成为主君；此前拉杜已参与共治，不是本年才第一次有职衔。9月8日为父亲末份已知主君文书，不强定精确继位日。",
+        "sources": [
+          "emKeyRadu",
+          "emBalkanRulers"
+        ],
+        "communities": {
+          "curtea-de-arges": {
+            "people": {
+              "text": "1495主君此前共治、1494年3月16日比斯特里察修院确认文书涉及贵族、教会与财产权，是精英个案；1498文书、1496—1497钟铭未倒填本年。",
+              "sources": [
+                "emKeyRadu"
+              ]
+            }
+          },
+          "targoviste": {
+            "people": {
+              "text": "1495主君此前共治、1494年3月16日比斯特里察修院确认文书涉及贵族、教会与财产权，是精英个案；1498文书、1496—1497钟铭未倒填本年。",
+              "sources": [
+                "emKeyRadu"
+              ]
+            }
+          }
+        }
+      },
+      "moldavia-late": {
+        "ruler": "斯特凡三世；两港另属奥斯曼",
+        "status": "苏恰瓦内陆公国仍由斯特凡治理；基利亚1484年7月、白堡8月失守，两港丧失不是公国全境兼并。",
+        "sources": [
+          "riverBlackSeaCities",
+          "emBalkanRulers"
+        ],
+        "cities": {
+          "suceava": {
+            "text": "斯特凡三世治下的苏恰瓦公国中心；两港已奥斯曼，公国内陆仍有地方王公，不是全境改省。",
+            "sources": [
+              "emBalkanRulers",
+              "riverBlackSeaCities"
+            ]
+          },
+          "cetatea-alba": {
+            "text": "白堡：1484年8月后为奥斯曼港堡；苏恰瓦核心仍有地方王公。德涅斯特河口与多瑙河基利亚不是同一港口。",
+            "sources": [
+              "riverBlackSeaCities"
+            ]
+          },
+          "chilia": {
+            "text": "基利亚河段：1484年7月后已为奥斯曼港堡；链接苏恰瓦不表示恢复公国控制。点位只定位河段，未强定古堡就是今天某座旧城或新城。",
+            "sources": [
+              "riverBlackSeaCities"
+            ]
+          }
+        }
+      },
+      "tarnovo-late": {
+        "ruler": "奥斯曼巴耶济德二世辖下地方官",
+        "status": "仍为奥斯曼尼科波利斯桑贾克所属卡扎；1479税册是较早证据，1516税册尚未发生，不当本年人口普查。",
+        "sources": [
+          "emBalkanTarnovo",
+          "emBalkanRulers"
+        ],
+        "communities": {
+          "tarnovo": {
+            "people": {
+              "text": "回看注明年代的1479税册：登记穆斯林/基督徒税役户；登记制度不等于完整人口、人种比例或1516普查。",
+              "sources": [
+                "emBalkanTarnovo"
+              ]
+            },
+            "language": {
+              "text": "税册宗教户别不是母语分类；现代土耳其语研究文章也不是本年居民口语材料。",
+              "sources": [
+                "emBalkanTarnovo"
+              ]
+            }
+          }
+        }
+      },
+      "vidin-late": {
+        "ruler": "奥斯曼巴耶济德二世辖下地方官与河堡",
+        "status": "维丁仍奥斯曼地方中心；1502匈牙利袭扰尚未发生，也不以未来袭扰改变本年控制者。",
+        "sources": [
+          "emBalkanVidin",
+          "emBalkanRulers"
+        ],
+        "communities": {
+          "vidin": {
+            "people": {
+              "text": "1455税册为较早的宗教税役身份材料，不能自动变成本年人口数字；主权、驻军和城乡税役户分开。",
+              "sources": [
+                "emBalkanVidin"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+]

@@ -14,7 +14,7 @@ describe('1455-1517 Balkan regional and coastal context',()=>{
    for(const c of cores)for(const p of c.cities){expect(historicalDetail(p.id,y)?.id).toBe(`${p.id}-early-modern-balkan-${y}`);expect(partitionPlaceIds(y)).toContain(p.id);}
   }
   for(const d of [...earlyModernBalkanDetails,...earlyModernBalkanMoments]){expect(ancientPlaces.filter(p=>p.id===d.placeId)).toHaveLength(1);for(const id of d.related)expect(ancientPlaces.some(p=>p.id===id),id).toBe(true);for(const f of [d.polity,d.territory,d.people,d.language,d.nameNote])for(const k of f.sources)expect(historySources[k]?.url,k).toMatch(/^https:/);}
-  for(const y of [1456,1460,1463,1478,1479,1500,1501])expect(partitionAt(y)).toBeUndefined();
+  for(const y of [1456,1460,1463,1478,1500,1501])expect(partitionAt(y)).toBeUndefined();
  });
  it('does not annex three distinct Serbian cities together in1455 or confuse1456 siege with1521 conquest',()=>{
   expect(historicalDetail('smederevo',1455)?.polity.text).toContain('久拉吉');expect(historicalDetail('krusevac',1455)?.polity.text).toContain('1454—1455');
