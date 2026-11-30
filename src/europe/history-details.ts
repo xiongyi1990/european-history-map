@@ -89,6 +89,10 @@ export const historicalDetails:HistoricalDetail[]=[
 ];
 export function historicalDetail(placeId:string,year:number){return historicalDetails.find(d=>d.placeId===placeId&&year>=d.from&&year<=d.to);}
 export function detailsAt(year:number){return historicalDetails.filter(d=>year>=d.from&&year<=d.to);}
+const placeFirstYear=new Map<string,number>();
+for(const d of historicalDetails){const f=placeFirstYear.get(d.placeId);if(f===undefined||d.from<f)placeFirstYear.set(d.placeId,d.from);}
+/** Year of a place's earliest dated record (for an event site, the event itself; later records are retrospectives). */
+export function firstRecordYear(placeId:string){return placeFirstYear.get(placeId);}
 export function detailHistory(placeId:string){return historicalDetails.filter(d=>d.placeId===placeId).sort((a,b)=>a.from-b.from);}
 export function alignmentAt(placeId:string,year:number){
  if(year!==-431)return undefined;

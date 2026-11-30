@@ -3,12 +3,14 @@ import {createHash} from 'node:crypto';
 import {historicalDetails,historyWindows} from '../src/europe/history-details';
 import {historicalTurningPoints} from '../src/europe/historical-chronology';
 import {partitionAt,partitionYears} from '../src/europe/frankish-partitions';
-import {partitionAreas,partitionPlaceIds} from '../src/europe/frankish-partition-map';
+import {partitionAreas,partitionPlaceIds,loadPartitionGeometry,partitionGeometryYears} from '../src/europe/frankish-partition-map';
 import {ancientPlaces,allBattles} from '../src/europe/model';
 import {boundarySnapshots} from '../src/atlas-data/historical-boundaries';
 import {medievalRealmFrames} from '../src/europe/medieval-realms';
 import {courseDocument} from '../src/europe/course-sources';
 import ranges from '../src/europe/course-chapter-ranges.json';
+// The app loads partition geometry per year on demand; the audit needs every year in memory first.
+for(const y of partitionGeometryYears()){try{await loadPartitionGeometry(y);}catch(e){console.error(`无法加载 ${y} 年分国几何：`,e);process.exit(1);}}
 const root=new URL('../',import.meta.url);
 const read=(path:string)=>JSON.parse(readFileSync(new URL(path,root),'utf8'));
 const ledger=read('docs/atlas-review-ledger.json');

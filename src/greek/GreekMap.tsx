@@ -1,15 +1,21 @@
 import maplibregl, { type Map as LibreMap, type GeoJSONSource } from 'maplibre-gl';
 import { useEffect, useRef, useState } from 'react';
 import { feature, mesh } from 'topojson-client';
-import land from 'world-atlas/land-50m.json';
-import countries from 'world-atlas/countries-50m.json';
 import { campColors, places, type Layer, type Camp } from './data';
 import { battleRoutes, type Battle, type Coordinate } from './battles';
 import { landforms, landformPresets, type Landform } from './landforms';
 import { Mountain, Waves, Sprout, X, ExternalLink } from 'lucide-react';
 
-const landData = feature(land,land.objects.land) as GeoJSON.FeatureCollection;
-const modernBorders = mesh(countries,countries.objects.countries as Parameters<typeof mesh>[1],(a,b) => a !== b);
+// World coastlines (~170 KB gzip) and modern borders (~230 KB gzip) stay out of the first bundle.
+// Coastlines load only for the dark atlases; borders only when the reader turns on the modern comparison.
+let landPromise:Promise<GeoJSON.FeatureCollection>|undefined;
+let bordersPromise:Promise<GeoJSON.MultiLineString>|undefined;
+function loadLand(){
+  return landPromise??=import('world-atlas/land-50m.json').then(({default:land})=>feature(land,land.objects.land) as GeoJSON.FeatureCollection).catch(e=>{landPromise=undefined;throw e;});
+}
+function loadBorders(){
+  return bordersPromise??=import('world-atlas/countries-50m.json').then(({default:countries})=>mesh(countries,countries.objects.countries as Parameters<typeof mesh>[1],(a,b) => a !== b)).catch(e=>{bordersPromise=undefined;throw e;});
+}
 const empty: GeoJSON.FeatureCollection = {type:'FeatureCollection',features:[]};
 export interface Camera { center:[number,number]; zoom:number; pitch:number; bearing:number; padding?:{top:number;bottom:number;left:number;right:number} }
 export interface MapCommand { ids:string[]; nonce:number; camera?:Camera; coordinates?:Coordinate[]; padding?:Camera['padding'] }
@@ -52,14 +58,14 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
       m=new maplibregl.Map({container:node.current,center:atlas?.center??[23.7,37.8],zoom:atlas?.zoom??6.5,pitch:threeD?(atlas?.pitch??58):0,bearing:threeD?(atlas?.bearing??-20):0,minZoom,maxZoom:11,maxPitch:72,
         maxBounds:atlas?.extent??[[5,28],[38,47]],attributionControl:false,canvasContextAttributes:{preserveDrawingBuffer:true},
         style:{version:8,sky:{'sky-color':'#9ebfc1','horizon-color':'#dae0c9','fog-color':'#c8d3bc','fog-ground-blend':0.85,'horizon-fog-blend':0.25},sources:{
-          land:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_50m_admin_0_countries.geojson`:landData},
+          land:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_50m_admin_0_countries.geojson`:empty},
           lakeIslands:{type:'geojson',data:light?`${location.origin}/europe-reference/osm_malaren_islands.geojson`:empty},
           lakes:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_10m_malaren.geojson`:empty},
           ladogaLake:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_10m_ladoga.geojson`:empty},
           elevation:{type:'raster-dem',tiles:[`${location.origin}/${atlas?.terrainPrefix??'greek-terrain'}/{z}/{x}/{y}.png`],tileSize:256,encoding:'terrarium',maxzoom:atlas?.maxzoom??9,bounds:atlas?.bounds??[13,33,31,43],attribution:'地形 © Mapzen / AWS Open Data'},
           relief:{type:'raster-dem',tiles:[`${location.origin}/${atlas?.terrainPrefix??'greek-terrain'}/{z}/{x}/{y}.png`],tileSize:256,encoding:'terrarium',maxzoom:atlas?.maxzoom??9,bounds:atlas?.bounds??[13,33,31,43]},
           surface:{type:'raster-dem',tiles:[`${location.origin}/${atlas?.surfacePrefix??'greek-surface'}/{z}/{x}/{y}.png`],tileSize:256,encoding:'terrarium',maxzoom:atlas?.maxzoom??9,bounds:atlas?.bounds??[13,33,31,43]},
-          borders:{type:'geojson',data:modernBorders},
+          borders:{type:'geojson',data:empty},
           alliances:{type:'geojson',data:connections()},
           comparison:{type:'geojson',data:empty},
           battleRoutes:{type:'geojson',data:empty},
@@ -159,6 +165,20 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
     }};
     m.on('move',update);update();return()=>{m.off('move',update);nodes.forEach(n=>n.marker.remove())};
   },[loaded,threeD,battle,battleStep,atlas]);
+
+  useEffect(()=>{
+    const m=map.current;if(!m||!loaded||light)return;
+    let alive=true;
+    loadLand().then(land=>{if(!alive)return;(m.getSource('land') as GeoJSONSource|undefined)?.setData(land);setError(e=>e.startsWith('海岸线')?'':e);}).catch(()=>{if(alive)setError('海岸线暂时没加载出来，刷新页面可重试；地点与地形仍可使用。');});
+    return()=>{alive=false};
+  },[loaded,light]);
+
+  useEffect(()=>{
+    const m=map.current;if(!m||!loaded||!modern)return;
+    let alive=true;
+    loadBorders().then(borders=>{if(!alive)return;(m.getSource('borders') as GeoJSONSource|undefined)?.setData(borders);setError(e=>e.startsWith('现代国界')?'':e);}).catch(()=>{if(alive)setError('现代国界暂时没加载出来，刷新页面可重试；历史地图不受影响。');});
+    return()=>{alive=false};
+  },[loaded,modern]);
 
   useEffect(()=>{
     const m=map.current;if(!m||!loaded)return;

@@ -4,14 +4,27 @@ import {expansionComparisonIds} from './early-modern-expansion';
 import expansionCores from './early-modern-expansion-cores.json';
 import earlyModernCores from './early-modern-cores.json';
 import geometry from './frankish-partition-geometry.json';
-import successorGeometry from './frankish-successor-geometry.json';
+import successorLoaders from 'virtual:successor-geometry';
 import {partitionAt,partitionRealmAt} from './frankish-partitions';
 import type {AreaLabel} from '../greek/GreekMap';
 export const partitionMapBounds:[[number,number],[number,number]]=[[-4,40.8],[17,55]];
 export function partitionBoundsAt(year:number):[[number,number],[number,number]]{return year>=1455?[[-11,35.4],[43,64.4]]:year>=1360?[[-10,35.4],[43,64.4]]:year>=1285?[[-6.8,35.8],[19,59.4]]:year>=1190?[[-6,35.8],[19,56]]:partitionMapBounds;}
+type SuccessorFeature=(typeof geometry.features)[number];
+const successorByYear=new Map<number,SuccessorFeature[]>();
+const successorPending=new Map<number,Promise<void>>();
+/** True when the year needs no lazy geometry or it has already arrived. */
+export function partitionGeometryReady(year:number){return !(year in successorLoaders)||successorByYear.has(year);}
+/** Fetch one year's successor-state geometry (small chunk) and cache it. */
+export function loadPartitionGeometry(year:number):Promise<void>{
+ if(partitionGeometryReady(year))return Promise.resolve();
+ let p=successorPending.get(year);
+ if(!p){p=(successorLoaders as Record<number,()=>Promise<SuccessorFeature[]>>)[year]().then(f=>{successorByYear.set(year,f);}).finally(()=>successorPending.delete(year));successorPending.set(year,p);}
+ return p;
+}
+export function partitionGeometryYears(){return Object.keys(successorLoaders).map(Number);}
 export function partitionAreas(year:number):GeoJSON.FeatureCollection {
  const frame=partitionAt(year);
- return {type:'FeatureCollection',features:!frame?[]:[...geometry.features,...successorGeometry.features].filter(f=>f.properties.year===year).map(f=>{const r=partitionRealmAt(year,f.properties.id)!;return {...f,properties:{...f.properties,name:r.name,atlasId:'partition:'+r.id,atlasColor:r.color,schematic:true}}})} as GeoJSON.FeatureCollection;
+ return {type:'FeatureCollection',features:!frame?[]:[...geometry.features,...(successorByYear.get(year)??[])].filter(f=>f.properties.year===year).map(f=>{const r=partitionRealmAt(year,f.properties.id)!;return {...f,properties:{...f.properties,name:r.name,atlasId:'partition:'+r.id,atlasColor:r.color,schematic:true}}})} as GeoJSON.FeatureCollection;
 }
 const labelHints:Record<string,{name:string;coords:[number,number]}>={
  'west-francia':{name:'西法兰克',coords:[1.8,47.2]},

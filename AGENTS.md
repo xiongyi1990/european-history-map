@@ -1,5 +1,19 @@
 # European history atlas project facts
 
+## Direction (2026-11-30, overrides older batch instructions below)
+
+Owner decision: the atlas serves public readers of European history (the owner is the reference reader). Success is measured by what a reader can do, not by matrix completeness.
+
+- **Paused:** daily "year × all cores × all cities" matrix batches and the 627-year six-dimension completion definition in `docs/atlas-update-plan.md`. Do not start new such batches. Existing data stays and keeps its evidence rules.
+- **Priorities, in order:**
+  1. Fast first load: the initial download must not contain every period's data; period data loads on demand. Measure the whole first-view transfer (JS + GeoJSON + terrain tiles), not only JS. Baseline 2026-11-30: JS 8.3 MB raw / 2.2 MB gzip → 3.5 MB / 1.1 MB after splitting; GeoJSON reference layers still ~7 MB.
+  2. Read-along entry: pick a book and chapter → map jumps to that year/place and lists the chapter's key places.
+  3. Story-first cards: first screen answers "where is it today, who ruled it, what happened"; sources and caveats sit behind an expander. Generic "population/language unknown" caveats appear once site-wide, not on every card.
+  4. Modern backbone: readable overviews for 1555, 1648, 1815, 1871, 1914, 1945 before further late-medieval detail.
+- Labels on the map must belong to the selected era; never show a place labelled with a far-off event year.
+- README is a product page, not a batch log. Batch notes go to `docs/`.
+- A future daily task, if restarted, adds read-along bookmarks for a few chapters per run instead of matrix rows.
+
 - This checkout is the actual atlas repository. GitHub: https://github.com/xiongyi1990/european-history-map.
 - Existing Sites identity is authoritative in `.openai/hosting.json`. Preserve its public audience and publish updates to the existing site; do not create a replacement site.
 - Continue long-running work from `docs/atlas-update-plan.md`, `docs/atlas-review-ledger.json` and the generated `artifacts/europe-atlas/update-progress.json`. Never infer completion from record counts or course links.
