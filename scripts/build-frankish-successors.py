@@ -207,6 +207,17 @@ for state in key_states:
         assert g.is_valid and not g.is_empty,(year,rid)
         for other,h in list(shapes.items())[i+1:]:assert g.intersection(h).area<1e-7,(year,rid,other)
         features.append({'type':'Feature','properties':{'year':year,'id':rid,'precision':'schematic','spatialScope':'regional-context','source':'Original fixed reading cores; independently verified1479/1495 matrix. See docs/early-modern-key-years.md','note':'Fixed geographic reading context, not annual control or ethnic boundaries. City/fortress control may differ inside one region. Modern coastline.'},'geometry':anchors[rid]})
+#1512/1516/1519 share geography only; political cells are independently sourced.
+reformation_states=json.loads((ROOT/'src/europe/early-reformation-states.json').read_text(encoding='utf-8'))
+for state in reformation_states:
+    year=state['year']
+    assert set(state['realms'])==western_ids|expansion_ids|balkan_ids
+    assert not any(f['properties']['year']==year for f in features),(year,'duplicate world frame')
+    shapes={c['id']:shape(anchors[c['id']]) for c in early_cores}
+    for i,(rid,g) in enumerate(shapes.items()):
+        assert g.is_valid and not g.is_empty,(year,rid)
+        for other,h in list(shapes.items())[i+1:]:assert g.intersection(h).area<1e-7,(year,rid,other)
+        features.append({'type':'Feature','properties':{'year':year,'id':rid,'precision':'schematic','spatialScope':'regional-context','source':'Original fixed reading cores; independent1512/1516/1519 matrices. See docs/early-reformation.md','note':'Reading location only, not annual control or ethnic boundaries. Syria/Egypt city comparisons do not create territorial polygons. Modern coastline.'},'geometry':anchors[rid]})
 output=ROOT/'src/europe/frankish-successor-geometry.json'
 output.write_text(json.dumps({'type':'FeatureCollection','features':features},ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 print(f'{len(features)} valid non-overlapping regional envelopes; representative inclusion/exclusion checks passed')

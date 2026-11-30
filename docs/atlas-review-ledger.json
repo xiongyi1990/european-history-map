@@ -69,7 +69,9 @@
     1495,
     1500,
     1501,
+    1512,
     1515,
+    1516,
     1517,
     1519,
     1521,
@@ -197,6 +199,18 @@
     "1495": {
       "status": "partial",
       "note": " 2026-11-29:independently checked38-core year-end matrix,60 cityanchors including outside-core Pisa. Dynasty/title/regency,Alcacovas ratification,Olomouc two titles,Naples city/fortresses,Vlad/Radu succession and Rus institutions separated. Sources,dated social evidence and exclusions:docs/early-modern-key-years.md. Shared geographic envelopes are not annual control; full borders/communities/languages remain partial."
+    },
+    "1512": {
+      "status": "partial",
+      "note": "2026-11-30:independent1512/1516/1519 year-end matrices, each38cores/60cityanchors, plus3Syria/Egypt comparison cities across3years andRavenna1512 event;190newcards,114newfixedreading geometries,2255oldfeature objects preserved. Stage14moments/38cores/854module records. Genoa/Milan1512 city-vs-fortress,1516 sharedJoanna/Charles titles,1519election-vs1520/1530coronations,Swedishregency,youngLouis/estates,Moldavianminority and1516MamlukCairo separated. Partial:fullcontrol,otherpowers,garrisons,communities/languages andold/modern audits. See docs/early-reformation.md."
+    },
+    "1516": {
+      "status": "partial",
+      "note": "2026-11-30:independent1512/1516/1519 year-end matrices, each38cores/60cityanchors, plus3Syria/Egypt comparison cities across3years andRavenna1512 event;190newcards,114newfixedreading geometries,2255oldfeature objects preserved. Stage14moments/38cores/854module records. Genoa/Milan1512 city-vs-fortress,1516 sharedJoanna/Charles titles,1519election-vs1520/1530coronations,Swedishregency,youngLouis/estates,Moldavianminority and1516MamlukCairo separated. Partial:fullcontrol,otherpowers,garrisons,communities/languages andold/modern audits. See docs/early-reformation.md."
+    },
+    "1519": {
+      "status": "partial",
+      "note": "2026-11-30:independent1512/1516/1519 year-end matrices, each38cores/60cityanchors, plus3Syria/Egypt comparison cities across3years andRavenna1512 event;190newcards,114newfixedreading geometries,2255oldfeature objects preserved. Stage14moments/38cores/854module records. Genoa/Milan1512 city-vs-fortress,1516 sharedJoanna/Charles titles,1519election-vs1520/1530coronations,Swedishregency,youngLouis/estates,Moldavianminority and1516MamlukCairo separated. Partial:fullcontrol,otherpowers,garrisons,communities/languages andold/modern audits. See docs/early-reformation.md."
     }
   },
   "chapterReviews": {
@@ -307,7 +321,7 @@
     },
     "209": {
       "status": "partial",
-      "note": "Read physical1811,1813-1815, plus only short chapter-opening excerpts. Node references limited to1811 and1815; Luther1517 letter is verified independently, door-posting is debated;1519 election not backdated. Not a full chapter/map review. No course map geometry traced.",
+      "note": "Read physical1811,1813-1815, plus only short chapter-opening excerpts. Node references limited to1811 and1815; Luther1517 letter is verified independently, door-posting is debated;1519 election not backdated. Not a full chapter/map review. No course map geometry traced. 2026-11-30:readphysical1810/1811/1815/1835/1836text,actualimageinspection1835composite1519-1555with1526/1556/1555labels. References209:1811,1815;212:1835-1836. Actual1520Aachencoronationcorrectscourse1836later-returnphrasing; notfullchapterreviewortracedborders.",
       "nodeYears": [
         1455,
         1461,
@@ -322,7 +336,7 @@
     },
     "212": {
       "status": "partial",
-      "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain. 2026-11-26:first actual image inspection of physical1835:1519-1555 heading plus1526 annotations,1556 partition legend and1555 colonial inset. Composite image cannot be used as1517 snapshot; no tracing or image published. Read physical1837-1838 text as later context. Full chapter audit remains partial. 2026-11-29:read physical1762/1763/1764 and1834/1836/1837 text; node refs206:1762-1764 and212:1836 only.1479 succession/ratification and1495 city/fortress phases independently checked; no course image inspection or geometry tracing this batch. Full chapter audit remains partial.",
+      "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain. 2026-11-26:first actual image inspection of physical1835:1519-1555 heading plus1526 annotations,1556 partition legend and1555 colonial inset. Composite image cannot be used as1517 snapshot; no tracing or image published. Read physical1837-1838 text as later context. Full chapter audit remains partial. 2026-11-29:read physical1762/1763/1764 and1834/1836/1837 text; node refs206:1762-1764 and212:1836 only.1479 succession/ratification and1495 city/fortress phases independently checked; no course image inspection or geometry tracing this batch. Full chapter audit remains partial. 2026-11-30:readphysical1810/1811/1815/1835/1836text,actualimageinspection1835composite1519-1555with1526/1556/1555labels. References209:1811,1815;212:1835-1836. Actual1520Aachencoronationcorrectscourse1836later-returnphrasing; notfullchapterreviewortracedborders.",
       "nodeYears": [
         1455,
         1461,
@@ -343,7 +357,7 @@
       "id": "early-modern-1453-1815",
       "title": "1453—1815：近代王朝、宗教改革、战争与革命",
       "status": "partial",
-      "note": "2026-11-29:two new independently dated world reading frames1479/1495, each38cores/60cityanchors, plusFornovo battle. Existing1479Shkoder local record merged into exact citycard. Stage11moments/38cores/664module records. Next1512/1516/1519 independent matrices; annual borders,other powers,communities,old/modern audits remain partial. See docs/early-modern-key-years.md."
+      "note": "2026-11-30:independent1512/1516/1519 year-end matrices, each38cores/60cityanchors, plus3Syria/Egypt comparison cities across3years andRavenna1512 event;190newcards,114newfixedreading geometries,2255oldfeature objects preserved. Stage14moments/38cores/854module records. Genoa/Milan1512 city-vs-fortress,1516 sharedJoanna/Charles titles,1519election-vs1520/1530coronations,Swedishregency,youngLouis/estates,Moldavianminority and1516MamlukCairo separated. Partial:fullcontrol,otherpowers,garrisons,communities/languages andold/modern audits. See docs/early-reformation.md. Nextindependent1513/1514/1520/1521/1526 candidates,notyetworldframes."
     },
     {
       "id": "late-medieval-1282-1453",

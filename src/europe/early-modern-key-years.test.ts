@@ -8,12 +8,12 @@ import {ancientPlaces} from './model';
 describe('independently verified1479 and1495',()=>{
  it('connects both38-cell matrices,120 city records and one battle without inventing adjacent years',()=>{
   expect(keyYearStates.map(s=>s.year)).toEqual([1479,1495]);expect(keyYearCores).toHaveLength(38);expect(keyYearCores.flatMap(c=>c.cities)).toHaveLength(60);expect(keyYearDetails).toHaveLength(121);expect(keyYearPlaces).toHaveLength(1);
-  expect(partitionStageYears(1495)).toEqual([1455,1461,1469,1477,1479,1485,1492,1494,1495,1515,1517]);
+  expect(partitionStageYears(1495)).toEqual([1455,1461,1469,1477,1479,1485,1492,1494,1495,1512,1515,1516,1517,1519]);
   for(const y of [1479,1495]){expect(Object.keys(keyYearAt(y)!.realms)).toHaveLength(38);expect(partitionAt(y)?.realms).toHaveLength(38);expect(partitionAreas(y).features).toHaveLength(38);const sources=partitionAt(y)!.sources!;expect(new Set(sources.map(s=>s.url)).size).toBe(sources.length);
    for(const c of keyYearCores)for(const p of c.cities){expect(historicalDetail(p.id,y)?.id,p.id+y).toBe(`${p.id}-key-year-${y}`);expect(partitionPlaceIds(y)).toContain(p.id);}
    for(const p of partitionAt(y)!.focusPlaces??[])expect(historicalDetail(p.placeId,y)?.from,p.placeId+y).toBe(y);
   }
-  for(const y of [1478,1480,1496,1512,1516,1519])expect(partitionAt(y)).toBeUndefined();
+  for(const y of [1478,1480,1496,1513,1514,1518,1520])expect(partitionAt(y)).toBeUndefined();
   for(const d of keyYearDetails){expect(ancientPlaces.filter(p=>p.id===d.placeId)).toHaveLength(1);for(const id of d.related)expect(ancientPlaces.some(p=>p.id===id),id).toBe(true);for(const f of [d.polity,d.territory,d.people,d.language,d.nameNote])for(const k of f.sources)expect(historySources[k]?.url,k).toMatch(/^https:/);}
   expect(detailHistory('shkoder').filter(d=>d.from===1479&&d.to===1479)).toHaveLength(1);
  });

@@ -1,0 +1,23 @@
+/** Read bodies and source limits are recorded in docs/early-reformation.md. */
+export const reformationSources={
+ reformNavarre1516:{title:'纳瓦拉大学：1516年2月22日双名宣誓与春季复国失败',url:'https://www.unav.es/biblioteca/fondoantiguo/hufaexp23/conquista04.html'},
+ reformAlbany:{title:'爱丁堡大学年表：物理2页，奥尔巴尼1515接摄政、1517离开、1521返回',url:'https://www.docs.hss.ed.ac.uk/divinity/Research/Breadalbane%20collection/table%20of%20events.pdf'},
+ reformGhetto:{title:'威尼斯国家档案馆：1516年3月29日参议院强制隔居令，Terra19,95r',url:'https://1600anni.archiviodistatovenezia.it/mostra-documentaria/percorso-mostra/18-mostra/comunita-e-attivita-di-forestieru-a-venezia/101-gli-ebrei-a-venezia-e-l-istituzione-del-ghetto.html'},
+ reformRome:{title:'梵蒂冈博物馆：尤利乌斯二世1503—1513及1512年11月1日西斯廷礼仪',url:'https://www.museivaticani.va/content/museivaticani/en/musei-del-papa/storia/Giulio-II.html'},
+ reformHungary1512:{title:'KHM：Hungary1515节，1512南部边区与宫廷贵族',url:'https://www.wienerkongress1515.at/en/aristokratische-kultur/hungary/'},
+ reformGhawri:{title:'TDV：坎苏·高里1501—1516与埃及、叙利亚马穆鲁克政权',url:'https://islamansiklopedisi.org.tr/kansu-gavri'},
+ reformElection:{title:'巴伐利亚科学院历史委员会：1519法兰克福帝选与1520年10月23日亚琛王冠，PDF第1页',url:'https://historischekommission-muenchen.de/fileadmin/user_upload/dateien/abteilungen/RTA_Juengere_Reihe_Internet-_Version_23._Febr.2016.pdf'},
+ reformCharles:{title:'哈布斯堡历史：查理1519当选、后来博洛尼亚教宗加冕，程序分开',url:'https://www.habsburger.net/en/chapter/charles-v-and-dream-universal-monarchy'},
+ reformGiano:{title:'Treccani/DBI：吉亚诺1512年6月30日总督、城堡与法国灯塔堡例外',url:'https://www.treccani.it/enciclopedia/giano-fregoso_(Dizionario-Biografico)/'},
+ reformNaples:{title:'卡波迪蒙特国家博物馆：1509/1516/1522年表，那不勒斯母子共同王号与副王',url:'https://capodimonte.cultura.gov.it/mostra/gli-spagnoli-a-napoli-il-rinascimento-meridionale/'},
+ reformRavenna:{title:'拉文纳官方旅游：1512年4月11日战役、罗恩科河地理与1557年纪念柱',url:'https://www.turismo.ra.it/cultura-e-storia/luoghi-della-memoria/colonna-dei-francesi'},
+ reformDabiq:{title:'TDV/Emecen：1516年8月24日达比克、阿勒颇以北约38公里，叙利亚与埃及分期',url:'https://islamansiklopedisi.org.tr/mercidabik-muharebesi'},
+ reformTumanbay:{title:'TDV：图曼贝伊1516年10月继位、1517年1月里达尼亚及开罗，未提前征服',url:'https://islamansiklopedisi.org.tr/tomanbay'},
+ reformKrusevac1516:{title:'塞尔维亚历史研究所：1516克鲁舍瓦茨汇总册校刊，贵族兵役与timar身份',url:'https://www.iib.ac.rs/projectnobility/publishing-of-the-summary-register-of-the-krusevac-sancak-from-1516/index.html'},
+ reformNeagoe:{title:'罗马尼亚教会通讯社：尼亚戈埃1512—1521、阿尔杰什1517与斯拉夫语训诫',url:'https://basilica.ro/15-septembrie-1521-a-trecut-la-cele-vesnice-domnul-tarii-romanesti-neagoe-basarab-1512-1521/'},
+ reformMoldavia:{title:'Pâslariuc2005：印43—44、53页，斯特凡未成年、贵族会议及摄政重建限制',url:'https://www.academia.edu/423014/Raporturile_politice_dintre_marea_boierime_%C5%9Fi_domnie_%C3%AEn_%C5%A2ara_Moldovei_%C3%AEn_secolul_al_XVI_lea_Chi%C5%9Fin%C4%83u_Ed_PONTOS_2005'},
+ reformAkkirman:{title:'TDV：白堡1484后奥斯曼桑贾克，与摩尔达维亚内陆分开',url:'https://islamansiklopedisi.org.tr/akkirman'},
+ reformKili:{title:'TDV：基利亚1484后奥斯曼港堡、卡迪与海关机构',url:'https://islamansiklopedisi.org.tr/kili'},
+ reformMethoni:{title:'希腊麦西尼亚文物局：莫东1500陷落，沿海城市各有分期',url:'https://www.efamess.gr/en/pois/kastro-methonis/'},
+ reformAcrocorinth:{title:'希腊文化部：科林斯卫城1458后奥斯曼阶段，不倒填17世纪社区分区',url:'https://castleroute.culture.gov.gr/en/acrocorinth/'},
+};

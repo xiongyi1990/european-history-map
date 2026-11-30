@@ -1,3 +1,4 @@
+import {reformationSources} from './early-reformation-sources';
 import {earlyModernKeySources} from './early-modern-key-sources';
 import {earlyModernBalkanSources} from './early-modern-balkans-sources';
 import {earlyModernExpansionSources} from './early-modern-expansion-sources';
@@ -29,7 +30,7 @@ import {fourthCenturySources} from './fourth-century-sources';
 export const courseDocument={title:'顾衡讲透欧洲史（不含加餐）',pages:2236,chapters:260,sha256:'913f657e7aed2079a6a96c93b63f259b2a60acf9e5b1bd4870a524a4993ec24b'};
 export interface ReadingReference {chapter:number;pages:[number,number];note?:string}
 export const courseSources={
- ...earlyModernKeySources, ...earlyModernBalkanSources, ...earlyModernExpansionSources,
+ ...reformationSources, ...earlyModernKeySources, ...earlyModernBalkanSources, ...earlyModernExpansionSources,
  ...earlyModernSources,
  ...moldavianRiverSources,...easternBalkanSources,...imperialCommuneSources,...highMedievalSources,...lateMedievalSources,...medievalTransitionSources,...iberianLateSources,...nordicLateSources,...rusLateSources,...balkanLateSources,...italyLateSources,...lowCountriesSources,...southBalkanSources,
  salianHenryIV:{title:'德国传记：亨利四世王号、1077年卡诺莎与1084年帝号',url:'https://www.deutsche-biographie.de/sfz70049.html'},

@@ -10,7 +10,7 @@ import {historicalDetail,historySources} from './history-details';
 describe('1455-1517 independently dated Western and Italian reading frames',()=>{
  it('connects nine exact moments, 30 cores and every dated city without interpolating gaps',()=>{
   expect(earlyModernYears).toEqual([1455,1461,1469,1477,1485,1492,1494,1515,1517]);
-  expect(partitionStageYears(1517)).toEqual([...earlyModernYears,1479,1495].sort((a,b)=>a-b));expect(partitionStageYears(1453)).toHaveLength(27);
+  expect(partitionStageYears(1517)).toEqual([...earlyModernYears,1479,1495,1512,1516,1519].sort((a,b)=>a-b));expect(partitionStageYears(1453)).toHaveLength(27);
   expect(cores).toHaveLength(21);expect(earlyModernDetails).toHaveLength(221);expect(earlyModernPlaces).toHaveLength(6);
   for(const f of earlyModernFrames){expect(partitionAreas(f.year).features).toHaveLength(38);expect(f.eventDate).toContain('年末');expect(f.note).toContain('不能当作完整欧洲疆界');
    for(const id of partitionPlaceIds(f.year))expect(ancientPlaces.filter(p=>p.id===id),id).toHaveLength(1);
@@ -18,7 +18,7 @@ describe('1455-1517 independently dated Western and Italian reading frames',()=>
    for(const c of cores)for(const p of c.cities)expect(historicalDetail(p.id,f.year)?.id).toBe(`${p.id}-early-modern-${f.year}`);
    for(const rel of f.relationships??[])for(const id of rel.realmIds)expect(partitionRealmAt(f.year,id)).toBeDefined();
   }
-  for(const y of [1454,1460,1478,1516,1518]){expect(partitionAt(y)).toBeUndefined();expect(partitionAreas(y).features).toHaveLength(0);}
+  for(const y of [1454,1460,1478,1518]){expect(partitionAt(y)).toBeUndefined();expect(partitionAreas(y).features).toHaveLength(0);}
   for(const d of earlyModernDetails){for(const id of d.related)expect(ancientPlaces.some(p=>p.id===id),id).toBe(true);for(const key of [d.polity,d.territory,d.people,d.language,d.nameNote].flatMap(f=>f.sources))expect(historySources[key]?.url,key).toMatch(/^https:/);}
  });
  it('does not promote a protector, a marriage, an imperial king or a later election into an emperor',()=>{

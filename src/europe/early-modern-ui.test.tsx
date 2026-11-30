@@ -8,6 +8,18 @@ vi.setConfig({testTimeout:20000});
 afterEach(()=>{cleanup();vi.unstubAllGlobals();history.replaceState(null,'','/')});
 const start=(url:string)=>{vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({type:'FeatureCollection',features:[]})})));history.replaceState(null,'',url);render(<EuropeApp/>);const menu=screen.queryByRole('button',{name:'打开探索面板'});if(menu?.getAttribute('aria-expanded')==='false')fireEvent.click(menu);};
 describe('early modern novice reading flow',()=>{
+ it('opens1512 Milan without hiding French fortresses and returns to its region',async()=>{
+  start('/?year=1512&view=partitions&kingdom=milan-late');fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/米兰：斯福尔扎复归与法军堡垒/}));
+  expect(location.search).toContain('place=milan');expect(screen.getByText(/12月29日正式入米兰/)).toBeTruthy();fireEvent.click(screen.getByRole('button',{name:'← 返回 1512 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=milan-late');await act(async()=>{});
+ });
+ it('reaches1516 Cairo and does not infer Ottoman membership from an external link',async()=>{
+  start('/?year=1516&view=partitions&kingdom=straits');fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/开罗：年末仍是马穆鲁克/}));
+  expect(location.search).toContain('place=cairo');expect(screen.getByText(/年末开罗仍为马穆鲁克都城/)).toBeTruthy();expect(screen.queryByText(/本次地域示意归入/)).toBeNull();fireEvent.click(screen.getByRole('button',{name:'← 返回 1516 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=straits');await act(async()=>{});
+ });
+ it('navigates1519 election with future coronations and preserves the selected empire context',async()=>{
+  start('/?year=1519&view=partitions&kingdom=east-francia');fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/法兰克福：1519帝选/}));
+  expect(screen.getByText(/1520亚琛、1530博洛尼亚/)).toBeTruthy();fireEvent.click(screen.getByRole('button',{name:'← 返回 1519 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=east-francia');expect(screen.getByText('查理（后称五世），1519帝选当选者')).toBeTruthy();await act(async()=>{});
+ });
  it('reaches1479 from1477 and retains the new Aragon inheritance context when returning',async()=>{
   start('/?year=1477&view=partitions');fireEvent.change(screen.getByRole('combobox',{name:'跳转王朝与战争年份'}),{target:{value:'1479'}});
   fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/巴塞罗那：1479才继承阿拉贡/}));expect(location.search).toContain('place=barcelona');expect(screen.getByText(/斐迪南继承阿拉贡王位/)).toBeTruthy();
@@ -46,7 +58,7 @@ describe('early modern novice reading flow',()=>{
   fireEvent.click(screen.getByRole('button',{name:'← 返回 1477 年王朝与意大利战争'}));expect(location.search).toContain('kingdom=moscow-rus');await act(async()=>{});
  });
  it('enters the new stage and preserves the 1469 marriage city context when returning',async()=>{
-  start('/?year=1453&view=partitions');fireEvent.click(screen.getByRole('button',{name:'1455—1517 王朝与战争'}));
+  start('/?year=1453&view=partitions');fireEvent.click(screen.getByRole('button',{name:'1455—1519 王朝与战争'}));
   expect(location.search).toContain('year=1455');expect(screen.getByTestId('new-stage-areas').textContent?.split(',')).toHaveLength(38);
   fireEvent.change(screen.getByRole('combobox',{name:'跳转王朝与战争年份'}),{target:{value:'1469'}});
   fireEvent.click(within(screen.getByRole('region',{name:'王朝与意大利战争地图'})).getByRole('button',{name:/巴利亚多利德：1469婚姻/}));

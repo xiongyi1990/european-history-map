@@ -1,0 +1,1638 @@
+[
+  {
+    "year": 1512,
+    "event": "拉文纳之后：胜仗、撤军与各地继承",
+    "moment": "1512年年末；年内事件、既往文书和后来程序另标日期",
+    "summary": "法军在拉文纳获胜，却未保住米兰；热那亚城区与法国灯塔堡并存。塞利姆年内继位，瑞典仍是摄政而非丹王统治；伊比利亚各王冠分开阅读。",
+    "change": "1512年末的米兰复归、纳瓦拉南部占领、奥斯曼继位与北欧摄政各自核对。",
+    "focus": [
+      [
+        "milan",
+        "米兰：斯福尔扎复归与法军堡垒"
+      ],
+      [
+        "genoa",
+        "热那亚：城区与灯塔堡不同属"
+      ],
+      [
+        "ravenna",
+        "拉文纳：4月11日战役"
+      ],
+      [
+        "pamplona",
+        "潘普洛纳：占领与王位主张"
+      ],
+      [
+        "stockholm",
+        "斯德哥尔摩：小斯滕摄政"
+      ],
+      [
+        "aleppo",
+        "阿勒颇：仍属马穆鲁克"
+      ],
+      [
+        "damascus",
+        "大马士革：单独核对归属"
+      ],
+      [
+        "cairo",
+        "开罗：1516未征服，1517后另看"
+      ]
+    ],
+    "realms": {
+      "west-francia": {
+        "ruler": "路易十二",
+        "status": "1498—1515在位。巴黎属法兰西王国；拉文纳战术胜利未使米兰保持法国统治。",
+        "sources": [
+          "emFrance",
+          "emGenoaOttaviano"
+        ]
+      },
+      "east-francia": {
+        "ruler": "当选罗马皇帝马克西米连一世",
+        "status": "1508采用当选皇帝称号；帝国诸侯与城市分层。维滕贝格是萨克森地方权力，查理尚未1519帝选。",
+        "sources": [
+          "emMaximilian",
+          "reformElection",
+          "reformCharles"
+        ],
+        "cities": {
+          "frankfurt": {
+            "text": "法兰克福为帝国城市。本年皇帝为马克西米连，帝国城市自治不等于皇帝直接处理所有市政。",
+            "sources": [
+              "reformElection",
+              "emMaximilian"
+            ]
+          },
+          "wittenberg": {
+            "text": "选侯腓特烈智者的萨克森维滕贝格。1502大学特许已出现；1517书信尚未发生，不倒填改革后政权。",
+            "sources": [
+              "emWittenbergCharter",
+              "emKeyFrederick",
+              "emLuther"
+            ]
+          }
+        }
+      },
+      "england": {
+        "ruler": "亨利八世",
+        "status": "1509继位；伦敦为英格兰王权与市政中心。",
+        "sources": [
+          "emHenryVIII"
+        ]
+      },
+      "scotland": {
+        "ruler": "詹姆斯四世",
+        "status": "1488—1513在位；1513弗洛登战死及幼王继位尚未发生。",
+        "sources": [
+          "emJamesIV",
+          "emJamesV",
+          "reformAlbany"
+        ]
+      },
+      "castile-crown": {
+        "ruler": "胡安娜一世；斐迪南摄政",
+        "status": "胡安娜是女王，父亲承担治理；女王法律身份与摄政的实际权力不同。",
+        "sources": [
+          "emCharles",
+          "emIberia"
+        ]
+      },
+      "aragon-crown": {
+        "ruler": "斐迪南二世",
+        "status": "1479起为阿拉贡国王，仍在位。与卡斯蒂利亚摄政是不同法律身份。",
+        "sources": [
+          "emCharles",
+          "emIberia"
+        ]
+      },
+      "portugal-late": {
+        "ruler": "曼努埃尔一世",
+        "status": "1495—1521在位；葡萄牙王国与卡斯蒂利亚/阿拉贡不同国。",
+        "sources": [
+          "emManuel"
+        ]
+      },
+      "navarre-late": {
+        "ruler": "斐迪南军队：南部核心；阿尔布雷仍主张王位",
+        "status": "1512潘普洛纳及南部被占领，卡特琳娜与让被逐；1513宣誓、1515并入王冠尚未发生，不能等同全纳瓦拉统一实控。",
+        "sources": [
+          "emNavarre",
+          "emNavarreNorth",
+          "reformNavarre1516"
+        ],
+        "parts": [
+          "潘普洛纳与南部占领核心",
+          "阿尔布雷王位主张与比利牛斯山另一侧分开",
+          "1512征服、1513宣誓、1515并入王冠不是同一时点"
+        ]
+      },
+      "granada-late": {
+        "ruler": "胡安娜一世；斐迪南摄政",
+        "status": "1492交城后已非独立纳斯里德苏丹国；格拉纳达是卡斯蒂利亚王冠下地域。",
+        "sources": [
+          "emGranada1492",
+          "emCharles"
+        ],
+        "parts": [
+          "格拉纳达城市及周边固定地理核心",
+          "1492以后卡斯蒂利亚王冠的地域，已非独立苏丹国",
+          "具体社区法律处境与居民语言分布仍待补齐"
+        ]
+      },
+      "burgundy-duchy": {
+        "ruler": "法国：路易十二",
+        "status": "第戎及勃艮第公国本部属法国；哈布斯堡低地与勃艮第伯国不在同一条归属线上。",
+        "sources": [
+          "emDijon",
+          "emHolland"
+        ]
+      },
+      "flanders": {
+        "ruler": "查理幼主；奥地利的玛格丽特代理",
+        "status": "菲利普去世后查理继承，1512尚由玛格丽特代理；各地伯爵/公爵身份和城市权利分层。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "brabant-late": {
+        "ruler": "查理幼主；奥地利的玛格丽特代理",
+        "status": "菲利普去世后查理继承，1512尚由玛格丽特代理；各地伯爵/公爵身份和城市权利分层。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "holland-late": {
+        "ruler": "查理幼主；奥地利的玛格丽特代理",
+        "status": "菲利普去世后查理继承，1512尚由玛格丽特代理；各地伯爵/公爵身份和城市权利分层。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "hainaut-late": {
+        "ruler": "查理幼主；奥地利的玛格丽特代理",
+        "status": "菲利普去世后查理继承，1512尚由玛格丽特代理；各地伯爵/公爵身份和城市权利分层。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "milan-late": {
+        "ruler": "马西米利亚诺·斯福尔扎；法军堡垒例外",
+        "status": "12月29日正式入米兰。城区复归仍有法国据守Porta Giovia等堡垒；特雷佐堡到1513年1月才降，不可涂成毫无例外的一方实控。",
+        "sources": [
+          "emMilan1515",
+          "emMarignano"
+        ]
+      },
+      "florence-late": {
+        "ruler": "美第奇复归；朱利亚诺等实际主导",
+        "status": "9月1日朱利亚诺入城，家族复归；仍不可称佛罗伦萨公爵国。1509比萨已经降服。",
+        "sources": [
+          "emFlorence"
+        ],
+        "cities": {
+          "pisa": {
+            "text": "比萨1509年6月降服后处于佛罗伦萨统治；本年不能沿用1495独立抗争状态。仍是佛罗伦萨固定色块外的比较点。",
+            "sources": [
+              "emFlorence"
+            ]
+          }
+        },
+        "parts": [
+          "佛罗伦萨城市核心，正式制度与家族实际主导分开",
+          "比萨1509降服后另有块外城市卡",
+          "卢卡及托斯卡纳其他政权尚未展开，不能按家族势力统一着色"
+        ]
+      },
+      "venice-late": {
+        "ruler": "总督莱昂纳多·洛雷丹与共和国机构",
+        "status": "1501—1521任期；总督不是独断王室，意大利战争中的大陆城镇不可一概画成威尼斯已收复。",
+        "sources": [
+          "emVenice1515",
+          "reformGhetto"
+        ]
+      },
+      "genoa-late": {
+        "ruler": "贾诺·弗雷戈索，总督；法国灯塔堡例外",
+        "status": "6月30日当选总督，城区自主；Castelletto8月交出，但Lanterna灯塔堡仍法国驻军，不能标成全块单一实控。",
+        "sources": [
+          "reformGiano",
+          "emGenoaOttaviano"
+        ],
+        "communities": {
+          "genoa": {
+            "people": {
+              "text": "1512新总督赦免Malapaga负债囚犯、Balia顾及工匠阶层；这是社会政策和城市参与个案，不是人口构成全表。",
+              "sources": [
+                "reformGiano"
+              ]
+            }
+          }
+        }
+      },
+      "south-italy": {
+        "ruler": "斐迪南；卡多纳副王",
+        "status": "卡多纳1509起治理那不勒斯；王号和副王职权分开，不能与西西里岛市政合一。",
+        "sources": [
+          "reformNaples",
+          "emFerdinand"
+        ]
+      },
+      "sicily": {
+        "ruler": "斐迪南，西西里国王",
+        "status": "岛上王国与南部大陆王国分别治理；王号起点不与1479阿拉贡继承混同。",
+        "sources": [
+          "emSicilyChancery",
+          "emFerdinand"
+        ]
+      },
+      "italy": {
+        "ruler": "余区无统一君主；罗马尤利乌斯二世",
+        "status": "罗马是块外教廷驻地比较；其他意大利政权不能全部归教宗。尤利乌斯1503—1513。",
+        "sources": [
+          "emPopes",
+          "reformRome"
+        ],
+        "cities": {
+          "rome": {
+            "text": "罗马为教廷驻地，教宗为尤利乌斯二世（1503—1513）。罗马不在此固定意大利余区色块内，不能以链接将整块归教宗。",
+            "sources": [
+              "emPopes",
+              "reformRome"
+            ]
+          }
+        },
+        "communities": {
+          "rome": {
+            "people": {
+              "text": "1512年11月1日西斯廷天顶画启用弥撒，联系教宗赞助、艺术劳动与礼仪；不能当作全罗马人口调查。",
+              "sources": [
+                "reformRome"
+              ]
+            }
+          }
+        }
+      },
+      "denmark-late": {
+        "ruler": "汉斯，丹麦国王",
+        "status": "仍在1481—1513在位阶段；克里斯蒂安二世1513继位尚未发生。",
+        "sources": [
+          "emNorthHans",
+          "emNorthChristianII"
+        ]
+      },
+      "norway-late": {
+        "ruler": "汉斯，挪威国王；克里斯蒂安副王",
+        "status": "挪威王号仍属汉斯。1506—1513克里斯蒂安在当地是副王，不取代父王的头衔。",
+        "sources": [
+          "emNorthHans",
+          "emNorthChristianII",
+          "emNorthCoronation"
+        ]
+      },
+      "sweden-late": {
+        "ruler": "小斯滕·斯图雷，护国公/摄政",
+        "status": "1512年7月取得职位，年末不是汉斯或克里斯蒂安二世直接治理；摄政不称国王。",
+        "sources": [
+          "emNorthStenYoung",
+          "emNorthChristianII"
+        ],
+        "communities": {
+          "uppsala": {
+            "people": {
+              "text": "1477大学建立是既往制度证据；本年不能提前写成1515后衰落或约1530停课。",
+              "sources": [
+                "emNorthUppsala1477",
+                "emNorthUppsalaDecline"
+              ]
+            }
+          },
+          "stockholm": {
+            "people": {
+              "text": "博物馆记1512斯图雷马克币与小斯滕名字/骑士身份，说明护国公不等于国王；钱币身份不是全城市民身份。",
+              "sources": [
+                "emNorthStenYoung"
+              ]
+            }
+          }
+        }
+      },
+      "poland": {
+        "ruler": "齐格蒙特一世，波兰国王",
+        "status": "1506起在位，与立陶宛同一君主但王冠、议会及治理分开。",
+        "sources": [
+          "emCentralSigismund"
+        ]
+      },
+      "lithuania": {
+        "ruler": "齐格蒙特，立陶宛大公（当地亦计二世）",
+        "status": "1506起为大公；1512—1522对莫斯科战争开始，斯摩棱斯克1514失守尚未发生。",
+        "sources": [
+          "emCentralSigismund",
+          "emEastMoscowChronology"
+        ]
+      },
+      "bohemia": {
+        "ruler": "弗拉迪斯拉夫二世",
+        "status": "1471起为波希米亚王，1490兼匈牙利王；布拉格地方机构与布达宫廷不同层。",
+        "sources": [
+          "emCentralLouis",
+          "emCentralVienna",
+          "emCentralWenceslaus"
+        ]
+      },
+      "hungary": {
+        "ruler": "弗拉迪斯拉夫二世（匈牙利乌拉斯洛二世）",
+        "status": "1490起在位，王室宫廷在布达。1512南部斯雷布雷尼克边区变化不代表全波斯尼亚或所有匈牙利堡垒均失守。",
+        "sources": [
+          "emCentralLouis",
+          "reformHungary1512",
+          "emCentralVienna"
+        ]
+      },
+      "moscow-rus": {
+        "ruler": "瓦西里三世，大公",
+        "status": "1505—1533在位。普斯科夫1510制度已改，1512战争开始；1514斯摩棱斯克夺取尚未发生。",
+        "sources": [
+          "emEastMoscowChronology",
+          "emEastVasilyIII",
+          "emEastPskov"
+        ],
+        "cities": {
+          "novgorod": {
+            "text": "诺夫哥罗德1478以后受莫斯科权力治理，本年大公瓦西里三世；是莫斯科固定核心外比较，商人机构不代表原独立制度仍完整。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          },
+          "tver": {
+            "text": "特维尔1485以后在莫斯科权力体系中，本年瓦西里三世在位；征服、领产和后续整合不是同一程序，比较点不扩大莫斯科包络。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          },
+          "pskov": {
+            "text": "普斯科夫1510市民大会和原地方制度被撤、大公总督治理；本年瓦西里三世在位，不能沿用1495独立地方制度。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          }
+        },
+        "language": {
+          "text": "可回看1497法典西里尔字母刊本转录；它是法律书写个案，不是1512新法典或全体居民母语调查。",
+          "sources": [
+            "emEastSudebnik"
+          ]
+        }
+      },
+      "straits": {
+        "ruler": "塞利姆一世，奥斯曼苏丹",
+        "status": "4月24日登位。11月已在布尔萨过冬，但兄弟争位尚未完全结束；叙利亚、埃及仍属马穆鲁克，不画提前征服。",
+        "sources": [
+          "emEastSelim",
+          "reformDabiq",
+          "reformTumanbay"
+        ],
+        "cities": {
+          "bursa": {
+            "text": "布尔萨属塞利姆的奥斯曼统治。11月23日苏丹来此过冬，兄弟战争尚未完全结束。",
+            "sources": [
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "serbia-late": {
+        "ruler": "奥斯曼塞利姆；贝尔格莱德例外匈牙利",
+        "status": "斯梅代雷沃与克鲁舍瓦茨为奥斯曼阶段；贝尔格莱德仍匈牙利，不能由塞尔维亚现代国界合并历史归属。",
+        "sources": [
+          "emBalkanSmederevo",
+          "emBalkanBelgrade",
+          "reformKrusevac1516"
+        ],
+        "cities": {
+          "belgrade": {
+            "text": "贝尔格莱德仍为匈牙利边防据点，国王为弗拉迪斯拉夫二世。1521奥斯曼失守尚未发生；与现代塞尔维亚归属分开。",
+            "sources": [
+              "emBalkanBelgrade",
+              "emCentralLouis"
+            ]
+          }
+        }
+      },
+      "bosnia-late": {
+        "ruler": "博博瓦茨奥斯曼；亚伊采匈牙利",
+        "status": "1463后的分层持续；亚伊采为弗拉迪斯拉夫二世的匈牙利边防，不涂成单一苏丹实控。",
+        "sources": [
+          "emBalkanBobovac",
+          "emBalkanJajceSite",
+          "emCentralLouis"
+        ],
+        "cities": {
+          "jajce": {
+            "text": "亚伊采属于匈牙利边防体系，国王弗拉迪斯拉夫二世。波黑申报的古迹说明列1464—1527匈牙利建筑阶段，不等于UNESCO认证整个疆界。",
+            "sources": [
+              "emBalkanJajceSite",
+              "emCentralLouis"
+            ]
+          },
+          "bobovac": {
+            "text": "博博瓦茨为奥斯曼城堡，苏丹塞利姆。此前1503与后来1519和约均列为苏丹城；不是本年新取得驻军册。",
+            "sources": [
+              "emBalkanBobovac",
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "morea-late": {
+        "ruler": "塞利姆：所列内陆与莫东城市",
+        "status": "米斯特拉1460、科林斯卫城1458、莫东1500先后入奥斯曼。所选三点不是整个半岛所有海港。",
+        "sources": [
+          "emBalkanMistra",
+          "reformAcrocorinth",
+          "reformMethoni"
+        ],
+        "parts": [
+          "米斯特拉：1460后奥斯曼",
+          "科林斯卫城：1458后奥斯曼，块外比较",
+          "莫东：1500后奥斯曼，块外比较；其他半岛港口未全部复原"
+        ]
+      },
+      "albania-late": {
+        "ruler": "塞利姆：克鲁亚、斯库台、都拉斯、莱什",
+        "status": "克鲁亚/莱什1478、斯库台1479、都拉斯1501各自转入奥斯曼，不能说全亚得里亚海岸一同征服。",
+        "sources": [
+          "emBalkanMeksi",
+          "emEastSelim"
+        ]
+      },
+      "wallachia-late": {
+        "ruler": "尼亚戈埃·巴萨拉布，瓦拉几亚王公",
+        "status": "1512—1521在位；王公、贵族和对外关系区别于苏丹直接任地方城市官。1517教堂祝圣尚未发生。",
+        "sources": [
+          "reformNeagoe"
+        ],
+        "language": {
+          "text": "宫廷训诫作品有斯拉夫语书写传统。该作品并非1512年逐城调查，不据此推断全部居民口语。",
+          "sources": [
+            "reformNeagoe"
+          ]
+        }
+      },
+      "moldavia-late": {
+        "ruler": "博格丹三世，摩尔达维亚王公",
+        "status": "1504—1517在位，苏恰瓦内陆与1484后奥斯曼白堡/基利亚分开，不能以公国色块包含失去的港口。",
+        "sources": [
+          "emBalkanRulers",
+          "reformMoldavia",
+          "reformAkkirman",
+          "reformKili"
+        ],
+        "parts": [
+          "苏恰瓦与内陆公国核心",
+          "白堡与基利亚自1484后奥斯曼，均为块外比较",
+          "不能用内陆王公王号替代港口控制；完整公国前线未核齐"
+        ],
+        "cities": {
+          "cetatea-alba": {
+            "text": "白堡1484后奥斯曼桑贾克城市；本年塞利姆一世在位，不能归摩尔达维亚内陆王公；城点与整个河口范围分开。",
+            "sources": [
+              "reformAkkirman",
+              "emEastSelim"
+            ]
+          },
+          "chilia": {
+            "text": "基利亚1484后为奥斯曼港堡；本年塞利姆一世。卡迪、堡长、港务/海关和驻军分工不是居民种族分类，河段代表点不定古堡精确轮廓。",
+            "sources": [
+              "reformKili",
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "tarnovo-late": {
+        "ruler": "塞利姆：奥斯曼地方行政",
+        "status": "特尔诺沃为尼科波尔桑贾克所属卡扎；1516税册尚未发生，不伪造1512全城人口统计。",
+        "sources": [
+          "emBalkanTarnovo",
+          "emEastSelim"
+        ]
+      },
+      "vidin-late": {
+        "ruler": "塞利姆：奥斯曼多瑙河边城",
+        "status": "1502袭扰与1502—1503修堡已经发生，本年苏丹已更替；边防制度不能当全体居民身份。",
+        "sources": [
+          "emBalkanVidin",
+          "emEastSelim"
+        ]
+      }
+    }
+  },
+  {
+    "year": 1516,
+    "event": "双名王冠与叙利亚、埃及不同步",
+    "moment": "1516年年末；年内事件、既往文书和后来程序另标日期",
+    "summary": "胡安娜与查理共用王号，地方承认与代理制度仍不同。米兰、热那亚在法国权力层次下；达比克战后叙利亚已奥斯曼，开罗年末仍马穆鲁克。",
+    "change": "斐迪南和弗拉迪斯拉夫去世，引出两组继承；奥斯曼取得叙利亚却尚未取得埃及，不能提前1517。",
+    "focus": [
+      [
+        "valladolid",
+        "巴利亚多利德：共同王号与待承认"
+      ],
+      [
+        "venice",
+        "威尼斯：1516隔居令"
+      ],
+      [
+        "buda",
+        "布达：幼王与等级治理"
+      ],
+      [
+        "krusevac",
+        "克鲁舍瓦茨：1516税册与兵役"
+      ],
+      [
+        "aleppo",
+        "阿勒颇：达比克之后"
+      ],
+      [
+        "cairo",
+        "开罗：年末仍是马穆鲁克"
+      ],
+      [
+        "damascus",
+        "大马士革：单独核对归属"
+      ]
+    ],
+    "realms": {
+      "west-francia": {
+        "ruler": "弗朗索瓦一世",
+        "status": "1515继位。巴黎与米兰/热那亚的法国统属分层，不能把这些地方都当法国本土一省。",
+        "sources": [
+          "emFrance",
+          "emGenoaOttaviano"
+        ]
+      },
+      "east-francia": {
+        "ruler": "当选罗马皇帝马克西米连一世",
+        "status": "皇帝仍在位至1519。胡安娜/查理的伊比利亚王号不使查理提前成为皇帝。",
+        "sources": [
+          "emMaximilian",
+          "reformElection",
+          "reformCharles"
+        ],
+        "cities": {
+          "frankfurt": {
+            "text": "法兰克福为帝国城市。本年皇帝为马克西米连，帝国城市自治不等于皇帝直接处理所有市政。",
+            "sources": [
+              "reformElection",
+              "emMaximilian"
+            ]
+          },
+          "wittenberg": {
+            "text": "选侯腓特烈智者的萨克森维滕贝格。1502大学特许已出现；1517书信尚未发生，不倒填改革后政权。",
+            "sources": [
+              "emWittenbergCharter",
+              "emKeyFrederick",
+              "emLuther"
+            ]
+          }
+        }
+      },
+      "england": {
+        "ruler": "亨利八世",
+        "status": "沃尔西为大臣、大法官，不是另一位国王；1534宗教制度变化尚未发生。",
+        "sources": [
+          "emHenryVIII"
+        ]
+      },
+      "scotland": {
+        "ruler": "詹姆斯五世（幼王），奥尔巴尼摄政",
+        "status": "1513继位，奥尔巴尼1515获承认为治理者；王位与摄政区分。",
+        "sources": [
+          "emJamesIV",
+          "emJamesV",
+          "reformAlbany"
+        ]
+      },
+      "castile-crown": {
+        "ruler": "胡安娜一世与查理；西斯内罗斯摄政",
+        "status": "1516母子共同王号，查理尚在低地；西斯内罗斯负责卡斯蒂利亚代理。1518巴利亚多利德议会承认尚未发生。",
+        "sources": [
+          "emCharles",
+          "emIberia"
+        ]
+      },
+      "aragon-crown": {
+        "ruler": "胡安娜一世与查理（共同王号）",
+        "status": "斐迪南1月去世；新王号与各地承认程序须区分，不套用西斯内罗斯的卡斯蒂利亚摄政权。",
+        "sources": [
+          "emCharles",
+          "emIberia"
+        ]
+      },
+      "portugal-late": {
+        "ruler": "曼努埃尔一世",
+        "status": "仍在位；查理新王号不使里斯本归属查理。",
+        "sources": [
+          "emManuel"
+        ]
+      },
+      "navarre-late": {
+        "ruler": "胡安娜与查理：南部治理；卡特琳娜主张另列",
+        "status": "2月22日总督以母子双名宣誓，春季阿尔布雷复国失败。卡特琳娜尚在，亨利二世继位不能提前至本年。",
+        "sources": [
+          "emNavarre",
+          "emNavarreNorth",
+          "reformNavarre1516"
+        ],
+        "parts": [
+          "潘普洛纳与南部占领核心",
+          "阿尔布雷王位主张与比利牛斯山另一侧分开",
+          "1512征服、1513宣誓、1515并入王冠不是同一时点"
+        ]
+      },
+      "granada-late": {
+        "ruler": "胡安娜一世与查理",
+        "status": "仍为卡斯蒂利亚王冠下格拉纳达地域；共同王号不提供全体居民宗教与语言统计。",
+        "sources": [
+          "emGranada1492",
+          "emCharles"
+        ],
+        "parts": [
+          "格拉纳达城市及周边固定地理核心",
+          "1492以后卡斯蒂利亚王冠的地域，已非独立苏丹国",
+          "具体社区法律处境与居民语言分布仍待补齐"
+        ]
+      },
+      "burgundy-duchy": {
+        "ruler": "法国：弗朗索瓦一世",
+        "status": "第戎是法国控制；查理家族的公爵称号不是此地实际领有证据。",
+        "sources": [
+          "emDijon",
+          "emHolland"
+        ]
+      },
+      "flanders": {
+        "ruler": "查理亲政",
+        "status": "已过亲政转换；1515巡视荷兰/海牙是既往程序，不将各省权利和财政制度合并。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "brabant-late": {
+        "ruler": "查理亲政",
+        "status": "已过亲政转换；1515巡视荷兰/海牙是既往程序，不将各省权利和财政制度合并。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "holland-late": {
+        "ruler": "查理亲政",
+        "status": "已过亲政转换；1515巡视荷兰/海牙是既往程序，不将各省权利和财政制度合并。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "hainaut-late": {
+        "ruler": "查理亲政",
+        "status": "已过亲政转换；1515巡视荷兰/海牙是既往程序，不将各省权利和财政制度合并。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "milan-late": {
+        "ruler": "法国：弗朗索瓦一世",
+        "status": "1515马里尼亚诺后法国控制米兰；斯福尔扎已投降放弃，1521复归尚未发生。",
+        "sources": [
+          "emMilan1515",
+          "emMarignano"
+        ]
+      },
+      "florence-late": {
+        "ruler": "美第奇：洛伦佐二世实际主导",
+        "status": "乌尔比诺公爵头衔不是佛罗伦萨公爵头衔；城市正式制度与家族权力分开。",
+        "sources": [
+          "emFlorence"
+        ],
+        "cities": {
+          "pisa": {
+            "text": "比萨1509年6月降服后处于佛罗伦萨统治；本年不能沿用1495独立抗争状态。仍是佛罗伦萨固定色块外的比较点。",
+            "sources": [
+              "emFlorence"
+            ]
+          }
+        },
+        "parts": [
+          "佛罗伦萨城市核心，正式制度与家族实际主导分开",
+          "比萨1509降服后另有块外城市卡",
+          "卢卡及托斯卡纳其他政权尚未展开，不能按家族势力统一着色"
+        ]
+      },
+      "venice-late": {
+        "ruler": "总督莱昂纳多·洛雷丹与共和国机构",
+        "status": "共和国仍在；1516犹太居民强制隔居令已颁，维罗纳1517恢复不能提前。",
+        "sources": [
+          "emVenice1515",
+          "reformGhetto"
+        ],
+        "communities": {
+          "venice": {
+            "people": {
+              "text": "本年3月29日参议院强制犹太居民迁入Geto，档案Terra19,95r；法律隔居与宗教社群身份，不是人种边界或所有犹太居民母语统计。",
+              "sources": [
+                "reformGhetto"
+              ]
+            }
+          }
+        }
+      },
+      "genoa-late": {
+        "ruler": "法王弗朗索瓦一世；奥塔维亚诺地方总督",
+        "status": "1515年10月26日受任governor，法国统属与地方自主并存；不可标成完全独立共和国或米兰直接管治。",
+        "sources": [
+          "reformGiano",
+          "emGenoaOttaviano"
+        ]
+      },
+      "south-italy": {
+        "ruler": "胡安娜与查理；卡多纳副王",
+        "status": "1516官方年表明确以母子双名治理；卡多纳仍任副王，1522更替尚未发生。",
+        "sources": [
+          "reformNaples",
+          "emFerdinand"
+        ]
+      },
+      "sicily": {
+        "ruler": "胡安娜与查理（共同王号）",
+        "status": "1516西西里文书局目录以母子王号分期；本年逐城反抗、官职及驻军未核齐，不用邻年复制。",
+        "sources": [
+          "emSicilyChancery",
+          "emFerdinand"
+        ]
+      },
+      "italy": {
+        "ruler": "余区无统一君主；罗马利奥十世",
+        "status": "教宗1513—1521；罗马的政治身份不能代表整个意大利余区。",
+        "sources": [
+          "emPopes",
+          "reformRome"
+        ],
+        "cities": {
+          "rome": {
+            "text": "罗马为教廷驻地，教宗为利奥十世（1513—1521）。罗马不在此固定意大利余区色块内，不能以链接将整块归教宗。",
+            "sources": [
+              "emPopes",
+              "reformRome"
+            ]
+          }
+        }
+      },
+      "denmark-late": {
+        "ruler": "克里斯蒂安二世，丹麦国王",
+        "status": "1513继位、1514加冕；丹挪共主并未使瑞典小斯滕的治理消失。",
+        "sources": [
+          "emNorthHans",
+          "emNorthChristianII"
+        ]
+      },
+      "norway-late": {
+        "ruler": "克里斯蒂安二世，挪威国王",
+        "status": "1513继位，1514在奥斯陆加冕；王国和地方制度仍在，不倒填1537后的变化。",
+        "sources": [
+          "emNorthHans",
+          "emNorthChristianII",
+          "emNorthCoronation"
+        ]
+      },
+      "sweden-late": {
+        "ruler": "小斯滕·斯图雷，护国公/摄政",
+        "status": "与古斯塔夫·特罗勒及丹王的冲突仍在；不可提前1520丹军征服。",
+        "sources": [
+          "emNorthStenYoung",
+          "emNorthChristianII"
+        ],
+        "communities": {
+          "uppsala": {
+            "people": {
+              "text": "1477大学建立是既往制度证据；1515之后开始衰落，不等于1515立即彻底停课。",
+              "sources": [
+                "emNorthUppsala1477",
+                "emNorthUppsalaDecline"
+              ]
+            }
+          }
+        }
+      },
+      "poland": {
+        "ruler": "齐格蒙特一世，波兰国王",
+        "status": "仍为波王；立陶宛对莫斯科战争不使波兰与立陶宛合为同一行政国家。",
+        "sources": [
+          "emCentralSigismund"
+        ]
+      },
+      "lithuania": {
+        "ruler": "齐格蒙特，立陶宛大公",
+        "status": "1514已失斯摩棱斯克，战争仍在；该城不在本图维尔纽斯固定核心内。",
+        "sources": [
+          "emCentralSigismund",
+          "emEastMoscowChronology"
+        ]
+      },
+      "bohemia": {
+        "ruler": "路易二世（年幼国王），等级参与治理",
+        "status": "弗拉迪斯拉夫3月13日去世后继位；等级拒绝外部监护安排、主导治理，不标哈布斯堡已经接管。1517圣瓦茨拉夫协议尚未发生。",
+        "sources": [
+          "emCentralLouis",
+          "emCentralVienna",
+          "emCentralWenceslaus"
+        ]
+      },
+      "hungary": {
+        "ruler": "路易二世（年幼国王），等级主导治理",
+        "status": "父王3月13日死于布达，十岁路易继位。等级拒绝遗嘱的外部监护方案，实际政府由等级会议主导；不是哈布斯堡直接摄政。",
+        "sources": [
+          "emCentralLouis",
+          "reformHungary1512",
+          "emCentralVienna"
+        ]
+      },
+      "moscow-rus": {
+        "ruler": "瓦西里三世，大公",
+        "status": "1514取得斯摩棱斯克；不在本图莫斯科固定核心内，不将同一包络冒充扩张后疆界。",
+        "sources": [
+          "emEastMoscowChronology",
+          "emEastVasilyIII",
+          "emEastPskov"
+        ],
+        "cities": {
+          "novgorod": {
+            "text": "诺夫哥罗德1478以后受莫斯科权力治理，本年大公瓦西里三世；是莫斯科固定核心外比较，商人机构不代表原独立制度仍完整。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          },
+          "tver": {
+            "text": "特维尔1485以后在莫斯科权力体系中，本年瓦西里三世在位；征服、领产和后续整合不是同一程序，比较点不扩大莫斯科包络。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          },
+          "pskov": {
+            "text": "普斯科夫1510市民大会和原地方制度被撤、大公总督治理；本年瓦西里三世在位，不能沿用1495独立地方制度。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          }
+        },
+        "language": {
+          "text": "可回看1497法典西里尔字母刊本转录；它是法律书写个案，不是1516新法典或全体居民母语调查。",
+          "sources": [
+            "emEastSudebnik"
+          ]
+        }
+      },
+      "straits": {
+        "ruler": "塞利姆一世，奥斯曼苏丹",
+        "status": "达比克战后阿勒颇、大马士革已经奥斯曼；12月仍在向埃及进军，开罗尚未征服。海峡包络不代表扩张范围。",
+        "sources": [
+          "emEastSelim",
+          "reformDabiq",
+          "reformTumanbay"
+        ],
+        "cities": {
+          "bursa": {
+            "text": "布尔萨属塞利姆的奥斯曼统治。早期王朝中心的身份不等于此时帝国全部治理驻地。",
+            "sources": [
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "serbia-late": {
+        "ruler": "奥斯曼塞利姆；贝尔格莱德例外匈牙利",
+        "status": "克鲁舍瓦茨有1516汇总册；贝尔格莱德国王路易二世，与奥斯曼两城分开。",
+        "sources": [
+          "emBalkanSmederevo",
+          "emBalkanBelgrade",
+          "reformKrusevac1516"
+        ],
+        "cities": {
+          "belgrade": {
+            "text": "贝尔格莱德仍为匈牙利边防据点，国王为路易二世。1521奥斯曼失守尚未发生；与现代塞尔维亚归属分开。",
+            "sources": [
+              "emBalkanBelgrade",
+              "emCentralLouis"
+            ]
+          }
+        },
+        "communities": {
+          "krusevac": {
+            "people": {
+              "text": "本年1516桑贾克汇总册校刊显示塞尔维亚贵族进入奥斯曼服务、以spahi身份持有timar。军役/土地身份不同于祖源和人口种族比例。",
+              "sources": [
+                "reformKrusevac1516"
+              ]
+            }
+          }
+        }
+      },
+      "bosnia-late": {
+        "ruler": "博博瓦茨奥斯曼；亚伊采匈牙利",
+        "status": "亚伊采处路易二世的匈牙利边防体系，博博瓦茨属塞利姆；不同据点分开。",
+        "sources": [
+          "emBalkanBobovac",
+          "emBalkanJajceSite",
+          "emCentralLouis"
+        ],
+        "cities": {
+          "jajce": {
+            "text": "亚伊采属于匈牙利边防体系，国王路易二世。波黑申报的古迹说明列1464—1527匈牙利建筑阶段，不等于UNESCO认证整个疆界。",
+            "sources": [
+              "emBalkanJajceSite",
+              "emCentralLouis"
+            ]
+          },
+          "bobovac": {
+            "text": "博博瓦茨为奥斯曼城堡，苏丹塞利姆。此前1503与后来1519和约均列为苏丹城；不是本年新取得驻军册。",
+            "sources": [
+              "emBalkanBobovac",
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "morea-late": {
+        "ruler": "塞利姆：所列内陆与莫东城市",
+        "status": "三处所列城市处奥斯曼阶段；米斯特拉桑贾克机构与科林斯/莫东港堡地理分别看。",
+        "sources": [
+          "emBalkanMistra",
+          "reformAcrocorinth",
+          "reformMethoni"
+        ],
+        "parts": [
+          "米斯特拉：1460后奥斯曼",
+          "科林斯卫城：1458后奥斯曼，块外比较",
+          "莫东：1500后奥斯曼，块外比较；其他半岛港口未全部复原"
+        ]
+      },
+      "albania-late": {
+        "ruler": "塞利姆：所列四城",
+        "status": "四处各按既往交接进入奥斯曼阶段；行政界反复变化，固定核心不当1516逐区实控。",
+        "sources": [
+          "emBalkanMeksi",
+          "emEastSelim"
+        ]
+      },
+      "wallachia-late": {
+        "ruler": "尼亚戈埃·巴萨拉布，瓦拉几亚王公",
+        "status": "仍在位；阿尔杰什1517祝圣尚未发生，不能提前把建成仪式写成本年事件。",
+        "sources": [
+          "reformNeagoe"
+        ],
+        "language": {
+          "text": "宫廷训诫作品有斯拉夫语书写传统。该作品并非1516年逐城调查，不据此推断全部居民口语。",
+          "sources": [
+            "reformNeagoe"
+          ]
+        }
+      },
+      "moldavia-late": {
+        "ruler": "博格丹三世，摩尔达维亚王公",
+        "status": "仍在位至1517；斯特凡四世尚未继位。黑海两港已属奥斯曼，不随内陆君主。",
+        "sources": [
+          "emBalkanRulers",
+          "reformMoldavia",
+          "reformAkkirman",
+          "reformKili"
+        ],
+        "parts": [
+          "苏恰瓦与内陆公国核心",
+          "白堡与基利亚自1484后奥斯曼，均为块外比较",
+          "不能用内陆王公王号替代港口控制；完整公国前线未核齐"
+        ],
+        "cities": {
+          "cetatea-alba": {
+            "text": "白堡1484后奥斯曼桑贾克城市；本年塞利姆一世在位，不能归摩尔达维亚内陆王公；城点与整个河口范围分开。",
+            "sources": [
+              "reformAkkirman",
+              "emEastSelim"
+            ]
+          },
+          "chilia": {
+            "text": "基利亚1484后为奥斯曼港堡；本年塞利姆一世。卡迪、堡长、港务/海关和驻军分工不是居民种族分类，河段代表点不定古堡精确轮廓。",
+            "sources": [
+              "reformKili",
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "tarnovo-late": {
+        "ruler": "塞利姆：奥斯曼地方行政",
+        "status": "有本年税册BA,MAD11,272b—279b；宗教税籍、神职人员和商人身份分开，不把户数改成人数或族群百分比。",
+        "sources": [
+          "emBalkanTarnovo",
+          "emEastSelim"
+        ],
+        "communities": {
+          "tarnovo": {
+            "people": {
+              "text": "本年1516税册记257穆斯林户、397东正教户（含11神职人员），另有25位杜布罗夫尼克天主教商人；不同记录单位不能相加成人口总数，更不转换种族比例。",
+              "sources": [
+                "emBalkanTarnovo"
+              ]
+            }
+          }
+        }
+      },
+      "vidin-late": {
+        "ruler": "塞利姆：奥斯曼多瑙河边城",
+        "status": "1502—1503修堡铭文是既往物证，不改写为1516修城；1530税册尚未发生。",
+        "sources": [
+          "emBalkanVidin",
+          "emEastSelim"
+        ]
+      }
+    }
+  },
+  {
+    "year": 1519,
+    "event": "查理帝选与仍然分层的欧洲",
+    "moment": "1519年年末；年内事件、既往文书和后来程序另标日期",
+    "summary": "查理在法兰克福当选，尚未完成1520王冠和1530帝冠加冕；其王朝领地与帝国诸侯不合为直属领土。意大利、北欧和巴尔干继续各有地方权力。",
+    "change": "帝选不是把法国米兰、第戎或匈牙利自动划给查理；摩尔达维亚已是幼主与贵族会议，开罗则进入1517后奥斯曼阶段。",
+    "focus": [
+      [
+        "frankfurt",
+        "法兰克福：1519帝选"
+      ],
+      [
+        "barcelona",
+        "巴塞罗那：1519地方程序"
+      ],
+      [
+        "florence",
+        "佛罗伦萨：朱利奥实际主导"
+      ],
+      [
+        "suceava",
+        "苏恰瓦：幼主与贵族会议"
+      ],
+      [
+        "stockholm",
+        "斯德哥尔摩：1520征服尚未发生"
+      ],
+      [
+        "cairo",
+        "开罗：1517之后奥斯曼"
+      ],
+      [
+        "aleppo",
+        "阿勒颇：叙利亚与埃及分期"
+      ],
+      [
+        "damascus",
+        "大马士革：单独核对归属"
+      ]
+    ],
+    "realms": {
+      "west-francia": {
+        "ruler": "弗朗索瓦一世",
+        "status": "仍为法王。与查理竞逐帝选并不使法国落入帝国或哈布斯堡直属治理。",
+        "sources": [
+          "emFrance",
+          "emGenoaOttaviano"
+        ]
+      },
+      "east-francia": {
+        "ruler": "查理（后称五世），1519帝选当选者",
+        "status": "6月28日在法兰克福当选罗马人的国王；1520年10月23日亚琛王冠、1530年博洛尼亚教宗帝冠尚未举行。王号程序、帝国权力与各王朝领地分别看。",
+        "sources": [
+          "emMaximilian",
+          "reformElection",
+          "reformCharles"
+        ],
+        "cities": {
+          "frankfurt": {
+            "text": "法兰克福为帝国城市。1519年6月28日选王；加冕地点与程序另为1520亚琛、1530博洛尼亚。",
+            "sources": [
+              "reformElection",
+              "emMaximilian"
+            ]
+          },
+          "wittenberg": {
+            "text": "选侯腓特烈智者的萨克森维滕贝格。1517书信已发生，但并无一块可由此推定的新教国家疆界。",
+            "sources": [
+              "emWittenbergCharter",
+              "emKeyFrederick",
+              "emLuther"
+            ]
+          }
+        }
+      },
+      "england": {
+        "ruler": "亨利八世",
+        "status": "仍在位；不可提前画成1534后的国教制度或将全体居民统一为同一信仰。",
+        "sources": [
+          "emHenryVIII"
+        ]
+      },
+      "scotland": {
+        "ruler": "詹姆斯五世（幼王），奥尔巴尼摄政但缺席",
+        "status": "奥尔巴尼1517离开、1521才返回；年末地方议政与贵族竞争分层，不能把全境实控归给一位缺席摄政。",
+        "sources": [
+          "emJamesIV",
+          "emJamesV",
+          "reformAlbany"
+        ]
+      },
+      "castile-crown": {
+        "ruler": "胡安娜一世与查理",
+        "status": "1518年2月巴利亚多利德议会承认程序已经发生；胡安娜共同王号仍保留，帝选不抹去当地法律与代表机构。",
+        "sources": [
+          "emCharles",
+          "emIberia"
+        ]
+      },
+      "aragon-crown": {
+        "ruler": "胡安娜一世与查理（共同王号）",
+        "status": "1518萨拉戈萨与1519巴塞罗那的地方程序分别发生；不同王冠与制度并未并成统一行政国家。",
+        "sources": [
+          "emCharles",
+          "emIberia"
+        ]
+      },
+      "portugal-late": {
+        "ruler": "曼努埃尔一世",
+        "status": "仍在位；1519帝选不改变葡萄牙王国独立的王位与制度。",
+        "sources": [
+          "emManuel"
+        ]
+      },
+      "navarre-late": {
+        "ruler": "胡安娜与查理：南部核心；亨利二世另有主张",
+        "status": "南部潘普洛纳治理与阿尔布雷一方亨利二世的北侧/王位主张分开；1527前后最终退出北侧不是本年已完成。",
+        "sources": [
+          "emNavarre",
+          "emNavarreNorth",
+          "reformNavarre1516"
+        ],
+        "parts": [
+          "潘普洛纳与南部占领核心",
+          "阿尔布雷王位主张与比利牛斯山另一侧分开",
+          "1512征服、1513宣誓、1515并入王冠不是同一时点"
+        ]
+      },
+      "granada-late": {
+        "ruler": "胡安娜一世与查理",
+        "status": "仍为卡斯蒂利亚王冠下地域；不能用查理帝选把本地居民直接分类为德意志人。",
+        "sources": [
+          "emGranada1492",
+          "emCharles"
+        ],
+        "parts": [
+          "格拉纳达城市及周边固定地理核心",
+          "1492以后卡斯蒂利亚王冠的地域，已非独立苏丹国",
+          "具体社区法律处境与居民语言分布仍待补齐"
+        ]
+      },
+      "burgundy-duchy": {
+        "ruler": "法国：弗朗索瓦一世",
+        "status": "查理当选不使第戎改属其领地。王朝“勃艮第”称号与法国公国、低地、伯国分别看。",
+        "sources": [
+          "emDijon",
+          "emHolland"
+        ]
+      },
+      "flanders": {
+        "ruler": "查理；玛格丽特代理",
+        "status": "查理1517赴西班牙后玛格丽特再代理，偏重梅赫伦治理驻地；本年帝选不让低地变成帝国直属一省。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "brabant-late": {
+        "ruler": "查理；玛格丽特代理",
+        "status": "查理1517赴西班牙后玛格丽特再代理，偏重梅赫伦治理驻地；本年帝选不让低地变成帝国直属一省。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "holland-late": {
+        "ruler": "查理；玛格丽特代理",
+        "status": "查理1517赴西班牙后玛格丽特再代理，偏重梅赫伦治理驻地；本年帝选不让低地变成帝国直属一省。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "hainaut-late": {
+        "ruler": "查理；玛格丽特代理",
+        "status": "查理1517赴西班牙后玛格丽特再代理，偏重梅赫伦治理驻地；本年帝选不让低地变成帝国直属一省。",
+        "sources": [
+          "emHolland",
+          "emLowChronology"
+        ]
+      },
+      "milan-late": {
+        "ruler": "法国：弗朗索瓦一世",
+        "status": "米兰仍在法国统治阶段；1519查理帝选不自动取得米兰，1521政局尚未发生。",
+        "sources": [
+          "emMilan1515",
+          "emMarignano"
+        ]
+      },
+      "florence-late": {
+        "ruler": "美第奇：朱利奥枢机实际主导",
+        "status": "洛伦佐二世本年去世，利奥十世交由朱利奥枢机主导；1532佛罗伦萨公爵制度尚未发生。",
+        "sources": [
+          "emFlorence"
+        ],
+        "cities": {
+          "pisa": {
+            "text": "比萨1509年6月降服后处于佛罗伦萨统治；本年不能沿用1495独立抗争状态。仍是佛罗伦萨固定色块外的比较点。",
+            "sources": [
+              "emFlorence"
+            ]
+          }
+        },
+        "parts": [
+          "佛罗伦萨城市核心，正式制度与家族实际主导分开",
+          "比萨1509降服后另有块外城市卡",
+          "卢卡及托斯卡纳其他政权尚未展开，不能按家族势力统一着色"
+        ]
+      },
+      "venice-late": {
+        "ruler": "总督莱昂纳多·洛雷丹与共和国机构",
+        "status": "共和国与法王或皇帝不同政治实体；1516隔居制度是已经发生的法律背景，不伪造1519新法令。",
+        "sources": [
+          "emVenice1515",
+          "reformGhetto"
+        ],
+        "communities": {
+          "venice": {
+            "people": {
+              "text": "回看1516年3月29日参议院强制犹太居民迁入Geto，档案Terra19,95r；法律隔居与宗教社群身份，不是人种边界或所有犹太居民母语统计。",
+              "sources": [
+                "reformGhetto"
+              ]
+            }
+          }
+        }
+      },
+      "genoa-late": {
+        "ruler": "法王弗朗索瓦一世；奥塔维亚诺地方总督",
+        "status": "仍在1515—1522法国统属阶段，城市机构和地方治理仍存在；不是查理帝选后的哈布斯堡城市。",
+        "sources": [
+          "reformGiano",
+          "emGenoaOttaviano"
+        ]
+      },
+      "south-italy": {
+        "ruler": "胡安娜与查理；卡多纳副王",
+        "status": "母子王号与卡多纳代理阶段延续；查理帝选不抹去那不勒斯王国及地方制度。",
+        "sources": [
+          "reformNaples",
+          "emFerdinand"
+        ]
+      },
+      "sicily": {
+        "ruler": "胡安娜与查理（共同王号）",
+        "status": "岛上共同王号不等于与那不勒斯成为单一行政区；1519巴勒莫地方官与驻军细节仍待核。",
+        "sources": [
+          "emSicilyChancery",
+          "emFerdinand"
+        ]
+      },
+      "italy": {
+        "ruler": "余区无统一君主；罗马利奥十世",
+        "status": "教宗与佛罗伦萨美第奇家族联系不消除不同制度；不画统一意大利国家。",
+        "sources": [
+          "emPopes",
+          "reformRome"
+        ],
+        "cities": {
+          "rome": {
+            "text": "罗马为教廷驻地，教宗为利奥十世（1513—1521）。罗马不在此固定意大利余区色块内，不能以链接将整块归教宗。",
+            "sources": [
+              "emPopes",
+              "reformRome"
+            ]
+          }
+        }
+      },
+      "denmark-late": {
+        "ruler": "克里斯蒂安二世，丹麦国王",
+        "status": "仍在位；1520瑞典王位和斯德哥尔摩事件尚未发生。",
+        "sources": [
+          "emNorthHans",
+          "emNorthChristianII"
+        ]
+      },
+      "norway-late": {
+        "ruler": "克里斯蒂安二世，挪威国王",
+        "status": "丹挪同君主而保有王国层次；卑尔根商人与汉萨联系不构成另一独立王国。",
+        "sources": [
+          "emNorthHans",
+          "emNorthChristianII",
+          "emNorthCoronation"
+        ]
+      },
+      "sweden-late": {
+        "ruler": "小斯滕·斯图雷，护国公/摄政",
+        "status": "1518已击退丹军；1520征服与丹王加冕尚未发生，年末仍为小斯滕阶段。",
+        "sources": [
+          "emNorthStenYoung",
+          "emNorthChristianII"
+        ],
+        "communities": {
+          "uppsala": {
+            "people": {
+              "text": "1477大学建立是既往制度证据；1515之后开始衰落，不等于1515立即彻底停课。",
+              "sources": [
+                "emNorthUppsala1477",
+                "emNorthUppsalaDecline"
+              ]
+            }
+          },
+          "stockholm": {
+            "people": {
+              "text": "回看1517年11月14日市议事录与11月23日全国决定，城市参与拆毁斯泰凯特堡；1518战事已发生，1520仍未发生。",
+              "sources": [
+                "emNorthStockholm1517",
+                "emNorthStenYoung"
+              ]
+            },
+            "language": {
+              "text": "1517议事录页面附瑞典文转录，是具体市政书写证据，不是1519全城口语普查。",
+              "sources": [
+                "emNorthStockholm1517"
+              ]
+            }
+          }
+        }
+      },
+      "poland": {
+        "ruler": "齐格蒙特一世，波兰国王",
+        "status": "仍在位；与立陶宛共主，不能提前1569联合后的制度。",
+        "sources": [
+          "emCentralSigismund"
+        ]
+      },
+      "lithuania": {
+        "ruler": "齐格蒙特，立陶宛大公",
+        "status": "斯摩棱斯克仍在1514后莫斯科阶段；共享君主不能把立陶宛各地变成波兰一省。",
+        "sources": [
+          "emCentralSigismund",
+          "emEastMoscowChronology"
+        ]
+      },
+      "bohemia": {
+        "ruler": "路易二世（年幼国王），等级参与治理",
+        "status": "1517贵族与城市关系协议已出现；两个王国各有机构，1515婚约不是哈布斯堡实际统治。",
+        "sources": [
+          "emCentralLouis",
+          "emCentralVienna",
+          "emCentralWenceslaus"
+        ],
+        "communities": {
+          "prague": {
+            "people": {
+              "text": "回看1517圣瓦茨拉夫协议，贵族、城市、法院和市场权利分层；不解释成现代平等公民制度。",
+              "sources": [
+                "emCentralWenceslaus"
+              ]
+            }
+          }
+        }
+      },
+      "hungary": {
+        "ruler": "路易二世（年幼国王），等级主导治理",
+        "status": "宫廷仍在匈牙利，等级与王室分层。1515婚约不等于1519已并入哈布斯堡；贝尔格莱德仍为边防据点。",
+        "sources": [
+          "emCentralLouis",
+          "reformHungary1512",
+          "emCentralVienna"
+        ]
+      },
+      "moscow-rus": {
+        "ruler": "瓦西里三世，大公",
+        "status": "诺夫哥罗德1478、特维尔1485、普斯科夫1510各有变化；1547正式沙皇加冕不可提前。",
+        "sources": [
+          "emEastMoscowChronology",
+          "emEastVasilyIII",
+          "emEastPskov"
+        ],
+        "cities": {
+          "novgorod": {
+            "text": "诺夫哥罗德1478以后受莫斯科权力治理，本年大公瓦西里三世；是莫斯科固定核心外比较，商人机构不代表原独立制度仍完整。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          },
+          "tver": {
+            "text": "特维尔1485以后在莫斯科权力体系中，本年瓦西里三世在位；征服、领产和后续整合不是同一程序，比较点不扩大莫斯科包络。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          },
+          "pskov": {
+            "text": "普斯科夫1510市民大会和原地方制度被撤、大公总督治理；本年瓦西里三世在位，不能沿用1495独立地方制度。",
+            "sources": [
+              "emEastMoscowChronology",
+              "emEastPskov"
+            ]
+          }
+        },
+        "language": {
+          "text": "可回看1497法典西里尔字母刊本转录；它是法律书写个案，不是1519新法典或全体居民母语调查。",
+          "sources": [
+            "emEastSudebnik"
+          ]
+        }
+      },
+      "straits": {
+        "ruler": "塞利姆一世，奥斯曼苏丹",
+        "status": "1517后埃及已被征服；海峡核心仍只是定位，不能代替完整叙利亚/埃及疆界，更不能由统治推导居民种族。",
+        "sources": [
+          "emEastSelim",
+          "reformDabiq",
+          "reformTumanbay"
+        ],
+        "cities": {
+          "bursa": {
+            "text": "布尔萨属塞利姆的奥斯曼统治。早期王朝中心的身份不等于此时帝国全部治理驻地。",
+            "sources": [
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "serbia-late": {
+        "ruler": "奥斯曼塞利姆；贝尔格莱德例外匈牙利",
+        "status": "贝尔格莱德仍路易二世的匈牙利边防据点，1521失守尚未发生；完整河防驻军和城界未核齐。",
+        "sources": [
+          "emBalkanSmederevo",
+          "emBalkanBelgrade",
+          "reformKrusevac1516"
+        ],
+        "cities": {
+          "belgrade": {
+            "text": "贝尔格莱德仍为匈牙利边防据点，国王为路易二世。1521奥斯曼失守尚未发生；与现代塞尔维亚归属分开。",
+            "sources": [
+              "emBalkanBelgrade",
+              "emCentralLouis"
+            ]
+          }
+        },
+        "communities": {
+          "krusevac": {
+            "people": {
+              "text": "回看1516桑贾克汇总册校刊显示塞尔维亚贵族进入奥斯曼服务、以spahi身份持有timar。军役/土地身份不同于祖源和人口种族比例。",
+              "sources": [
+                "reformKrusevac1516"
+              ]
+            }
+          }
+        }
+      },
+      "bosnia-late": {
+        "ruler": "博博瓦茨奥斯曼；亚伊采匈牙利",
+        "status": "1519和约直接列博博瓦茨为苏丹城；亚伊采仍属匈牙利。混合色定位地域，不表示统治者共同管理每处村庄。",
+        "sources": [
+          "emBalkanBobovac",
+          "emBalkanJajceSite",
+          "emCentralLouis"
+        ],
+        "cities": {
+          "jajce": {
+            "text": "亚伊采属于匈牙利边防体系，国王路易二世。波黑申报的古迹说明列1464—1527匈牙利建筑阶段，不等于UNESCO认证整个疆界。",
+            "sources": [
+              "emBalkanJajceSite",
+              "emCentralLouis"
+            ]
+          },
+          "bobovac": {
+            "text": "博博瓦茨为奥斯曼城堡，苏丹塞利姆。1519和约直接列为苏丹城。",
+            "sources": [
+              "emBalkanBobovac",
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "morea-late": {
+        "ruler": "塞利姆：所列内陆与莫东城市",
+        "status": "三处持续奥斯曼阶段；不套用17世纪社区分区或推定全半岛所有港口同属。",
+        "sources": [
+          "emBalkanMistra",
+          "reformAcrocorinth",
+          "reformMethoni"
+        ],
+        "parts": [
+          "米斯特拉：1460后奥斯曼",
+          "科林斯卫城：1458后奥斯曼，块外比较",
+          "莫东：1500后奥斯曼，块外比较；其他半岛港口未全部复原"
+        ]
+      },
+      "albania-late": {
+        "ruler": "塞利姆：所列四城",
+        "status": "所列四城仍奥斯曼阶段，不能由代表点自动填满其他沿海领地或当地所有居民语言。",
+        "sources": [
+          "emBalkanMeksi",
+          "emEastSelim"
+        ]
+      },
+      "wallachia-late": {
+        "ruler": "尼亚戈埃·巴萨拉布，瓦拉几亚王公",
+        "status": "仍在位，可回看1517阿尔杰什教堂祝圣；该宫廷文化个案不代表全公国人口同一宗教语言。",
+        "sources": [
+          "reformNeagoe"
+        ],
+        "language": {
+          "text": "宫廷训诫作品有斯拉夫语书写传统。该作品并非1519年逐城调查，不据此推断全部居民口语。",
+          "sources": [
+            "reformNeagoe"
+          ]
+        }
+      },
+      "moldavia-late": {
+        "ruler": "斯特凡四世（幼主），贵族会议主持治理",
+        "status": "1517继位后未成年，由王公会议贵族主持，卢卡·阿尔布雷居关键地位；摄政精确组成/权限难复原，不写唯一摄政君主或确定年龄。",
+        "sources": [
+          "emBalkanRulers",
+          "reformMoldavia",
+          "reformAkkirman",
+          "reformKili"
+        ],
+        "parts": [
+          "苏恰瓦与内陆公国核心",
+          "白堡与基利亚自1484后奥斯曼，均为块外比较",
+          "不能用内陆王公王号替代港口控制；完整公国前线未核齐"
+        ],
+        "cities": {
+          "cetatea-alba": {
+            "text": "白堡1484后奥斯曼桑贾克城市；本年塞利姆一世在位，不能归摩尔达维亚内陆王公；城点与整个河口范围分开。",
+            "sources": [
+              "reformAkkirman",
+              "emEastSelim"
+            ]
+          },
+          "chilia": {
+            "text": "基利亚1484后为奥斯曼港堡；本年塞利姆一世。卡迪、堡长、港务/海关和驻军分工不是居民种族分类，河段代表点不定古堡精确轮廓。",
+            "sources": [
+              "reformKili",
+              "emEastSelim"
+            ]
+          }
+        }
+      },
+      "tarnovo-late": {
+        "ruler": "塞利姆：奥斯曼地方行政",
+        "status": "回看1516税册作为既往地方社会个案，不宣称本年重新调查；治理与宗教/语言身份分开。",
+        "sources": [
+          "emBalkanTarnovo",
+          "emEastSelim"
+        ],
+        "communities": {
+          "tarnovo": {
+            "people": {
+              "text": "回看1516税册记257穆斯林户、397东正教户（含11神职人员），另有25位杜布罗夫尼克天主教商人；不同记录单位不能相加成人口总数，更不转换种族比例。",
+              "sources": [
+                "emBalkanTarnovo"
+              ]
+            }
+          }
+        }
+      },
+      "vidin-late": {
+        "ruler": "塞利姆：奥斯曼多瑙河边城",
+        "status": "仍为多瑙河奥斯曼边城；后来的1530册不提前作为1519人口统计。",
+        "sources": [
+          "emBalkanVidin",
+          "emEastSelim"
+        ]
+      }
+    }
+  }
+]
