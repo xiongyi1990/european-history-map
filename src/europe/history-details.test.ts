@@ -29,6 +29,8 @@ describe('historical facts stay attached to their evidence period',()=>{
   expect(historicalDetail('granada',1485)?.id).toBe('granada-early-modern-1485');expect(historicalDetail('granada',1483)?.period).toContain('1482—1491');
   expect(historicalDetail('granada',1492)?.reading?.[0]).toMatchObject({chapter:233});expect(historicalDetail('wittenberg',1517)?.reading?.[0]).toMatchObject({chapter:209});
   expect(historicalDetail('byzantium',1453)?.reading?.map(r=>r.chapter)).toEqual([122,206]);
+  expect(historicalDetail('granada',1492)?.readingNote??'').not.toMatch(/209|212/);expect(historicalDetail('wittenberg',1517)?.reading?.[0].note).toContain('维滕贝格');
+  expect(historicalDetail('granada',1483)?.period).toContain('1482—1484');expect(historicalDetail('granada',1490)?.period).toContain('1486—1491');
  });
  it('has no duplicate periods, dangling sources, or related-place IDs',()=>{
   const places=new Set(ancientPlaces.map(p=>p.id));
