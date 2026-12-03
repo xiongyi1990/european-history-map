@@ -87,7 +87,8 @@ export const historicalDetails:HistoricalDetail[]=[
  ...[...minoanDetails,earlyMycenae,...palaceDetails,lateKnossos,...classicalDetails].map((d):HistoricalDetail=>({...d,reading:d.from===-431?[{chapter:29,pages:[221,230],note:'联盟制度的关联阅读；开战时阵营仍以修昔底德卷二核对。'}]:[{chapter:d.placeId==='mycenae'||d.placeId==='tiryns'?4:3,pages:d.placeId==='mycenae'||d.placeId==='tiryns'?[37,45]:[30,36],note:'课程阅读线索；文字与遗址的分期以条目列出的考古来源为准。'}]})),
  ...courseDetails,
 ];
-export function historicalDetail(placeId:string,year:number){return historicalDetails.find(d=>d.placeId===placeId&&year>=d.from&&year<=d.to);}
+// A year card may refine a longer period record for the same place; the narrowest matching record wins.
+export function historicalDetail(placeId:string,year:number){let best:HistoricalDetail|undefined;for(const d of historicalDetails)if(d.placeId===placeId&&year>=d.from&&year<=d.to&&(!best||d.to-d.from<best.to-best.from))best=d;return best;}
 export function detailsAt(year:number){return historicalDetails.filter(d=>year>=d.from&&year<=d.to);}
 const placeFirstYear=new Map<string,number>();
 for(const d of historicalDetails){const f=placeFirstYear.get(d.placeId);if(f===undefined||d.from<f)placeFirstYear.set(d.placeId,d.from);}

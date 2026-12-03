@@ -24,12 +24,18 @@ describe('historical facts stay attached to their evidence period',()=>{
   expect(historicalDetail('naupactus',-431)?.people.text).toContain('美塞尼亚人');
   expect(historicalDetail('sparta',-431)?.people.text).toContain('较晚背景');
  });
+ it('lets a year card refine its longer period record and keeps the place-specific course pages',()=>{
+  expect(historicalDetail('avignon',1360)?.id).toBe('avignon-transition-1360');expect(historicalDetail('avignon',1361)?.id).toBe('avignon-papal');
+  expect(historicalDetail('granada',1485)?.id).toBe('granada-early-modern-1485');expect(historicalDetail('granada',1483)?.period).toContain('1482—1491');
+  expect(historicalDetail('granada',1492)?.reading?.[0]).toMatchObject({chapter:233});expect(historicalDetail('wittenberg',1517)?.reading?.[0]).toMatchObject({chapter:209});
+  expect(historicalDetail('byzantium',1453)?.reading?.map(r=>r.chapter)).toEqual([122,206]);
+ });
  it('has no duplicate periods, dangling sources, or related-place IDs',()=>{
   const places=new Set(ancientPlaces.map(p=>p.id));
   expect(new Set(historicalDetails.map(d=>d.id)).size).toBe(historicalDetails.length);
   for(const d of historicalDetails){
    expect(places.has(d.placeId),d.id).toBe(true);expect(d.from).toBeLessThanOrEqual(d.to);
-   for(const other of historicalDetails.filter(v=>v!==d&&v.placeId===d.placeId))expect(d.to<other.from||other.to<d.from,`${d.id} overlaps ${other.id}`).toBe(true);
+   for(const other of historicalDetails.filter(v=>v!==d&&v.placeId===d.placeId)){const apart=d.to<other.from||other.to<d.from,same=d.from===other.from&&d.to===other.to,nested=(d.from>=other.from&&d.to<=other.to)||(other.from>=d.from&&other.to<=d.to);expect(apart||(nested&&!same),`${d.id} overlaps ${other.id}`).toBe(true);}
    for(const f of [d.nameNote,d.polity,d.territory,d.people,d.language])for(const id of f.sources)expect(historySources[id].url).toMatch(/^https:\/\//);
    for(const id of d.related)expect(places.has(id),`${d.id} links ${id}`).toBe(true);
   }
