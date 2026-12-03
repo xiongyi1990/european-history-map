@@ -140,7 +140,8 @@ function mergeSameYearDuplicates(list:HistoricalDetail[]):HistoricalDetail[]{
   const keep=out[f],name=keep.title.split('（')[0],own=(keep.reading??[]).filter(r=>r.note?.includes(name));
   const overlaps=(a:ReadingReference,b:ReadingReference)=>a.chapter===b.chapter&&a.pages[0]<=b.pages[1]&&b.pages[0]<=a.pages[1];
   // Original page ranges first; a newer place-specific note on an overlapping range is kept on that range.
-  const reading=(d.reading??[]).map(r=>{const n=own.find(o=>overlaps(o,r))?.note;return r.note||!n?r:{...r,note:n};});
+  const pageLabel=(o:ReadingReference)=>o.pages[0]===o.pages[1]?`第${o.pages[0]}页`:`第${o.pages[0]}—${o.pages[1]}页`;
+  const reading=(d.reading??[]).map(r=>{const o=own.find(o=>overlaps(o,r));if(r.note||!o?.note)return r;const exact=o.pages[0]===r.pages[0]&&o.pages[1]===r.pages[1];return {...r,note:exact?o.note:`${pageLabel(o)}：${o.note}`};});
   for(const r of own)if(!reading.some(o=>overlaps(o,r)))reading.push(r);
   // The batch card's reading note describes its period-wide page list, so it goes with that list; use the original's note.
   out[f]={...keep,reading,readingNote:d.readingNote,readingNoteSource:d.readingNoteSource};drop.add(i);});
