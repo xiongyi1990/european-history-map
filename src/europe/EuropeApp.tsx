@@ -116,7 +116,7 @@ export function EuropeApp(){
  const groupView=administrativeGroup?administrativeGroupView(administrativeGroup,ancientPlaces):undefined;
  const controlTransition=modern?undefined:controlTransitionAt(year),controlActive=!!controlTransition&&controlOn&&!battle&&!administrationActive;
  const controlFor=(id:string)=>controlActive?controlAnchorAt(id,year,controlMoment):undefined;
- useEffect(()=>{let alive=true;setGeoError('');Promise.all([json('/europe-reference/ne_50m_admin_0_countries.geojson'),json('/europe-reference/ne_50m_rivers_lake_centerlines.geojson'),json('/europe-reference/ne_50m_populated_places.geojson')]).then(([countries,rivers,places])=>{if(alive)setGeo({countries,rivers,places:modernPlaces(places)})}).catch(()=>{if(alive)setGeoError('现代参考地理未能加载，请重试。')});return()=>{alive=false}},[retry]);
+ useEffect(()=>{let alive=true;setGeoError('');Promise.all([json('/europe-reference/ne_50m_admin_0_countries.slim.geojson'),json('/europe-reference/ne_50m_rivers_lake_centerlines.slim.geojson'),json('/europe-reference/ne_50m_populated_places.slim.geojson')]).then(([countries,rivers,places])=>{if(alive)setGeo({countries,rivers,places:modernPlaces(places)})}).catch(()=>{if(alive)setGeoError('现代参考地理未能加载，请重试。')});return()=>{alive=false}},[retry]);
  useEffect(()=>{let alive=true;if(!key||partitionActive){setHistorical({key:''});return;}setHistorical({key});json(`/historical-boundaries/${key}`).then(data=>{if(alive)setHistorical({key,data})}).catch(()=>{if(alive)setHistorical({key,error:'这个年代的边界资料未能加载，请重试。'})});return()=>{alive=false}},[key,retry,partitionActive]);
  const roman300Regions=useMemo(()=>fourthRegionsAt(year),[year]);
  const region300ById=(id:string)=>roman300Regions.find(r=>r.id===id);

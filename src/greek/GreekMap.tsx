@@ -58,7 +58,7 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
       m=new maplibregl.Map({container:node.current,center:atlas?.center??[23.7,37.8],zoom:atlas?.zoom??6.5,pitch:threeD?(atlas?.pitch??58):0,bearing:threeD?(atlas?.bearing??-20):0,minZoom,maxZoom:11,maxPitch:72,
         maxBounds:atlas?.extent??[[5,28],[38,47]],attributionControl:false,canvasContextAttributes:{preserveDrawingBuffer:true},
         style:{version:8,sky:{'sky-color':'#9ebfc1','horizon-color':'#dae0c9','fog-color':'#c8d3bc','fog-ground-blend':0.85,'horizon-fog-blend':0.25},sources:{
-          land:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_50m_admin_0_countries.geojson`:empty},
+          land:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_50m_admin_0_countries.slim.geojson`:empty},
           lakeIslands:{type:'geojson',data:light?`${location.origin}/europe-reference/osm_malaren_islands.geojson`:empty},
           lakes:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_10m_malaren.geojson`:empty},
           ladogaLake:{type:'geojson',data:light?`${location.origin}/europe-reference/ne_10m_ladoga.geojson`:empty},

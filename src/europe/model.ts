@@ -95,7 +95,7 @@ export function areaLocation(g:AreaGeometry):{coords:Coordinate;bounds:[Coordina
 }
 export function makeAreas(fc:GeoJSON.FeatureCollection,modern=false,snapshotYear?:number):Area[]{
  return fc.features.flatMap((f,i)=>{
-  if(f.geometry.type!=='Polygon'&&f.geometry.type!=='MultiPolygon')return [];
+  if(!f.geometry||(f.geometry.type!=='Polygon'&&f.geometry.type!=='MultiPolygon'))return [];
   const location=areaLocation(f.geometry);if(!location)return [];
   const p=f.properties??{}, original=String(modern?p.ADMIN:p.name),correction=modern?undefined:boundary1914Correction(original,snapshotYear),subject=correction?.subject??String(modern?p.ADMIN:p.subject??p.name);
   const context=correction?.context??(!modern&&snapshotYear===300?roman300Boundaries[original]:!modern&&snapshotYear===400?roman400Boundaries[original]:undefined);
@@ -112,10 +112,10 @@ for(const p of romanPlaces){const prior=merged.get(p.id);merged.set(p.id,{...p,a
 export const ancientPlaces=[...merged.values(),...bronzePlaces,...coursePlaces];
 export function modernPlaces(fc:GeoJSON.FeatureCollection):GazetteerPlace[]{
  return fc.features.flatMap((f,i)=>{
-  if(f.geometry.type!=='Point')return [];const [x,y]=f.geometry.coordinates;
+  if(f.geometry?.type!=='Point')return [];const [x,y]=f.geometry.coordinates;
   if(x<BOUNDS[0]||x>BOUNDS[2]||y<BOUNDS[1]||y>BOUNDS[3])return [];
   const p=f.properties??{};if(Number(p.SCALERANK)>4)return [];
-  return [{id:`ne:${i}`,name:String(p.NAME_ZH||p.NAME),modern:translate(String(p.ADM0NAME)),aliases:[String(p.NAME),String(p.NAMEASCII??'')],coords:[x,y] as Coordinate,description:'现代城市参考位置。此标记用于古今定位，不表示它在所选历史年份已经建城，或使用相同名称。',source:'https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-populated-places/',kind:'现代地点参考'}];
+  return [{id:`ne:${p.ne_i??i}`,name:String(p.NAME_ZH||p.NAME),modern:translate(String(p.ADM0NAME)),aliases:[String(p.NAME),String(p.NAMEASCII??'')],coords:[x,y] as Coordinate,description:'现代城市参考位置。此标记用于古今定位，不表示它在所选历史年份已经建城，或使用相同名称。',source:'https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-populated-places/',kind:'现代地点参考'}];
  });
 }
 export function placeContext(id:string,year:number){

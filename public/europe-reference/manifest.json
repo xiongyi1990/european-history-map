@@ -49,5 +49,25 @@
       "accessed": "2026-10-25",
       "note": "Selected modern natural lake; not a reconstruction of eighth-century shores. Old Ladoga city point remains outside the lake."
     }
+  },
+  "derived": {
+    "ne_50m_admin_0_countries.slim.geojson": {
+      "from": "ne_50m_admin_0_countries.geojson",
+      "script": "scripts/slim-europe-reference.py",
+      "sha256": "1851c3ffbc95d4e612328a58e7a53983e8923dd35a3d5e28ac4885f6fc31d7ff",
+      "note": "Attributes the map reads only, coordinates rounded to 4 decimals; this is what the site downloads."
+    },
+    "ne_50m_populated_places.slim.geojson": {
+      "from": "ne_50m_populated_places.geojson",
+      "script": "scripts/slim-europe-reference.py",
+      "sha256": "92f781dc9732da5dc0a2dbc87a826db1ed1b4ee2787cec8f7526aec1751ef83c",
+      "note": "Attributes the map reads only, coordinates rounded to 4 decimals; this is what the site downloads."
+    },
+    "ne_50m_rivers_lake_centerlines.slim.geojson": {
+      "from": "ne_50m_rivers_lake_centerlines.geojson",
+      "script": "scripts/slim-europe-reference.py",
+      "sha256": "0ec992fa71af2bfb8ced1f7495d13cda040bdd1721028a8836d40e41aca7a2c4",
+      "note": "Attributes the map reads only, coordinates rounded to 4 decimals; this is what the site downloads."
+    }
   }
 }
