@@ -6,14 +6,14 @@
   "chaptersReviewed": 0,
   "targetYears": 629,
   "reviewedYears": 0,
-  "partialYears": 555,
-  "pendingYears": 74,
+  "partialYears": 622,
+  "pendingYears": 7,
   "politicalReadingYears": 133,
-  "coursePeriodRecords": 7671,
+  "coursePeriodRecords": 7937,
   "routeTopics": 22,
   "unresolvedReferenceIssues": 0,
   "allReviewed": false,
-  "inputHash": "28d043ab80b80047ec58d20dff6a0d9ec5c138f0f2892cf25c192f326150cbc1",
+  "inputHash": "8b2bdc057673a281175f7b74c79d7a82c6a283c07e339f56d8c0c3fdd101927c",
   "completionRule": "All year facets and all course geographic leads need explicit review; links and record counts never imply completion",
   "duplicatePlaceIds": [],
   "referenceIssues": [],
@@ -13941,8 +13941,7 @@
           "byzantium-transition-1453",
           "hadrianople-transition-1453",
           "bursa-transition-1453",
-          "castillon-transition-1453",
-          "constantinople-1453"
+          "castillon-transition-1453"
         ],
         "periodCityRecordCount": 0,
         "turningPoint": "君士坦丁堡陷落于奥斯曼",
@@ -14061,7 +14060,7 @@
           "rome-early-modern-1455",
           "st-albans-early-modern-1455"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 27,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14079,7 +14078,7 @@
         "exactCityRecordIds": [
           "belgrade-balkan-moment-1456"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 28,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14097,7 +14096,7 @@
         "exactCityRecordIds": [
           "mystras-balkan-moment-1460"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 29,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14217,7 +14216,7 @@
           "rome-early-modern-1461",
           "towton-early-modern-1461"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 29,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14236,7 +14235,7 @@
           "bobovac-balkan-moment-1463",
           "jajce-balkan-moment-1463"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 30,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14254,7 +14253,7 @@
         "exactCityRecordIds": [
           "chilia-moldavian-rivers-1465"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 30,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14370,7 +14369,7 @@
           "palermo-early-modern-1469",
           "rome-early-modern-1469"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 31,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14490,7 +14489,7 @@
           "rome-early-modern-1477",
           "nancy-early-modern-1477"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 32,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14508,7 +14507,7 @@
         "exactCityRecordIds": [
           "kruja-balkan-moment-1478"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 32,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14628,7 +14627,7 @@
           "tarnovo-key-year-1479",
           "vidin-key-year-1479"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 32,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14644,7 +14643,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 1,
+        "periodCityRecordCount": 34,
         "turningPoint": "格拉纳达战争开始",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14660,7 +14659,7 @@
           "chilia-moldavian-rivers-1484",
           "cetatea-alba-moldavian-rivers-1484"
         ],
-        "periodCityRecordCount": 1,
+        "periodCityRecordCount": 34,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14777,7 +14776,7 @@
           "rome-early-modern-1485",
           "bosworth-early-modern-1485"
         ],
-        "periodCityRecordCount": 1,
+        "periodCityRecordCount": 33,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14793,7 +14792,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 1,
+        "periodCityRecordCount": 34,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -14907,10 +14906,9 @@
           "genoa-early-modern-1492",
           "naples-early-modern-1492",
           "palermo-early-modern-1492",
-          "rome-early-modern-1492",
-          "granada-1492"
+          "rome-early-modern-1492"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 33,
         "turningPoint": "格拉纳达投降",
         "referenceSnapshot": true,
         "realmGuide": false
@@ -15029,7 +15027,7 @@
           "palermo-early-modern-1494",
           "rome-early-modern-1494"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 33,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15150,7 +15148,7 @@
           "vidin-key-year-1495",
           "fornovo-taro-key-year-1495"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 33,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15168,7 +15166,7 @@
         "exactCityRecordIds": [
           "methoni-balkan-moment-1500"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 33,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -15186,7 +15184,7 @@
         "exactCityRecordIds": [
           "durres-balkan-moment-1501"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 33,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15310,7 +15308,7 @@
           "cairo-reformation-1512",
           "ravenna-reformation-1512"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 35,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15326,7 +15324,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 35,
         "turningPoint": "奥斯曼与萨法维的东方竞争",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15443,7 +15441,7 @@
           "rome-early-modern-1515",
           "melegnano-early-modern-1515"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 35,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15566,7 +15564,7 @@
           "damascus-reformation-1516",
           "cairo-reformation-1516"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 35,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15683,10 +15681,9 @@
           "genoa-early-modern-1517",
           "naples-early-modern-1517",
           "palermo-early-modern-1517",
-          "rome-early-modern-1517",
-          "wittenberg-theses"
+          "rome-early-modern-1517"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 35,
         "turningPoint": "宗教改革与奥斯曼征服：两条同时发生的线索",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15809,7 +15806,7 @@
           "damascus-reformation-1519",
           "cairo-reformation-1519"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 35,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15821,11 +15818,11 @@
     },
     {
       "year": 1521,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 36,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15834,11 +15831,11 @@
     },
     {
       "year": 1526,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 36,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15847,11 +15844,13 @@
     },
     {
       "year": 1527,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
-        "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "exactCityRecordIds": [
+          "era-rome-1527"
+        ],
+        "periodCityRecordCount": 35,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15860,11 +15859,11 @@
     },
     {
       "year": 1529,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 36,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15873,11 +15872,11 @@
     },
     {
       "year": 1530,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 36,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -15886,11 +15885,11 @@
     },
     {
       "year": 1534,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 36,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15899,11 +15898,11 @@
     },
     {
       "year": 1545,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 37,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15912,12 +15911,14 @@
     },
     {
       "year": 1555,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
-        "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
-        "turningPoint": null,
+        "exactCityRecordIds": [
+          "era-augsburg-1555"
+        ],
+        "periodCityRecordCount": 38,
+        "turningPoint": "奥格斯堡宗教和约：帝国内两种信仰并存",
         "referenceSnapshot": false,
         "realmGuide": false
       },
@@ -15925,11 +15926,11 @@
     },
     {
       "year": 1568,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15938,11 +15939,11 @@
     },
     {
       "year": 1571,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15951,11 +15952,11 @@
     },
     {
       "year": 1572,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15964,11 +15965,11 @@
     },
     {
       "year": 1588,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15977,11 +15978,11 @@
     },
     {
       "year": 1598,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -15990,11 +15991,11 @@
     },
     {
       "year": 1600,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16003,11 +16004,11 @@
     },
     {
       "year": 1603,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16022,7 +16023,7 @@
         "exactCityRecordIds": [
           "prague-1618"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 38,
         "turningPoint": "布拉格掷窗与三十年战争开端",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16031,11 +16032,11 @@
     },
     {
       "year": 1620,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 38,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16044,11 +16045,11 @@
     },
     {
       "year": 1635,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16063,7 +16064,7 @@
         "exactCityRecordIds": [
           "london-civilwar"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": "英格兰内战开始",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16076,7 +16077,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": "威斯特伐利亚和约",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16085,11 +16086,11 @@
     },
     {
       "year": 1650,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16105,7 +16106,7 @@
           "modern-london-1660",
           "modern-edinburgh-1660"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "英格兰王政复辟",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16114,11 +16115,11 @@
     },
     {
       "year": 1683,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16133,7 +16134,7 @@
         "exactCityRecordIds": [
           "modern-london-1688"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "英格兰的光荣革命",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16148,7 +16149,7 @@
         "exactCityRecordIds": [
           "modern-london-1689"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "权利法案：王权与议会",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16157,11 +16158,11 @@
     },
     {
       "year": 1700,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16170,11 +16171,11 @@
     },
     {
       "year": 1701,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16190,7 +16191,7 @@
           "modern-london-1707",
           "modern-edinburgh-1707"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 42,
         "turningPoint": "大不列颠王国成立",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16203,7 +16204,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 42,
         "turningPoint": "乌得勒支和约：王朝与海外利益",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16212,11 +16213,11 @@
     },
     {
       "year": 1714,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 42,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16225,11 +16226,11 @@
     },
     {
       "year": 1715,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 42,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16238,11 +16239,11 @@
     },
     {
       "year": 1740,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16251,11 +16252,11 @@
     },
     {
       "year": 1756,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16264,11 +16265,11 @@
     },
     {
       "year": 1763,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16277,11 +16278,11 @@
     },
     {
       "year": 1772,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16290,11 +16291,11 @@
     },
     {
       "year": 1783,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16309,7 +16310,7 @@
         "exactCityRecordIds": [
           "modern-paris-1789"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "法国革命开始",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16324,7 +16325,7 @@
         "exactCityRecordIds": [
           "modern-paris-1792"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "法国君主制终结",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16333,11 +16334,11 @@
     },
     {
       "year": 1793,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16346,11 +16347,11 @@
     },
     {
       "year": 1795,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16359,11 +16360,11 @@
     },
     {
       "year": 1799,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16372,11 +16373,11 @@
     },
     {
       "year": 1800,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16392,7 +16393,7 @@
           "modern-paris-1804",
           "modern-vienna-1804"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "法国与奥地利的皇帝称号",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16401,11 +16402,11 @@
     },
     {
       "year": 1805,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16420,7 +16421,7 @@
         "exactCityRecordIds": [
           "modern-vienna-1806"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "神圣罗马帝国终结",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16429,11 +16430,13 @@
     },
     {
       "year": 1807,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
-        "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "exactCityRecordIds": [
+          "era-copenhagen-1807"
+        ],
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16442,11 +16445,11 @@
     },
     {
       "year": 1812,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16455,11 +16458,11 @@
     },
     {
       "year": 1814,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16475,7 +16478,7 @@
           "modern-vienna-1815",
           "modern-frankfurt-1815"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "维也纳会议与德意志邦联",
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16484,11 +16487,11 @@
     },
     {
       "year": 1830,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16497,11 +16500,11 @@
     },
     {
       "year": 1831,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16517,7 +16520,7 @@
           "modern-frankfurt-1848",
           "modern-paris-1848"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "欧洲革命与法兰克福议会",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16526,11 +16529,11 @@
     },
     {
       "year": 1849,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16539,11 +16542,11 @@
     },
     {
       "year": 1853,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16552,11 +16555,11 @@
     },
     {
       "year": 1856,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16565,11 +16568,11 @@
     },
     {
       "year": 1859,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16578,11 +16581,13 @@
     },
     {
       "year": 1860,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
-        "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "exactCityRecordIds": [
+          "era-naples-1860"
+        ],
+        "periodCityRecordCount": 38,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16598,7 +16603,7 @@
           "modern-turin-1861",
           "modern-rome-1861"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": "意大利王国成立",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16607,11 +16612,11 @@
     },
     {
       "year": 1864,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16626,7 +16631,7 @@
         "exactCityRecordIds": [
           "modern-berlin-1866"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "普奥战争与德意志邦联解体",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16642,7 +16647,7 @@
           "modern-berlin-1867",
           "modern-vienna-1867"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "北德意志邦联与奥匈帝国",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16657,7 +16662,7 @@
         "exactCityRecordIds": [
           "modern-rome-1870"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "罗马并入意大利",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16671,9 +16676,10 @@
         "regionalFrame": null,
         "exactCityRecordIds": [
           "modern-rome-1871",
-          "modern-berlin-1871"
+          "modern-berlin-1871",
+          "era-paris-1871"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": "德意志帝国成立与罗马成为意大利首都",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16682,11 +16688,13 @@
     },
     {
       "year": 1878,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
-        "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "exactCityRecordIds": [
+          "era-serdica-1878"
+        ],
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16695,11 +16703,11 @@
     },
     {
       "year": 1880,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16708,11 +16716,11 @@
     },
     {
       "year": 1882,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16721,11 +16729,11 @@
     },
     {
       "year": 1890,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16734,11 +16742,11 @@
     },
     {
       "year": 1900,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16747,11 +16755,11 @@
     },
     {
       "year": 1905,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16760,11 +16768,11 @@
     },
     {
       "year": 1908,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16773,11 +16781,13 @@
     },
     {
       "year": 1912,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
-        "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "exactCityRecordIds": [
+          "era-thessaloniki-1912"
+        ],
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16786,11 +16796,11 @@
     },
     {
       "year": 1913,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16805,7 +16815,7 @@
         "exactCityRecordIds": [
           "modern-sarajevo-1914"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "萨拉热窝刺杀与第一次世界大战",
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16814,11 +16824,11 @@
     },
     {
       "year": 1916,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16833,7 +16843,7 @@
         "exactCityRecordIds": [
           "modern-petersburg-1917"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": "俄国革命：帝制与临时政府之后",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16848,7 +16858,7 @@
         "exactCityRecordIds": [
           "modern-berlin-1918"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "大战停战与帝国秩序崩解",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16861,7 +16871,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "巴黎和会与凡尔赛和约",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16870,11 +16880,11 @@
     },
     {
       "year": 1920,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16889,7 +16899,7 @@
         "exactCityRecordIds": [
           "modern-moscow-1922"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "苏维埃联盟国家成立",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16898,11 +16908,11 @@
     },
     {
       "year": 1923,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16911,11 +16921,11 @@
     },
     {
       "year": 1929,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16930,7 +16940,7 @@
         "exactCityRecordIds": [
           "modern-berlin-1933"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "纳粹掌权与独裁的建立",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16939,11 +16949,11 @@
     },
     {
       "year": 1936,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16958,7 +16968,7 @@
         "exactCityRecordIds": [
           "modern-vienna-1938"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "吞并奥地利与苏台德危机",
         "referenceSnapshot": true,
         "realmGuide": false
@@ -16974,7 +16984,7 @@
           "modern-prague-1939",
           "modern-warsaw-1939"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧洲大战爆发与波兰被瓜分",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -16991,7 +17001,7 @@
           "modern-paris-1940",
           "modern-brussels-1940"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "西欧陷落与法国分区",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17007,7 +17017,7 @@
           "modern-moscow-1941",
           "modern-petersburg-1941"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "德国入侵苏联",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17020,9 +17030,10 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [
-          "modern-rome-1943"
+          "modern-rome-1943",
+          "era-hamburg-1943"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": "意大利停战与德军占领",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17037,9 +17048,10 @@
         "exactCityRecordIds": [
           "modern-rome-1944",
           "modern-paris-1944",
-          "modern-warsaw-1944"
+          "modern-warsaw-1944",
+          "era-florence-1944"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 37,
         "turningPoint": "西线登陆与城市解放",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17054,7 +17066,7 @@
         "exactCityRecordIds": [
           "modern-berlin-1945"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "欧洲战争结束",
         "referenceSnapshot": true,
         "realmGuide": false
@@ -17063,11 +17075,11 @@
     },
     {
       "year": 1947,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 39,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17082,7 +17094,7 @@
         "exactCityRecordIds": [
           "modern-strasbourg-1949"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "北约与欧洲委员会成立",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17097,7 +17109,7 @@
         "exactCityRecordIds": [
           "modern-paris-1951"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧洲煤钢共同体条约签署",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17110,7 +17122,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧洲煤钢共同体成立",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17119,11 +17131,11 @@
     },
     {
       "year": 1956,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17138,7 +17150,7 @@
         "exactCityRecordIds": [
           "modern-rome-1957"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "罗马条约签署",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17153,7 +17165,7 @@
         "exactCityRecordIds": [
           "modern-strasbourg-1958"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "共同市场条约生效",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17162,11 +17174,11 @@
     },
     {
       "year": 1960,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -17181,7 +17193,7 @@
         "exactCityRecordIds": [
           "modern-berlin-1961"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "冷战中的柏林墙建立",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17197,7 +17209,7 @@
           "modern-prague-1968",
           "modern-paris-1968"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "布拉格之春与西欧社会运动",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17212,7 +17224,7 @@
         "exactCityRecordIds": [
           "modern-london-1973"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧洲共同体首次扩大",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17221,11 +17233,11 @@
     },
     {
       "year": 1975,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17240,7 +17252,7 @@
         "exactCityRecordIds": [
           "modern-strasbourg-1979"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧洲议会首次直接选举",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17249,11 +17261,11 @@
     },
     {
       "year": 1980,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17262,11 +17274,11 @@
     },
     {
       "year": 1985,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17279,7 +17291,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "伊比利亚国家加入共同体",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17294,7 +17306,7 @@
         "exactCityRecordIds": [
           "modern-berlin-1989"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "柏林墙开放与人员通行",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17309,7 +17321,7 @@
         "exactCityRecordIds": [
           "modern-berlin-1990"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "两个德国正式统一",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17324,7 +17336,7 @@
         "exactCityRecordIds": [
           "modern-moscow-1991"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "苏联解体与南斯拉夫分裂",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17339,7 +17351,7 @@
         "exactCityRecordIds": [
           "modern-brussels-1992"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 40,
         "turningPoint": "马斯特里赫特条约签署",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17354,7 +17366,7 @@
         "exactCityRecordIds": [
           "modern-brussels-1993"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧盟成立与单一市场",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17363,11 +17375,11 @@
     },
     {
       "year": 1994,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -17382,7 +17394,7 @@
         "exactCityRecordIds": [
           "modern-vienna-1995"
         ],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧盟扩大与申根实施",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17391,11 +17403,11 @@
     },
     {
       "year": 1997,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17408,7 +17420,7 @@
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": "欧元启动：先于纸币硬币",
         "referenceSnapshot": false,
         "realmGuide": false
@@ -17417,11 +17429,11 @@
     },
     {
       "year": 2000,
-      "status": "pending",
+      "status": "partial",
       "evidence": {
         "regionalFrame": null,
         "exactCityRecordIds": [],
-        "periodCityRecordCount": 0,
+        "periodCityRecordCount": 41,
         "turningPoint": null,
         "referenceSnapshot": true,
         "realmGuide": false
@@ -18867,7 +18879,7 @@
         1216
       ],
       "status": "partial",
-      "linkedEvidenceCount": 945,
+      "linkedEvidenceCount": 944,
       "review": {
         "status": "partial",
         "note": "Read PDF1210-1212.9th-century sea geography only; not1360-1453 Nordic royal control evidence. Wider geographic leads and final community/border audit remain."
@@ -18910,7 +18922,7 @@
         1247
       ],
       "status": "partial",
-      "linkedEvidenceCount": 1021,
+      "linkedEvidenceCount": 1020,
       "review": {
         "status": "partial",
         "note": "Read PDF1239-1240 and1244-1246: peninsula topography and early cities. These earlier-era passages are not1360-1453 border evidence. Full course geography and community audit remain."
@@ -18973,7 +18985,7 @@
         1299
       ],
       "status": "partial",
-      "linkedEvidenceCount": 884,
+      "linkedEvidenceCount": 883,
       "review": {
         "status": "partial",
         "note": "Read physical PDF1291,1295,1298. Early Slavic movement geography is background only, not1360-1453 borders or ethnic labels. Course etymology is not a population classification."
@@ -18986,7 +18998,7 @@
         1307
       ],
       "status": "partial",
-      "linkedEvidenceCount": 1124,
+      "linkedEvidenceCount": 1123,
       "review": {
         "status": "partial",
         "note": "Read PDF1305-1306: early Slavic writing/church background only, not1360-1453 spoken-language evidence. Wider chapter geography and final review remain. Additional read physical1302,1304,1305; writing systems, liturgy and local speech are separate."
@@ -18999,7 +19011,7 @@
         1315
       ],
       "status": "partial",
-      "linkedEvidenceCount": 915,
+      "linkedEvidenceCount": 914,
       "review": {
         "status": "partial",
         "note": "Read PDF1307-1314: early Rus forest/steppe and river/sea geography; no direct14th-15th-century local ruler/frontier evidence. Course early-person and identity simplifications require separate audit. Wider chapter geography and final review remain. Read physical1309-1310 on2026-11-19. Earlier Dnieper/Don/Volga trade geography is context only; not evidence for late-medieval Dniester/Danube port control. Added four comparison cities and five explicitlylocal evidence years using independent sources; full chapter and community/border review remain."
@@ -19466,7 +19478,7 @@
         1711
       ],
       "status": "partial",
-      "linkedEvidenceCount": 251,
+      "linkedEvidenceCount": 250,
       "review": {
         "status": "partial",
         "note": "Read PDF1707 and1709. Selected geographic leads linked to1360-1453; independent evidence corrects dates and title/control distinctions. Complete geography, communities, borders and final novice audit remain."
@@ -19479,7 +19491,7 @@
         1722
       ],
       "status": "partial",
-      "linkedEvidenceCount": 931,
+      "linkedEvidenceCount": 930,
       "review": {
         "status": "partial",
         "note": "Read PDF1715 and1718. Selected geographic leads linked to1360-1453; independent evidence corrects dates and title/control distinctions. Complete geography, communities, borders and final novice audit remain. Read physical1713-1718 for Jacoba, Holland/Hainaut and Brabant.1420 pledge,1428 regency and1433 cession checked separately;1424 expedition not backdated to1422."
@@ -19512,7 +19524,7 @@
         1747
       ],
       "status": "partial",
-      "linkedEvidenceCount": 1258,
+      "linkedEvidenceCount": 1257,
       "review": {
         "status": "partial",
         "note": "Read PDF1739-1740.14th-century social comparison; no direct Nordic city details in pages read. Wider geographic leads and final community/border audit remain. Read physical1738-1743 and1747 for Italian three-city comparison; later dynasty and social interpretations not automatically imported as political borders."
@@ -19525,7 +19537,7 @@
         1756
       ],
       "status": "partial",
-      "linkedEvidenceCount": 914,
+      "linkedEvidenceCount": 913,
       "review": {
         "status": "partial",
         "note": "Read physical1747,1748,1750. Guild politics and literacy background only; constitutional detail and local dates checked independently. Wider chapter geographic/social audit remains."
@@ -19564,7 +19576,7 @@
         1800
       ],
       "status": "partial",
-      "linkedEvidenceCount": 914,
+      "linkedEvidenceCount": 913,
       "review": {
         "status": "partial",
         "note": "Read physical1769-1772. Family patronage and later descendants are separated from1434-1453 republican institutions; not used as precise frontier evidence. Full chapter geography and final audit remain."
@@ -19587,7 +19599,7 @@
         1817
       ],
       "status": "partial",
-      "linkedEvidenceCount": 428,
+      "linkedEvidenceCount": 426,
       "review": {
         "status": "partial",
         "note": "Read physical1811,1813-1815, plus only short chapter-opening excerpts. Node references limited to1811 and1815; Luther1517 letter is verified independently, door-posting is debated;1519 election not backdated. Not a full chapter/map review. No course map geometry traced. 2026-11-30:readphysical1810/1811/1815/1835/1836text,actualimageinspection1835composite1519-1555with1526/1556/1555labels. References209:1811,1815;212:1835-1836. Actual1520Aachencoronationcorrectscourse1836later-returnphrasing; notfullchapterreviewortracedborders.",
@@ -19631,7 +19643,7 @@
         1843
       ],
       "status": "partial",
-      "linkedEvidenceCount": 694,
+      "linkedEvidenceCount": 692,
       "review": {
         "status": "partial",
         "note": "Read physical1834-1836.1835 extracted caption only, image not inspected or traced.1836 ItalianWars/Charles context is separated from1494 Naples (entry1495) and1517 title (imperial election1519). Nine Western/Italian nodes are partial, not completed Europe. Wider geography/social audit remain. 2026-11-26:first actual image inspection of physical1835:1519-1555 heading plus1526 annotations,1556 partition legend and1555 colonial inset. Composite image cannot be used as1517 snapshot; no tracing or image published. Read physical1837-1838 text as later context. Full chapter audit remains partial. 2026-11-29:read physical1762/1763/1764 and1834/1836/1837 text; node refs206:1762-1764 and212:1836 only.1479 succession/ratification and1495 city/fortress phases independently checked; no course image inspection or geometry tracing this batch. Full chapter audit remains partial. 2026-11-30:readphysical1810/1811/1815/1835/1836text,actualimageinspection1835composite1519-1555with1526/1556/1555labels. References209:1811,1815;212:1835-1836. Actual1520Aachencoronationcorrectscourse1836later-returnphrasing; notfullchapterreviewortracedborders.",
@@ -19943,7 +19955,7 @@
         2082
       ],
       "status": "partial",
-      "linkedEvidenceCount": 931,
+      "linkedEvidenceCount": 930,
       "review": {
         "status": "partial",
         "note": "Read physical2075-2077. Later Netherlands overview is only comparison; neither16th-century provinces nor Utrecht acquisition are backdated to1360-1453. Full chapter geography and final social/border review remain."

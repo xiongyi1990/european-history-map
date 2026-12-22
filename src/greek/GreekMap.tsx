@@ -20,8 +20,8 @@ const empty: GeoJSON.FeatureCollection = {type:'FeatureCollection',features:[]};
 export interface Camera { center:[number,number]; zoom:number; pitch:number; bearing:number; padding?:{top:number;bottom:number;left:number;right:number} }
 export interface MapCommand { ids:string[]; nonce:number; camera?:Camera; coordinates?:Coordinate[]; padding?:Camera['padding'] }
 export interface AtlasPlace {id:string; name:string; modern:string; coords:Coordinate; camp?:Camp; color?:string;control?:{name:string;note:string}}
-export interface MapAtlas {places:AtlasPlace[]; terrainPrefix:string; surfacePrefix:string; bounds:[number,number,number,number]; maxzoom:number; center:Coordinate; zoom:number; minZoom:number; extent:[Coordinate,Coordinate]; landforms:Landform[]; presets:Landform[]; attribution:string; title:string; pitch?:number; bearing?:number; overviewBounds?:[Coordinate,Coordinate]; detailInSidebar?:boolean; theme?:'light'|'dark'}
-export interface AreaLabel {id:string;name:string;coords:Coordinate;color:string;minZoom?:number;kind?:'region'|'frontier'}
+export interface MapAtlas {places:AtlasPlace[]; terrainPrefix:string; surfacePrefix:string; bounds:[number,number,number,number]; maxzoom:number; center:Coordinate; zoom:number; placeZoom?:number; minZoom:number; extent:[Coordinate,Coordinate]; landforms:Landform[]; presets:Landform[]; attribution:string; title:string; pitch?:number; bearing?:number; overviewBounds?:[Coordinate,Coordinate]; detailInSidebar?:boolean; theme?:'light'|'dark'}
+export interface AreaLabel {id:string;name:string;coords:Coordinate;color:string;minZoom?:number;kind?:'region'|'frontier';size?:number}
 export interface AtlasOverlay {areas:GeoJSON.FeatureCollection; rivers:GeoJSON.FeatureCollection; labels:AreaLabel[];lines?:GeoJSON.FeatureCollection}
 interface Props {
   atlas?:MapAtlas;
@@ -78,7 +78,7 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
           {id:'lakes',type:'fill',source:'lakes',paint:{'fill-color':light?'#79cfdf':'#123f54'}},
           {id:'ladoga-lake',type:'fill',source:'ladogaLake',paint:{'fill-color':light?'#79cfdf':'#123f54'}},
           {id:'lake-islands',type:'fill',source:'lakeIslands',paint:{'fill-color':light?'#e4efdf':'#a7ae7c'}},
-          {id:'atlas-areas',type:'fill',source:'atlasAreas',paint:{'fill-color':['get','atlasColor'],'fill-opacity':light?['case',['boolean',['get','schematic'],false],0.30,0.10]:0.4}},
+          {id:'atlas-areas',type:'fill',source:'atlasAreas',paint:{'fill-color':['get','atlasColor'],'fill-opacity':light?['case',['boolean',['get','schematic'],false],0.30,0.30]:0.4}},
           {id:'atlas-area-lines',type:'line',source:'atlasAreas',paint:{'line-color':light?'#657579':['get','atlasColor'],'line-width':light?0.9:2,'line-opacity':1,'line-dasharray':[3,2]}},
           {id:'atlas-area-selected',type:'line',source:'atlasAreas',filter:['==',['get','atlasId'],''],paint:{'line-color':light?'#1a73e8':'#fff0b4','line-width':light?2:3}},
           {id:'atlas-rivers',type:'line',source:'atlasRivers',paint:{'line-color':light?'#8bb7c7':'#73c9da','line-width':['interpolate',['linear'],['zoom'],3,0.7,8,2],'line-opacity':0.9}},
@@ -99,6 +99,7 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
     m.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'bottom-right');
     m.addControl(new maplibregl.ScaleControl({unit:'metric',maxWidth:110}),'bottom-left');
     m.addControl(new maplibregl.AttributionControl({compact:true,customAttribution:`底图 Natural Earth${light?' · 岛屿 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a>':''} · ${battle?'战役参考点与路线：编者示意':atlas?.attribution??'地点 Pleiades（CC BY 3.0）'}`}),'bottom-right');
+    if(light)setTimeout(()=>node.current?.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'),6000);
     m.on('load',()=>{if(alive)setLoaded(true)});
     m.on('click','atlas-areas',e=>{if(m.queryRenderedFeatures(e.point,{layers:['atlas-reading-hit']}).length)return;const id=e.features?.[0]?.properties?.atlasId;if(id)handlers.current.onAreaSelect?.(String(id))});
     m.on('click','atlas-reading-hit',e=>{const id=e.features?.[0]?.properties?.atlasId;if(id)handlers.current.onAreaSelect?.(String(id))});
@@ -122,7 +123,7 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
     (m.getSource('atlasLines') as GeoJSONSource).setData(overlay?.lines??empty);
     m.setFilter('atlas-area-selected',['==',['get','atlasId'],selectedArea??'']);
     m.setFilter('atlas-reading-selected',['==',['get','atlasId'],selectedArea??'']);
-    const nodes=(overlay?.labels??[]).map(p=>{
+    const nodes=[...(overlay?.labels??[])].sort((a,b)=>(b.size??0)-(a.size??0)).map(p=>{
       const e=document.createElement('button');e.className='e-area-label'+(p.kind==='region'?' r300-map-label':p.kind==='frontier'?' r300-frontier-label':'');e.textContent=p.name;
       e.setAttribute('aria-label',`区域：${p.name}`);e.style.setProperty('--area',p.color);
       e.setAttribute('aria-pressed',String(p.id===selectedArea));
@@ -130,14 +131,20 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
       const marker=new maplibregl.Marker({element:e,opacityWhenCovered:1}).setLngLat(p.coords).addTo(m);
       return {p,e,marker};
     });
+    const p0=mapPlaces.map(p=>p.coords);
     const layout=()=>{
       const boxes:{x:number;y:number;w:number}[]=[];
-      for(const {p,e} of nodes){const q=m.project(p.coords),w=Math.min(180,Math.max(70,p.name.length*12));
-        const visible=p.id===selectedArea||m.getZoom()>=(p.minZoom??0)&&!boxes.some(b=>Math.abs(b.y-q.y)<35&&Math.abs(b.x-q.x)<(b.w+w)/2+8);
-        e.style.display=visible?'':'none';if(visible)boxes.push({x:q.x,y:q.y,w});}
+      const pins=p0.map(c=>m.project(c));
+      for(const {p,e,marker} of nodes){const q=m.project(p.coords),w=Math.min(180,Math.max(70,p.name.length*12));
+        // A sized (state) name steps aside from city pins instead of covering them; it hides only when other names leave no room.
+        const clear=(dy:number)=>!boxes.some(b=>Math.abs(b.y-q.y-dy)<(p.size===undefined?35:26)&&Math.abs(b.x-q.x)<(b.w+w)/2+8);
+        const free=(dy:number)=>clear(dy)&&!pins.some(c=>Math.abs(c.y-q.y-dy)<17&&c.x>q.x-w/2-70&&c.x<q.x+w/2+6);
+        const shift=p.size===undefined?(clear(0)?0:undefined):(m.getZoom()<4?[0]:[0,-24,24,-46,46]).find(free)??[0,-24,24].find(clear);
+        const visible=p.id===selectedArea||m.getZoom()>=(p.minZoom??0)&&shift!==undefined;
+        e.style.display=visible?'':'none';marker.setOffset([0,shift??0]);if(visible)boxes.push({x:q.x,y:q.y+(shift??0),w});}
     };
     m.on('move',layout);layout();return()=>{m.off('move',layout);nodes.forEach(n=>n.marker.remove())};
-  },[loaded,overlay,selectedArea]);
+  },[loaded,overlay,selectedArea,mapPlaces]);
 
   useEffect(()=>{
     const m=map.current;if(!m||!loaded)return;
@@ -277,7 +284,7 @@ export function GreekMap({threeD,modern,layer,selected,compare,command,onSelect,
     if(!ps.length){
       if(atlas?.overviewBounds){m.fitBounds(atlas.overviewBounds,{pitch:threeD?(atlas.pitch??42):0,bearing:atlas.bearing??0,padding:{top:light?170:110,bottom:light?150:95,left:25,right:25},duration:600});return;}
       m.easeTo({center:atlas?.center??[23.7,37.8],zoom:light&&window.innerWidth<=760?3.1:atlas?.zoom??6.5,pitch:threeD?(atlas?.pitch??58):0,bearing:threeD?(atlas?.bearing??-20):0,padding:{top:0,bottom:0,left:light&&window.innerWidth>760?72:0,right:0},duration:600});return;}
-    if(ps.length===1){m.easeTo({center:ps[0].coords,zoom:Math.max(m.getZoom(),7.8),padding:{top:light?(window.innerWidth<=760?Math.min(280,m.getContainer().clientHeight*.3):125):70,bottom:light?(window.innerWidth<=760?Math.min(m.getContainer().clientHeight-220,m.getContainer().clientHeight*.46+155):145):70,left:light&&window.innerWidth>760?488:35,right:atlas?.detailInSidebar?35:window.innerWidth>1000?350:35},duration:650});return;}
+    if(ps.length===1){m.easeTo({center:ps[0].coords,zoom:Math.max(m.getZoom(),atlas?.placeZoom??7.8),padding:{top:light?(window.innerWidth<=760?Math.min(280,m.getContainer().clientHeight*.3):125):70,bottom:light?(window.innerWidth<=760?Math.min(m.getContainer().clientHeight-220,m.getContainer().clientHeight*.46+155):145):70,left:light&&window.innerWidth>760?488:35,right:atlas?.detailInSidebar?35:window.innerWidth>1000?350:35},duration:650});return;}
     const bounds=new maplibregl.LngLatBounds();ps.forEach(p=>bounds.extend(p.coords));
     m.fitBounds(bounds,{padding:{top:100,bottom:100,left:65,right:window.innerWidth>1000&&selected?360:65},maxZoom:9,duration:650});
   },[loaded,command]);

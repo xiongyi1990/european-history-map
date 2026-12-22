@@ -484,6 +484,7 @@ describe('timeline rendering',()=>{
   vi.stubGlobal('fetch',vi.fn(async()=>response(empty)));history.replaceState(null,'','/?year=1066');render(<EuropeApp/>);
   fireEvent.click(screen.getByRole('button',{name:/历史年代/}));
   fireEvent.click(screen.getByRole('button',{name:'1100 年'}));
+  fireEvent.click(screen.getByRole('button',{name:/返回欧洲概览/}));
   expect(screen.getByRole('region',{name:'政权与地域组成'}).textContent).toContain('不同君主');
   fireEvent.click(screen.getByRole('button',{name:/岛屿一侧：巴勒莫/}));
   expect(location.search).toContain('year=1100');expect(location.search).toContain('place=palermo');
@@ -505,7 +506,9 @@ describe('timeline rendering',()=>{
  it('opens the millennium realm comparison and its Polish checkpoint with course references',async()=>{
   vi.stubGlobal('fetch',vi.fn(async()=>response(empty)));history.replaceState(null,'','/?year=962');render(<EuropeApp/>);
   fireEvent.click(screen.getByRole('button',{name:/历史年代/}));
+  fireEvent.click(screen.getByRole('button',{name:/返回欧洲概览/}));
   fireEvent.click(screen.getByRole('button',{name:'1000 年'}));
+  fireEvent.click(screen.getByRole('button',{name:/返回欧洲概览/}));
   expect(screen.getByRole('region',{name:'政权与地域组成'}).textContent).toContain('法兰西王国与王室领地');
   fireEvent.click(screen.getByRole('button',{name:/查看会晤与王号/}));
   expect(location.search).toContain('year=1000');expect(location.search).toContain('place=gniezno');
@@ -517,6 +520,7 @@ describe('timeline rendering',()=>{
   vi.stubGlobal('fetch',vi.fn(async()=>response(empty)));history.replaceState(null,'','/?year=800');render(<EuropeApp/>);
   fireEvent.click(screen.getByRole('button',{name:/历史年代/}));
   fireEvent.click(screen.getByRole('button',{name:'843 年'}));
+  fireEvent.click(screen.getByRole('button',{name:/返回欧洲概览/}));
   expect(screen.getByRole('region',{name:'政权与地域组成'}).textContent).toContain('中部王国 · 洛泰尔一世');
   fireEvent.click(screen.getByRole('button',{name:/南段：帕维亚/}));
   expect(location.search).toContain('year=843');expect(location.search).toContain('place=pavia');
@@ -586,7 +590,7 @@ describe('timeline rendering',()=>{
   fireEvent.click(screen.getByRole('button',{name:/东罗马复都：1261—1452 年/}));
   expect(screen.getByText(/1261 年恢复东罗马统治/)).toBeTruthy();expect(location.search).toContain('year=1261');
   fireEvent.change(screen.getByLabelText('输入历史年份'),{target:{value:'1454'}});fireEvent.click(screen.getByLabelText('前往输入年份'));
-  expect(screen.getByText(/该地点在这一年的名称与政治归属尚未核实/)).toBeTruthy();
+  expect(screen.getByText(/1453 年奥斯曼攻下城市后/)).toBeTruthy();
   fireEvent.click(screen.getByRole('button',{name:/新罗马：330—394 年/}));
   expect(screen.getByText(/330 年新都落成后的罗马帝国政治中心/)).toBeTruthy();expect(location.search).toContain('year=330');
   await act(async()=>{});

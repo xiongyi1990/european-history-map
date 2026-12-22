@@ -22,7 +22,7 @@ describe('course material enriches the shared time atlas',()=>{
   expect(historicalDetail('byzantium',1204)?.polity.text).toContain('拉丁帝国');
   expect(historicalDetail('byzantium',1261)?.polity.text).toContain('恢复东罗马');
   expect(historicalDetail('byzantium',1453)?.polity.text).toContain('奥斯曼');
-  expect(historicalDetail('byzantium',1454)).toBeUndefined();
+  expect(historicalDetail('byzantium',1454)?.id).toBe('era-byzantium-1454');
  });
  it('separates an emirate from a caliphate and a papal residence from ownership',()=>{
   expect(historicalDetail('cordoba',928)?.polity.text).toContain('埃米尔国');

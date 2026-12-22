@@ -14,7 +14,7 @@ describe('a year is a query, not an invented historical reconstruction',()=>{
  it('does not carry city affiliations across time',()=>{
   expect(placeContext('byzantium',395)?.title).toBe('君士坦丁堡');
   expect(placeContext('byzantium',400)?.title).toBe('君士坦丁堡');
-  expect(placeContext('byzantium',1454)).toBeUndefined();
+  expect(placeContext('byzantium',1454)?.text).toContain('奥斯曼');expect(placeContext('byzantium',1204)?.text).not.toContain('奥斯曼');
   expect(placeContext('athens',-431)?.text).toContain('盟友');
   expect(placeContext('athens',-430)).toBeUndefined();
  });

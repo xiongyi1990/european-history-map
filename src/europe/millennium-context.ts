@@ -6,7 +6,7 @@ export interface MillenniumContext {
  power:string;dates:string;parts:string[];relationship:string;people:string;language:string;
  places:[string,string][];sources:PartitionSource[];reading?:{chapter:number;pages:[number,number];note:string};
 }
-const source=(key:keyof typeof courseSources)=>courseSources[key];
+const source=(key:keyof typeof courseSources):{title:string;url:string}=>courseSources[key];
 // Camera bounds and labels are navigation aids, never political geometry.
 export const millenniumContextBounds:[[number,number],[number,number]]=[[-8,35],[36,58]];
 export const millenniumContexts:MillenniumContext[]=[
