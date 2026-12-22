@@ -74,7 +74,7 @@ describe('modern political transitions and exact navigation',()=>{
   expect(historicalDetail('rome',1861)?.polity.text).toContain('尚未并入');
   expect(historicalDetail('rome',1870)?.polity.text).toContain('并入');
   expect(historicalDetail('rome',1871)?.polity.text).toContain('政府迁入');
-  expect(historicalDetail('rome',1862)).toBeUndefined();
+  expect(historicalDetail('rome',1862)?.polity.text).toContain('仍归教皇');
  });
  it('distinguishes occupying forces, siege and statehood',()=>{
   expect(historicalDetail('vienna',1867)?.polity.text).toContain('匈牙利另有');

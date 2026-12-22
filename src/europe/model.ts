@@ -13,6 +13,7 @@ import {fifthBattles,fifthBattleYears} from './fifth-century-battles';
 import type {Coordinate} from '../greek/battles';
 import {bronzePlaces,historicalDetail,historySources} from './history-details';
 import {coursePlaces} from './course-details';
+import {correctedArea,laterName,statePolities} from './polity-names';
 
 export const EMPTY:GeoJSON.FeatureCollection={type:'FeatureCollection',features:[]};
 export const BOUNDS=[-25,24,55,72] as const;
@@ -75,10 +76,22 @@ const names:Record<string,string>={ 'Bosporian Kingdom':'博斯普鲁斯王国',
  'Greek city-states':'希腊城邦（合并区域）','Saami':'萨米人区域','Sámi':'萨米人区域','Franks':'法兰克人区域','Visigoths':'西哥特人区域','Alamans':'阿勒曼尼人区域','Burgunds':'勃艮第人区域','Etrurians':'伊特鲁里亚人区域','Illyrians':'伊利里亚人区域','Slavic tribes':'斯拉夫部落区域','Slavonic tribes':'斯拉夫部落区域','Baltic tribes':'波罗的海部落区域','Finno-Ugric taiga hunter-gatherers':'芬兰—乌戈尔森林狩猎采集区域','Paleo-Siberian hunter-gatherers':'古西伯利亚狩猎采集区域','Arctic marine mammal hunters':'北极海兽狩猎区域','Saharan Pastoral Nomads':'撒哈拉游牧区域','Alans':'阿兰人区域','Scythians':'斯基泰人区域','Guanches':'关切人区域','Blemmyes':'布莱米人区域',
 };
 const nonPolities=new Set(['Greek city-states','Saami','Sámi','Franks','Visigoths','Alamans','Burgunds','Etrurians','Illyrians','Slavic tribes','Slavonic tribes','Baltic tribes','Finno-Ugric taiga hunter-gatherers','Paleo-Siberian hunter-gatherers','Arctic marine mammal hunters','Saharan Pastoral Nomads','Alans','Scythians','Guanches','Blemmyes']);
-export function classify(name:string):'polity'|'reference'{return !nonPolities.has(name)&&(!!names[name]||tetrarchNames.includes(name)||/Empire|Kingdom|Caliphate|Sultanate|Emirate|Republic|Duchy/.test(name))?'polity':'reference'}
+export function classify(name:string):'polity'|'reference'{return !nonPolities.has(name)&&(statePolities.has(name)||!!names[name]||tetrarchNames.includes(name)||/Empire|Kingdom|Caliphate|Sultanate|Emirate|Republic|Duchy/.test(name))?'polity':'reference'}
 export const translate=(name:string)=>names[name.trim()]??(chineseNames as Record<string,string>)[name.trim()]??(name.trim()==='?'||/^\d*$/.test(name.trim())?'未命名区域':name);
-const palette=['#e9ba78','#8fc6bb','#c6adc9','#92b2d3','#d9a193','#bfc38c','#dcb47b','#a1c8ce'];
-export function colorFor(name:string){return palette[[...name].reduce((v,c)=>(v*31+c.charCodeAt(0))>>>0,0)%palette.length]}
+const palette=['#e08f3c','#2f9e8f','#a86bb5','#4f86c6','#d4604f','#8a9a2f','#c9a227','#3b9ab8','#b5548a','#6f7fd1','#5aa05a','#b87a4b'];
+// Large neighbours get fixed, clearly different hues; everything else falls back to the hashed palette.
+const stateColors:Record<string,string>={
+ 'Roman Republic':'#d4604f','Rome':'#d4604f','Roman Empire':'#d4604f','Western Roman Empire':'#d4604f','Eastern Roman Empire':'#a0559b','Byzantine Empire':'#a0559b','Carthaginian Empire':'#2f9e8f','Achaemenid Empire':'#c9a227','Parthian Empire':'#c9a227','Sasanian Empire':'#c9a227','Persia':'#c9a227','Dacia':'#5aa05a',
+ 'France':'#4f86c6','Kingdom of France':'#4f86c6','Frankish Kingdom':'#4f86c6','Carolingian Empire':'#4f86c6','West Francia':'#4f86c6','East Francia':'#8a9a2f','England':'#d4604f','English territory':'#d4604f','England and Ireland':'#d4604f','United Kingdom':'#d4604f','United Kingdom of Great Britain and Ireland':'#d4604f','UK':'#d4604f','Ireland':'#5aa05a','Kingdom of Ireland':'#dc8577','Scotland':'#6f7fd1','Scottland':'#6f7fd1','Scottalnd':'#6f7fd1',
+ 'Spain':'#d9a441','Castile':'#d9a441','Castille':'#d9a441','Castilla':'#d9a441','Spanish Habsburg':'#d9a441','Aragón':'#d4604f','Portugal':'#2f9e8f','Granada':'#5aa05a','Navarre':'#8d6cc0',
+ 'Holy Roman Empire':'#b9a13a','Germany':'#8f8a72','German Empire':'#8f8a72','Austro-Hungarian Empire':'#d98a5f','Kingfom of Italy':'#6aa84f','Ottoman Sultanate':'#3f9b63','Angevin Empire':'#d4604f','Kingdom of Hungary':'#5aa05a','West Germany':'#8f8a72','East Germany':'#c26f5c','Prussia':'#5f6f9c','Bavaria':'#7fb3d9','Saxony':'#7aa861','Hanover':'#dc8577','Austrian Empire':'#d98a5f','Austria Hungary':'#d98a5f','Habsburg Austria':'#d98a5f','Austria':'#d98a5f','Hungary':'#5aa05a','Imperial Hungary':'#5aa05a','Czechoslovakia':'#7d8fd6','Czech Republic':'#7d8fd6','Slovakia':'#b5548a',
+ 'Switzerland':'#cf6f92','Swiss Confederation':'#cf6f92','Netherlands':'#e08f3c','Dutch Republic':'#e08f3c','Habsburg Netherlands':'#d9a441','Austrian Netherlands':'#d98a5f','Belgium':'#c9a227','Luxembourg':'#a86bb5',
+ 'Italy':'#6aa84f','Papal States':'#e0c04a','Venice':'#3f9f8a','Venetia':'#d98a5f','Naples':'#a86bb5','Kingdom of the Two Sicilies':'#a86bb5','Kingdom of Sardinia':'#3b9ab8','Sardinia-Piedmont':'#3b9ab8',
+ 'Poland':'#c46a9a','Poland-Lithuania':'#c46a9a','Poland-Llituania':'#c46a9a','Polish–Lithuanian Commonwealth':'#c46a9a','Lithuania':'#d9a441','Latvia':'#5aa05a','Estonia':'#4f86c6','Teutonic Knights':'#5f6f9c','Kievan Rus':'#8a9a2f','Kyivan Rus':'#8a9a2f','Novgorod':'#6f9c3a','Grand Duchy of Moscow':'#8a9a2f','Tsardom of Muscovy':'#8a9a2f','Russian Empire':'#8a9a2f','USSR':'#c9544a','Russia':'#8a9a2f','Ukraine':'#e0c04a','Byelarus':'#5aa05a','Khanate of the Golden Horde':'#c9a227','Golden Horde':'#c9a227','Crimean Khanate':'#3f9f8a',
+ 'Ottoman Empire':'#3f9b63','Turkey':'#3f9b63','Bulgaria':'#8d6cc0','Serbia':'#c26f5c','Romania':'#4f9fc6','Greece':'#5b7fd0','Montenegro':'#e08f3c','Albania':'#c26f5c','Yugoslavia':'#a8784f','Bosnia-Herzegovina':'#dba07f','Bosnia and Herzegovina':'#dba07f','Croatia':'#4f86c6','Slovenia':'#5aa05a',
+ 'Sweden':'#6f7fd1','Sweden–Norway':'#6f7fd1','Norway':'#c9716a','Denmark':'#b5548a','Denmark-Norway':'#b5548a','Kalmar Union':'#b5548a','Finland':'#5fa8b8','Abbasid Caliphate':'#3f9b63','Fatimid Caliphate':'#3f9b63','Mamluke Sultanate':'#c9a227','Emirate of Córdoba':'#5aa05a','Visigothic Kingdom':'#d9a441',
+};
+export function colorFor(name:string){return stateColors[name.trim()]??palette[[...name].reduce((v,c)=>(v*31+c.charCodeAt(0))>>>0,0)%palette.length]}
 type AreaGeometry=GeoJSON.Polygon|GeoJSON.MultiPolygon;
 export interface Area {id:string;name:string;original:string;subject:string;kind:'polity'|'reference';color:string;coords:Coordinate;bounds:[Coordinate,Coordinate];feature:GeoJSON.Feature<AreaGeometry>;source:string;context?:BoundaryContext;categoryLabel?:string;contextYear?:number}
 function rings(g:AreaGeometry){return g.type==='Polygon'?[g.coordinates[0]]:g.coordinates.map(p=>p[0])}
@@ -97,10 +110,10 @@ export function makeAreas(fc:GeoJSON.FeatureCollection,modern=false,snapshotYear
  return fc.features.flatMap((f,i)=>{
   if(!f.geometry||(f.geometry.type!=='Polygon'&&f.geometry.type!=='MultiPolygon'))return [];
   const location=areaLocation(f.geometry);if(!location)return [];
-  const p=f.properties??{}, original=String(modern?p.ADMIN:p.name),correction=modern?undefined:boundary1914Correction(original,snapshotYear),subject=correction?.subject??String(modern?p.ADMIN:p.subject??p.name);
+  const p=f.properties??{}, original=String(modern?p.ADMIN:String(p.name??'').trim()||(p.subject??p.name)),correction=modern?undefined:boundary1914Correction(original,snapshotYear),fixed=modern?undefined:correctedArea(original,snapshotYear,location.bounds),subject=correction?.subject??fixed?.subject??String(modern?p.ADMIN:p.subject??p.name);
   const context=correction?.context??(!modern&&snapshotYear===300?roman300Boundaries[original]:!modern&&snapshotYear===400?roman400Boundaries[original]:undefined);
   const id=`${modern?'modern':'history'}:${i}`,kind=modern?'polity':correction?.kind??(context?.reference?'reference':classify(subject));
-  const name=modern?String(p.NAME_ZH||p.NAME||original):context?.name??translate(original),color=kind==='polity'?colorFor(correction?.colorSubject??(tetrarchNames.includes(subject)?'Roman Empire':subject)):'#9ca9a4';
+  const name=modern?String(p.NAME_ZH||p.NAME||original):context?.name??fixed?.name??translate(original),color=kind==='polity'?colorFor(correction?.colorSubject??(tetrarchNames.includes(subject)?'Roman Empire':subject)):'#9ca9a4';
   return [{id,name,original,subject,kind,color,context,categoryLabel:correction?.categoryLabel??(!modern&&snapshotYear===1914?'原始区域参考 · 归属待逐项核对':undefined),contextYear:correction?1914:undefined,...location,feature:{...f,properties:{...p,atlasId:id,atlasColor:color,atlasSubject:subject}} as GeoJSON.Feature<AreaGeometry>,source:modern?MODERN_SOURCE:HISTORY_SOURCE}];
  });
 }
@@ -126,7 +139,7 @@ export function placeContext(id:string,year:number){
  return undefined;
 }
 export function placeLabel(place:GazetteerPlace,year:number,modern=false){
- return modern?(place.modern.includes(' · ')?place.modern.split(' · ').pop()!:place.name):placeContext(place.id,year)?.title??place.name;
+ return modern?(place.modern.includes(' · ')?place.modern.split(' · ').pop()!:place.name):placeContext(place.id,year)?.title??laterName(place.id,year)??place.name;
 }
 export const allBattles=[...battles,...romanBattles,...fourthBattles,...fifthBattles,...normanBattles];
 export const battleYears:Record<string,number>={...fourthBattleYears,...fifthBattleYears,marathon:-490,thermopylae:-480,salamis:-480,sicily:-415,hannibal:-218,'caesar-civil-war':-49,actium:-31,'norman-conquest':1066};

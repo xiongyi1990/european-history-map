@@ -28,6 +28,10 @@ export interface HistoricalDetail {
  displayName?:string;focusYear?:number;reading?:ReadingReference[];readingNote?:string;readingNoteSource?:HistorySource;
  polity:HistoricalFact;territory:HistoricalFact;people:HistoricalFact;language:HistoricalFact;nameNote:HistoricalFact;
  related:string[];relatedBattles?:string[];
+ /** Short name of the place's role in this period, shown as the card headline. */
+ role?:string;
+ /** No findings for territory, residents or language: the card folds those sections away. */
+ brief?:boolean;
 }
 const fact=(text:string,...sources:HistorySource[]):HistoricalFact=>({text,sources});
 const dms=(d:number,m:number,s:number)=>d+m/60+s/3600;

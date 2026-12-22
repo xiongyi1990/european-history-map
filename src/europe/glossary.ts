@@ -1,0 +1,33 @@
+/** Short explanations for words that stop first-time readers. Editorial wording without individual sources. */
+export interface Term {name:string;aliases:string[];text:string;year?:number;place?:string}
+export const glossary:Term[]=[
+ {name:'宗教改革',aliases:['新教','路德','九十五条论纲','Reformation'],text:'16 世纪初，路德等人批评教皇出售赎罪券、主张只凭圣经和信仰得救，西欧教会从此分裂成天主教和多个新教教派。',year:1517,place:'wittenberg'},
+ {name:'加尔文宗',aliases:['加尔文','归正宗','胡格诺','清教徒'],text:'新教的一支，由加尔文在日内瓦发展，后来影响荷兰、苏格兰、法国的胡格诺派和英格兰的清教徒。',year:1555,place:'geneva'},
+ {name:'反宗教改革',aliases:['天主教改革','特伦托会议','耶稣会'],text:'天主教会面对新教的自我整顿：明确教义、约束神职人员、建立耶稣会等修会，并收回部分地区。',year:1555,place:'rome'},
+ {name:'文艺复兴',aliases:['Renaissance','人文主义'],text:'14—16 世纪从意大利城市开始，学者和艺术家重新研究古希腊罗马的作品，影响文学、绘画、建筑和政治思想。',year:1492,place:'florence'},
+ {name:'神圣罗马帝国',aliases:['德意志第一帝国','选侯','选帝侯'],text:'962—1806 年，以德意志为主的松散帝国。皇帝由几位“选侯”选出，境内诸侯和自由城市各管各的。它不是古代的罗马帝国。',year:1000,place:'aachen'},
+ {name:'拜占庭帝国',aliases:['东罗马帝国'],text:'后人对东罗马帝国的称呼。当时的人自称“罗马人”，首都在君士坦丁堡，1453 年灭亡。',year:1204,place:'byzantium'},
+ {name:'哈布斯堡家族',aliases:['哈布斯堡','Habsburg'],text:'欧洲延续最久的统治家族之一。靠继承和联姻，先后拥有奥地利、西班牙、尼德兰、波希米亚、匈牙利等地，直到 1918 年。',year:1600,place:'vienna'},
+ {name:'共主邦联',aliases:['君合国','兼任国王'],text:'两个国家有同一位国王，但各有法律和机构。例如 1603 年后的英格兰与苏格兰，1580—1640 年的西班牙与葡萄牙。',year:1600,place:'lisbon'},
+ {name:'封建制度',aliases:['封臣','领主','采邑'],text:'国王把土地交给贵族，贵族以军役和效忠回报。因此一位英格兰国王也可以是法国国王的封臣。各地做法差别很大。',year:1100,place:'rouen'},
+ {name:'叙任权之争',aliases:['卡诺莎','主教叙任权','格列高利七世'],text:'11—12 世纪，教皇和皇帝争夺由谁任命主教。1077 年皇帝亨利四世到卡诺莎向教皇请罪，1122 年达成妥协。',year:1077,place:'canossa'},
+ {name:'十字军',aliases:['十字军东征','圣殿骑士团'],text:'1095 年起，西欧基督徒响应教皇号召，远征东地中海，夺取耶路撒冷等圣地。后来也有针对其他地区的十字军。',year:1099,place:'jerusalem'},
+ {name:'百年战争',aliases:['贞德','英法百年战争'],text:'1337—1453 年，英法两国王室争夺法国王位和土地的一系列战争。最后英格兰在大陆只剩加来。',year:1429,place:'paris'},
+ {name:'黑死病',aliases:['鼠疫','瘟疫'],text:'1347 年起在欧洲流行的鼠疫，几年内夺去约三分之一人口，劳动力变贵，社会关系随之改变。',year:1348,place:'avignon'},
+ {name:'汉萨同盟',aliases:['汉萨','Hanse'],text:'中世纪北德意志与波罗的海沿岸商业城市的联盟，保护共同的贸易利益。它不是一个国家。',year:1397,place:'bergen'},
+ {name:'三十年战争',aliases:['威斯特伐利亚','掷窗事件'],text:'1618—1648 年，以德意志为主战场的战争，起因是宗教与皇权冲突，后来丹麦、瑞典、法国相继参战。',year:1618,place:'prague'},
+ {name:'均势',aliases:['势力均衡','大国协调'],text:'几个大国互相牵制，不让任何一国独大。1815 年维也纳会议是典型例子。',year:1815,place:'vienna'},
+ {name:'启蒙运动',aliases:['启蒙','伏尔泰','卢梭'],text:'18 世纪的思想潮流，主张用理性检验传统和权威，讨论自由、宽容与政府的来源。',year:1789,place:'paris'},
+ {name:'民族国家',aliases:['民族主义'],text:'认为说同一种语言、有共同历史的人应当有自己的国家。19 世纪起成为改变地图的主要力量。',year:1871,place:'berlin'},
+ {name:'瓜分波兰',aliases:['波兰瓜分'],text:'1772、1793、1795 年，俄、普、奥三国分三次吞并波兰—立陶宛，波兰从地图上消失到 1918 年。',year:1800,place:'warsaw'},
+ {name:'奥匈帝国',aliases:['二元帝国','奥匈'],text:'1867—1918 年，奥地利与匈牙利共有一位君主、外交和军队，内政各管各的，境内有十多个民族。',year:1900,place:'vienna'},
+ {name:'奥斯曼帝国',aliases:['土耳其人','苏丹'],text:'约 1300—1922 年由奥斯曼家族统治的帝国，最盛时控制巴尔干、安纳托利亚、叙利亚、埃及和北非沿岸。',year:1530,place:'byzantium'},
+ {name:'哈里发',aliases:['倭马亚','阿拔斯'],text:'伊斯兰世界最高统治者的称号，意思是先知的继承者。不同时期曾有几位哈里发同时存在。',year:750,place:'damascus'},
+ {name:'希腊化时代',aliases:['继业者','希腊化'],text:'亚历山大死后到罗马征服埃及的约三百年，希腊语和希腊文化在东地中海与西亚广泛传播。',year:-300,place:'alexandria'},
+ {name:'城邦',aliases:['polis','城市国家'],text:'一座城市加上周围乡村就是一个独立国家。古希腊有几百个，中世纪意大利也有类似的城市国家。',year:-431,place:'athens'},
+ {name:'公国',aliases:['大公国','公爵','选侯国'],text:'由公爵或大公统治的国家或领地，地位通常低于王国。有些实际独立，有些名义上属于更大的国家。',year:1500,place:'milan'},
+ {name:'哥萨克',aliases:['Cossack'],text:'黑海北面草原上半自治的军事群体，成员来源很杂。1648 年的起义动摇了波兰在乌克兰的统治。',year:1650,place:'kyiv'},
+ {name:'冷战',aliases:['铁幕','华约','北约'],text:'二战后美国与苏联两大阵营的长期对峙，欧洲被分成东西两边，直到 1989—1991 年结束。',year:1961,place:'berlin'},
+ {name:'欧洲一体化',aliases:['欧盟','欧共体','马斯特里赫特'],text:'从 1951 年煤钢共同体开始，西欧国家逐步统一市场，1993 年成立欧盟。',year:1993,place:'brussels'},
+];
+export const searchTerms=(q:string)=>{const s=q.trim().toLocaleLowerCase();return s?glossary.filter(t=>[t.name,...t.aliases].some(v=>v.toLocaleLowerCase().includes(s))):[]};
